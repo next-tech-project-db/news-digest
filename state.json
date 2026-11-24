@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "spent_usd": 0.110601,
-  "requests": 41,
+  "requests": 42,
   "pv_tube": {
     "ledger": {
       "2026-09": 0.01426,
@@ -9,120 +9,6 @@
       "2026-11": 0.045895
     },
     "cache": {
-      "c59029f82d57699b": {
-        "summary": {
-          "title": "BloombergNEF forecasts 188 GW of new energy storage in 2026",
-          "main_point": "Global energy storage installations are projected to reach 188 GW/535 GWh in 2026, representing a 45% increase over 2025 capacity.",
-          "bullets": [
-            "China, the United States, and Australia are expected to account for 62% of new global deployments.",
-            "India's new installations are forecast to exceed 6 GW in 2026, following tender awards."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-13"
-      },
-      "551e3dbf37a6b1a1": {
-        "summary": {
-          "title": "Sodium-ion batteries show increased maturity for stationary storage",
-          "main_point": "Sodium-ion technology is becoming a viable alternative to lithium-ion due to improvements in energy density, safety, and manufacturability.",
-          "bullets": [
-            "Commercial sodium-ion cells have achieved energy densities of approximately 175 Wh/kg.",
-            "Advanced lithium iron phosphate cells have energy densities of approximately 205 Wh/kg."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-13"
-      },
-      "1ae1bf3c3d2f9b67": {
-        "summary": {
-          "title": "DS1 to construct 300 MW solar project in Lithuania",
-          "main_point": "Energy infrastructure contractor DS1 has been selected to build a 300 MW solar power plant, which is described as the largest in Lithuania.",
-          "bullets": [
-            "The project is billed as the Baltic country\u2019s largest PV power plant."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-13"
-      },
-      "f786f9564cc37e4d": {
-        "summary": {
-          "title": "T\u00fcrkiye and China sign $15 billion renewable energy agreement",
-          "main_point": "T\u00fcrkiye and China have signed a memorandum of understanding for $15 billion in investments toward renewable energy and electricity infrastructure.",
-          "bullets": [
-            "The agreement aims to implement 7 GW of new solar and wind power, along with energy storage and 4 GW of transmission infrastructure.",
-            "T\u00fcrkiye targets 125 GW of solar and wind capacity by 2035 and 175 GW by 2040."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-13"
-      },
-      "80de7220fd61fece": {
-        "summary": {
-          "title": "Maharashtra reports 19.3 GW of installed solar capacity",
-          "main_point": "As of June 2026, Maharashtra reached 19.3 GW of installed solar capacity, with open access solar accounting for 5.8 GW.",
-          "bullets": [
-            "Open access solar represents 43.1% of the state's cumulative large-scale solar capacity.",
-            "Oyster Renewable Energy is building a 60.9 MW wind-solar hybrid project in Andhra Pradesh for Laurus Labs, with completion expected by December 2026."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-13"
-      },
-      "6e238b480460161f": {
-        "summary": {
-          "title": "PM Surya Ghar residential solar program nears 20 GW",
-          "main_point": "India's PM Surya Ghar: Muft Bijli Yojana program has reached 19,639.6 MW of installed capacity across 5.66 million systems.",
-          "bullets": [
-            "The program has achieved 67% of its target capacity."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-13"
-      },
-      "e7acc8f8deed9569": {
-        "summary": {
-          "title": "NAED Energy launches high-volume tandem solar cell deposition platform",
-          "main_point": "NAED Energy Holding has introduced the PV-1 PECVD-V, a vertical in-line deposition platform capable of processing 96,000 wafers per hour.",
-          "bullets": [
-            "The new platform doubles the output of the company's previous 48,000-wafer-per-hour XL-class platform.",
-            "The system is designed to produce T2X two-terminal perovskite/heterojunction tandem cells targeting 30% efficiency."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-13"
-      },
-      "ade5e4b7ec5ef9f7": {
-        "summary": {
-          "title": "Masdar completes $950 million Lockhart solar and storage complex",
-          "main_point": "Masdar has finished construction on the Lockhart Solar and Storage complex in California, featuring 365 MW of solar and 173.7 MW of battery storage.",
-          "bullets": [
-            "The facility is designed to power approximately 350,000 homes and businesses.",
-            "The project supported over 1,000 peak construction jobs over a four-year development period."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-13"
-      },
-      "fc1d4a96beaca487": {
-        "summary": {
-          "title": "US midterms raise questions for solar AI growth",
-          "main_point": "Voter support for data centre moratoriums in the US midterms may impact the future growth of solar PV linked to AI demand.",
-          "bullets": [
-            "The results create uncertainty regarding the pace of solar expansion previously driven by data centre energy needs."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-13"
-      },
       "1ba1d2dcbdec702b": {
         "summary": {
           "title": "Diversity in renewable energy and UK solar capacity targets",
@@ -908,22 +794,6 @@
       }
     },
     "shown": {
-      "pv-magazine-usa.com/2026/11/13/bnef-forecasts-209-gw-of-new-batteries-in-2027": "2026-11-13",
-      "pv-magazine-usa.com/2026/11/13/sodium-ion-batteries-close-gap-with-lithium-ion-as-utility-scale-storage-opportunities-grow": "2026-11-13",
-      "pv-magazine.com/2026/11/13/sodium-ion-batteries-close-gap-with-lithium-ion-as-utility-scale-storage-opportunities-grow": "2026-11-13",
-      "pv-tech.org/ds1-builds-300mw-jonova-pv-lithuania-energix": "2026-11-13",
-      "mercomindia.com/calibrant-energy-secures-145million-solar-battery-storage-projects": "2026-11-13",
-      "pv-magazine.com/2026/11/13/turkiye-china-sign-15-billion-renewables-investment-plan": "2026-11-13",
-      "pv-magazine-india.com/2026/11/12/huawei-unveils-20-kw-all-in-one-residential-energy-storage-system": "2026-11-13",
-      "mercomindia.com/delayed-grid-upgrades-challenge-maharashtras-rising-power-demand": "2026-11-13",
-      "pv-magazine-india.com/2026/11/12/oyster-renewable-develops-60-9-mw-wind-solar-hybrid-project-for-laurus-labs-in-andhra-pradesh": "2026-11-13",
-      "mercomindia.com/pm-surya-ghar-achieves-67-of-target-nears-20-gw-capacity": "2026-11-13",
-      "pv-magazine-usa.com/2026/11/13/us-firm-claims-96000-wafer-per-hour-deposition-line-for-tandem-cells": "2026-11-13",
-      "pv-magazine.com/2026/11/13/us-firm-claims-96000-wafer-per-hour-deposition-line-for-tandem-cells": "2026-11-13",
-      "pv-magazine-usa.com/2026/11/12/heliene-announces-commercial-production-of-perovskite-tandem-modules-using-caelux-glass": "2026-11-13",
-      "pv-tech.org/naed-deposition-platform-tandem-perovskite-hjt-cells": "2026-11-13",
-      "pv-magazine-usa.com/2026/11/13/masdar-completes-950-million-solar-and-battery-storage-project-in-california": "2026-11-13",
-      "pv-tech.org/us-midterms-data-centre-backlash-could-slow-solars-ai-boom": "2026-11-13",
       "pv-magazine.com/2026/11/14/the-times-i-regret-are-the-ones-when-i-didnt-value-myself-enough-to-speak-up": "2026-11-14",
       "energy-storage.news/toll-makes-way-for-floor-offtake-contracting-beginning-to-standardise-in-uk-bess-market": "2026-11-14",
       "pv-tech.org/rezolv-energy-appoints-partners-1-36gwp-dama-solar-project": "2026-11-14",
@@ -1031,52 +901,70 @@
       "solarpowerworldonline.com/2026/11/steel-solar-panel-frames-hit-the-mainstream": "2026-11-23",
       "pv-tech.org/first-solar-ceo-backs-bipartisan-support-trump-section-232-tariffs": "2026-11-23",
       "solarpowerworldonline.com/2026/11/thornova-solar-and-nextpower-strengthen-strategic-cooperation": "2026-11-23",
-      "pv-magazine-usa.com/2026/11/23/u-s-solar-manufacturing-enters-the-third-wave": "2026-11-23"
+      "pv-magazine-usa.com/2026/11/23/u-s-solar-manufacturing-enters-the-third-wave": "2026-11-23",
+      "mercomindia.com/ze-energy-acquires-59-mw-472-mwh-battery-storage-project-in-northern-italy": "2026-11-24",
+      "pv-magazine.com/2026/11/24/cyprus-plans-to-deploy-over-300-mw-of-battery-storage": "2026-11-24",
+      "pv-magazine.com/2026/11/24/solar-and-storage-insolvencies-hit-larger-german-companies": "2026-11-24",
+      "pv-tech.org/pv-tech-research-upstream-sourcing-inverter-cybersecurity": "2026-11-24",
+      "pv-tech.org/pv-inverter-pcs-cybersecurity-structural-risk": "2026-11-24",
+      "pv-magazine.com/2026/11/24/france-may-tie-5-5-solar-vat-rate-to-rg5-hail-resistance": "2026-11-24",
+      "mercomindia.com/ntpc-invites-bids-to-replace-solar-modules-at-telangana-project": "2026-11-24",
+      "mercomindia.com/bihar-invites-bids-for-solar-projects-with-battery-storage": "2026-11-24",
+      "mercomindia.com/recpdcl-invites-bids-for-rooftop-solar-projects-icar-institutes": "2026-11-24",
+      "pv-magazine-india.com/2026/11/23/sjvn-commissions-45-mw-solar-in-assam": "2026-11-24",
+      "mercomindia.com/nvvn-invites-bids-for-battery-energy-storage-projects": "2026-11-24",
+      "pv-magazine-india.com/2026/11/23/indias-battery-storage-boom-needs-an-honesty-problem-solved-before-it-needs-more-gigawatt-hours": "2026-11-24",
+      "mercomindia.com/maharashtra-approves-tariffs-for-4000-mwh-battery-storage-procurement": "2026-11-24",
+      "mercomindia.com/energy-vault-closes-78-million-texas-storage-project": "2026-11-24",
+      "pv-magazine-usa.com/2026/11/24/energy-vault-closes-78-million-financing-for-300-mwh-texas-bess": "2026-11-24",
+      "energy-storage.news/cmblu-highlights-community-participation-in-california-long-duration-non-lithium-battery-project-for-tribal-and-desert-community-resilience": "2026-11-24",
+      "pv-magazine-usa.com/2026/11/24/standard-solar-two-decades-of-distributed-solar": "2026-11-24",
+      "pv-tech.org/enel-317mw-south-carolina-solar-pv-portfolio-acquisition": "2026-11-24"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-11-23"
+        "last_ok": "2026-11-24"
       }
     },
     "alerts": {},
