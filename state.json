@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "spent_usd": 0.110601,
-  "requests": 42,
+  "requests": 43,
   "pv_tube": {
     "ledger": {
       "2026-09": 0.01426,
@@ -9,119 +9,6 @@
       "2026-11": 0.045895
     },
     "cache": {
-      "1ba1d2dcbdec702b": {
-        "summary": {
-          "title": "Diversity in renewable energy and UK solar capacity targets",
-          "main_point": "Diverse executive teams are linked to better financial performance, yet women remain underrepresented in the renewable energy sector as the UK targets 45 GW of solar capacity by 2030.",
-          "bullets": [
-            "Companies with the most gender-diverse executive teams were 39% more likely to outperform financially, according to a 2023 McKinsey report.",
-            "Women currently hold 32% of renewable energy jobs.",
-            "The UK government aims for at least 45 GW of solar capacity by 2030 and expects 400,000 additional clean energy jobs by that time."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-14"
-      },
-      "47f3e5d204215213": {
-        "summary": {
-          "title": "Offtake contracting trends in the UK battery energy storage market",
-          "main_point": "Industry experts report that floor-based offtake structures are becoming the preferred choice in the UK battery energy storage market.",
-          "bullets": [
-            "Contracting for floor-based offtake structures is beginning to standardise."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-14"
-      },
-      "f9328240277bdca6": {
-        "summary": {
-          "title": "Rezolv Energy selects partners for Dama Solar project",
-          "main_point": "Rezolv Energy has appointed partners to construct its 1.36GWp Dama Solar project located in Arad County, Romania.",
-          "bullets": [
-            "The Dama Solar project has a capacity of 1.36GWp."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-14"
-      },
-      "67ef0a808e635c3e": {
-        "summary": {
-          "title": "Research addresses degradation in copper-plated heterojunction solar cells",
-          "main_point": "Researchers in China have developed a method to mitigate screen printing-induced degradation in copper-plated silicon heterojunction solar cells.",
-          "bullets": [
-            "Screen printing processes can damage passivating contact structures, leading to increased recombination losses and reduced conversion efficiency in HJT cells."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-14"
-      },
-      "8bccb31d4576df64": {
-        "summary": {
-          "title": "Transparent bamboo and wood used to improve solar PV skylights",
-          "main_point": "Researchers at India\u2019s Vellore Institute of Technology have tested a glazing system using transparent wood and bamboo to enhance the performance of transparent solar PV modules.",
-          "bullets": [
-            "The system uses a transparent solar PV panel layer to generate electricity and a transparent wood layer to block heat gain.",
-            "Transparent wood was fabricated from 1 mm-thick veneers of balsa, poplar, pine, and bamboo."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-14"
-      },
-      "d2b2d0170830d98e": {
-        "summary": {
-          "title": "Yanhe Technology launches perovskite solar modules into orbit",
-          "main_point": "Yanhe Technology successfully launched three perovskite-based solar modules into a 535 km sun-synchronous orbit for in-orbit validation.",
-          "bullets": [
-            "The modules include two tandem devices (perovskite-crystalline silicon and perovskite-CIGS) and one flexible single-junction perovskite module.",
-            "The launch took place on Nov. 7 from the Jiuquan Satellite Launch Center."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-14"
-      },
-      "a3d8fbe78c4b4793": {
-        "summary": {
-          "title": "Masdar completes $950 million solar and battery project in California",
-          "main_point": "Masdar has completed the $950 million Lockhart Solar and Storage complex in California, featuring 365 MW of solar and 173.7 MW of battery storage.",
-          "bullets": [
-            "The facility is designed to meet the annual electricity needs of approximately 350,000 homes and businesses.",
-            "The project supported over 1,000 peak on-site construction jobs over a four-year development period."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-14"
-      },
-      "fa4d87bde20aba46": {
-        "summary": {
-          "title": "In case you missed it: Solar stories of the week",
-          "main_point": "Analysts weigh renewable energy permitting, tax credit odds after Democratic sweep Washington policy and tax analysts outline Section 45X extension pathways, Foreign Entity of Concern compliance risks, and grid equipment restrictions for solar and energy storage developers following the midterm elec",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-14"
-      },
-      "e6623d952cccff21": {
-        "summary": {
-          "title": "T1 Energy reports third-quarter results and production guidance",
-          "main_point": "T1 Energy reported $196.6 million in net sales for the third quarter of 2026 and plans to ramp up module production to 5.3 GW in 2027.",
-          "bullets": [
-            "The company posted a net loss from continuing operations of $34.7 million and negative $16.4 million in Adjusted EBITDA.",
-            "Full-year 2026 module production is expected to be between 4 GW and 4.2 GW.",
-            "T1 Energy received a Section 232 waiver to import up to 1.725 GW of solar cells."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-14"
-      },
       "87fafb68c7cc78b5": {
         "summary": {
           "title": "SMA Solar narrows 2026 sales guidance",
@@ -794,15 +681,6 @@
       }
     },
     "shown": {
-      "pv-magazine.com/2026/11/14/the-times-i-regret-are-the-ones-when-i-didnt-value-myself-enough-to-speak-up": "2026-11-14",
-      "energy-storage.news/toll-makes-way-for-floor-offtake-contracting-beginning-to-standardise-in-uk-bess-market": "2026-11-14",
-      "pv-tech.org/rezolv-energy-appoints-partners-1-36gwp-dama-solar-project": "2026-11-14",
-      "pv-magazine.com/2026/11/14/first-attempt-to-address-screen-printing-induced-degradation-in-copper-plated-heterojunction-solar-cells": "2026-11-14",
-      "pv-magazine.com/2026/11/14/transparent-bamboo-boosts-energy-performance-of-solar-pv-skylights": "2026-11-14",
-      "pv-magazine.com/2026/11/14/yanhe-technology-launches-three-perovskite-solar-module-technologies-into-orbit": "2026-11-14",
-      "pv-magazine.com/2026/11/14/masdar-completes-950-million-solar-and-battery-storage-project-in-california": "2026-11-14",
-      "pv-magazine-usa.com/2026/11/13/in-case-you-missed-it-solar-stories-of-the-week1113": "2026-11-14",
-      "pv-magazine-usa.com/2026/11/13/t1-energy-pushes-cell-fab-ramp-to-mid-2027-reports-197-million-net-sales-in-q3": "2026-11-14",
       "mercomindia.com/sma-solars-battery-storage-sales-share-hits-56-guidance-narrows": "2026-11-16",
       "pv-magazine.com/2026/11/16/octopus-energy-launches-plug-in-solar-kit-for-small-businesses": "2026-11-16",
       "pv-magazine.com/2026/11/16/solar-wind-and-batteries-can-deliver-firm-power-at-e78-mwh-says-ember": "2026-11-16",
@@ -919,52 +797,69 @@
       "pv-magazine-usa.com/2026/11/24/energy-vault-closes-78-million-financing-for-300-mwh-texas-bess": "2026-11-24",
       "energy-storage.news/cmblu-highlights-community-participation-in-california-long-duration-non-lithium-battery-project-for-tribal-and-desert-community-resilience": "2026-11-24",
       "pv-magazine-usa.com/2026/11/24/standard-solar-two-decades-of-distributed-solar": "2026-11-24",
-      "pv-tech.org/enel-317mw-south-carolina-solar-pv-portfolio-acquisition": "2026-11-24"
+      "pv-tech.org/enel-317mw-south-carolina-solar-pv-portfolio-acquisition": "2026-11-24",
+      "pv-magazine.com/2026/11/25/ress-6-provisional-results-solar-pv-ireland": "2026-11-25",
+      "pv-magazine.com/2026/11/25/italy-awards-16-gwh-of-battery-storage-in-second-auction": "2026-11-25",
+      "pv-magazine.com/2026/11/25/belgium-forecast-to-reach-28-6-gw-of-solar-by-2035": "2026-11-25",
+      "pv-tech.org/standalone-solar-central-eastern-europe-storage-demand-growth": "2026-11-25",
+      "pv-magazine.com/2026/11/25/utmolight-unsw-achieve-19-6-efficiency-for-2-81-m%c2%b2-perovskite-solar-module": "2026-11-25",
+      "pv-magazine-india.com/2026/11/25/gokin-solar-launches-510-w-all-black-bc-panel-with-25-0-efficiency": "2026-11-25",
+      "pv-magazine.com/2026/11/25/poweroad-unveils-modular-lfp-battery-system-with-up-to-245-76-kwh-of-storage": "2026-11-25",
+      "mercomindia.com/ntpc-green-announces-winners-of-3-3-gwh-battery-storage-projects-auction": "2026-11-25",
+      "mercomindia.com/uttar-pradesh-regulator-approves-tariff-for-250-mwh-battery-storage-project": "2026-11-25",
+      "mercomindia.com/uttar-pradesh-regulator-adopts-tariff-for-500-mwh-battery-storage-project": "2026-11-25",
+      "pv-magazine-india.com/2026/11/25/cleantech-solar-signs-inr-8140-crore-mou-to-develop-1-1-gw-of-renewable-energy-projects-in-tamil-nadu": "2026-11-25",
+      "pv-magazine-india.com/2026/11/25/npcls-300-mw-round-the-clock-renewable-energy-tender-yields-tariffs-of-inr-4-43-4-44-kwh": "2026-11-25",
+      "pv-magazine-usa.com/2026/11/25/ugly-and-mishmashy-u-s-solar-policy-leaves-important-questions-unanswered": "2026-11-25",
+      "pv-magazine-usa.com/2026/11/25/beyond-silicons-ceiling-the-acceleration-of-perovskite-solar": "2026-11-25",
+      "pv-magazine-india.com/2026/11/25/u-s-solar-manufacturing-enters-the-third-wave": "2026-11-25",
+      "pv-magazine-usa.com/2026/11/25/second-nationwide-plug-in-solar-bill-introduced": "2026-11-25",
+      "energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy": "2026-11-25"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-11-24"
+        "last_ok": "2026-11-25"
       }
     },
     "alerts": {},
