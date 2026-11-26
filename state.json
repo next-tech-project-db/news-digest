@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "spent_usd": 0.110601,
-  "requests": 43,
+  "spent_usd": 0.114349,
+  "requests": 44,
   "pv_tube": {
     "ledger": {
       "2026-09": 0.01426,
@@ -814,52 +814,67 @@
       "pv-magazine-usa.com/2026/11/25/beyond-silicons-ceiling-the-acceleration-of-perovskite-solar": "2026-11-25",
       "pv-magazine-india.com/2026/11/25/u-s-solar-manufacturing-enters-the-third-wave": "2026-11-25",
       "pv-magazine-usa.com/2026/11/25/second-nationwide-plug-in-solar-bill-introduced": "2026-11-25",
-      "energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy": "2026-11-25"
+      "energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy": "2026-11-25",
+      "pv-tech.org/project-roundup-scatec-withdraws-288mw-solar-project-from-reipppp-construction-operations-in-us-italy": "2026-11-26",
+      "pv-magazine.com/2026/11/26/norwegian-ipp-shifts-south-african-solar-project-to-corporate-buyers": "2026-11-26",
+      "pv-magazine.com/2026/11/26/estonian-hybrid-park-energized-with-55-mw-250-mwh-battery": "2026-11-26",
+      "pv-magazine.com/2026/11/26/spain-could-reach-10-gw-of-batteries-by-2030-but-bankability-remains-the-major-challenge": "2026-11-26",
+      "energy-storage.news/actuate-energy-orders-1-5gwh-bess-sungrow-2027-2028-pipeline-spain": "2026-11-26",
+      "pv-magazine.com/2026/11/26/france-triples-planned-renewable-energy-auction-volume-to-1-5-gw": "2026-11-26",
+      "mercomindia.com/solar-cell-manufacturing-capacity-under-almm-ii-grows-49-gw": "2026-11-26",
+      "mercomindia.com/mnre-limits-almm-ii-solar-cell-model-identification-code-to-12-characters": "2026-11-26",
+      "mercomindia.com/china-adds-124-gw-of-solar-capacity-in-january-october-2026-down-51-yoy": "2026-11-26",
+      "pv-magazine-india.com/2026/11/26/india-adds-11-2-gw-of-rooftop-solar-capacity-in-first-nine-months-of-2026": "2026-11-26",
+      "mercomindia.com/thermal-energy-storage-startup-good-heat-raises-2-2-million": "2026-11-26",
+      "mercomindia.com/odisha-mandates-battery-storage-for-solar-projects-above-100-kw": "2026-11-26",
+      "energy-storage.news/energy-vault-backlog-hits-us2-3-billion-as-it-closes-financing-for-150mw-texas-bess": "2026-11-26",
+      "pv-magazine.com/2026/11/26/mexico-conditionally-approves-621-mw-solar-project-in-veracruz": "2026-11-26",
+      "pv-magazine-india.com/2026/11/26/beyond-silicons-ceiling-the-acceleration-of-perovskite-solar": "2026-11-26"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-11-25"
+        "last_ok": "2026-11-26"
       }
     },
     "alerts": {},
