@@ -1,127 +1,14 @@
 {
   "month": "2026-11",
-  "spent_usd": 0.114349,
-  "requests": 44,
+  "spent_usd": 0.120669,
+  "requests": 46,
   "pv_tube": {
     "ledger": {
       "2026-09": 0.01426,
       "2026-10": 0.064795,
-      "2026-11": 0.045895
+      "2026-11": 0.048498
     },
     "cache": {
-      "87fafb68c7cc78b5": {
-        "summary": {
-          "title": "SMA Solar narrows 2026 sales guidance",
-          "main_point": "SMA Solar Technology has narrowed its full-year 2026 sales guidance to the upper half of its previous range due to battery storage demand and order intake.",
-          "bullets": [
-            "Battery storage solutions now account for 56% of the company's sales."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-16"
-      },
-      "53e58c2de326b2e7": {
-        "summary": {
-          "title": "Octopus Energy expands plug-in solar kits to small businesses",
-          "main_point": "Octopus Energy is offering plug-in solar kits for small businesses that can be installed without professional assistance.",
-          "bullets": [
-            "The kits use 460 W bifacial panels and are priced starting at GBP 450 ($594).",
-            "A two-panel system costing GBP 650 may reduce annual electricity bills by up to 23% and achieve payback in three years."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-16"
-      },
-      "31fdfeeb37e24a45": {
-        "summary": {
-          "title": "Ember study finds wind and solar hybrid systems lower firm power costs",
-          "main_point": "Adding wind power to solar and battery storage systems reduces the median cost of meeting 90% of electricity demand to $0.086/kWh.",
-          "bullets": [
-            "The median cost drops from $0.105/kWh (\u20ac0.095/kWh) to $0.086/kWh (\u20ac0.078/kWh) when wind is included.",
-            "In Canada, the battery storage capacity required for 90% coverage decreases from 24 hours to 10 hours of demand when wind is added."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-16"
-      },
-      "ed2ecadd74586550": {
-        "summary": {
-          "title": "Researchers develop AI model for fire detection in PV plants",
-          "main_point": "A team from China Huaneng Group created a deep-learning framework called PVFire-YOLO to detect small fires and smoke in solar plants.",
-          "bullets": [
-            "The system aims to reduce false alarms caused by sunlight reflections on PV modules.",
-            "The researchers compiled a new annotated dataset for flame and smoke detection specifically for PV environments."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-16"
-      },
-      "301d85af5c94b95f": {
-        "summary": {
-          "title": "Philippines approves large solar cell factory project",
-          "main_point": "A PHP 93.69 billion ($1.46 billion) solar cell factory has been approved for construction in New Clark City.",
-          "bullets": [
-            "The project represents nearly two-thirds of the PHP 145.46 billion in total investment approvals by the BCDA from January to September 2026.",
-            "The BCDA did not disclose the investor, production capacity, or construction timeline for the facility."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-16"
-      },
-      "b74253396442e885": {
-        "summary": {
-          "title": "India's PLI scheme supports 24GW of new solar capacity",
-          "main_point": "India's production-linked incentive scheme has facilitated approximately 24GW of new PV module manufacturing capacity since 2020.",
-          "bullets": [
-            "The data was provided by the research think tank NITI Aayog."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-16"
-      },
-      "16288786aa49a7b6": {
-        "summary": {
-          "title": "California regulations and recycling expansion for solar modules",
-          "main_point": "New California regulations classifying solar modules as universal waste are supporting the expansion of recycling infrastructure.",
-          "bullets": [
-            "California has over 56 GW of installed solar capacity, providing nearly 40% of the state's electricity (pv magazine USA).",
-            "Solar Panel Recycling has opened its fifth recycling facility in Porterville, California (PV Tech)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-16"
-      },
-      "3ae6f981e2b3fdb6": {
-        "summary": {
-          "title": "Flatiron Energy begins construction on Massachusetts battery project",
-          "main_point": "Flatiron Energy has started construction on the 250MW/1,200MWh Energizar Energy Storage Project in Chelsea, Massachusetts.",
-          "bullets": [
-            "The project is a 1.2GWh battery energy storage system."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-16"
-      },
-      "1c833db4ad144946": {
-        "summary": {
-          "title": "NeoVolta signs $116 million battery storage agreement",
-          "main_point": "NeoVolta has entered into a US$116 million master purchase agreement with an unnamed energy solutions provider.",
-          "bullets": [
-            "The agreement supports the company's manufacturing ramp-up efforts."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-16"
-      },
       "f5dc9ae718a735c9": {
         "summary": {
           "title": "Poland awards 1.81 GW of solar in latest renewables auctions",
@@ -678,20 +565,123 @@
         },
         "mode": "extractive",
         "date": "2026-11-21"
+      },
+      "496d6c41b34374ef": {
+        "summary": {
+          "title": "Co-location of solar and storage discussed in Central and Eastern Europe",
+          "main_point": "The 2026 SolarPlus Central Eastern Europe event highlighted the co-location of solar PV and BESS as a key strategy for grid impact mitigation.",
+          "bullets": [
+            "Co-locating solar and battery energy storage systems was identified as a primary method to minimize disruptive impacts on regional power grids."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-11-27"
+      },
+      "e3378ffa3fff5721": {
+        "summary": {
+          "title": "French government proposes termination of solar contracts",
+          "main_point": "The French government has proposed the termination of 3.5GW of solar PV contracts due to high costs.",
+          "bullets": [
+            "The government aims to terminate 3.5GW of solar PV contracts next year, citing them as disproportionately costly."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-11-27"
+      },
+      "875711a6517ca185": {
+        "summary": {
+          "title": "BP and Iberdrola launch green hydrogen plant in Spain",
+          "main_point": "A 25 MW green hydrogen plant has commenced operations at BP\u2019s Castell\u00f3n refinery in Spain.",
+          "bullets": [
+            "The facility is expected to produce approximately 2,800 metric tons of green hydrogen annually.",
+            "Iberdrola provides 170 GWh of renewable electricity per year to the plant via a power purchase agreement.",
+            "The plant utilizes five 5 MW proton exchange membrane electrolyzers from Plug Power."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-11-27"
+      },
+      "b94acc8b20b6e88a": {
+        "summary": {
+          "title": "India records significant growth in rooftop solar capacity",
+          "main_point": "India saw substantial increases in rooftop solar installations during 2026, according to Mercom India.",
+          "bullets": [
+            "India added 4.7GW of rooftop solar capacity in Q3 2026, more than double the amount added in the same period last year (PV Tech).",
+            "In the first nine months of 2026, India added 11.2 GW of rooftop solar capacity, representing a 127.5% increase (Mercom India)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-11-27"
+      },
+      "a6cc36feb9c954af": {
+        "summary": {
+          "title": "New battery storage projects announced in India",
+          "main_point": "Indian companies have secured funding and contracts for significant battery energy storage system developments.",
+          "bullets": [
+            "Roofsol Energy secured \u20b92.5 billion (~$27.03 million) from Aseem Infrastructure Finance for battery storage projects (Mercom India).",
+            "Larsen & Toubro won an order for a 300 MW/900 MWh battery energy storage system in Gujarat (pv magazine India)."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-11-27"
+      },
+      "61a69b780308a472": {
+        "summary": {
+          "title": "Juniper Green Energy signs hybrid project agreement with NTPC",
+          "main_point": "Juniper Green Energy has signed a 25-year power purchase agreement with NTPC for a 150MW wind-solar hybrid project.",
+          "bullets": [
+            "The project is scheduled to reach commercial operation by June 2028.",
+            "The agreement covers a 150MW hybrid renewable energy project with a 25-year tenure."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-11-27"
+      },
+      "87636af2360997b2": {
+        "summary": {
+          "title": "Greenvolt Power advances large-scale solar and storage project in US",
+          "main_point": "Greenvolt Power has broken ground on the Alamogordo solar and battery storage project in New Mexico.",
+          "bullets": [
+            "The project represents an investment of over $120 million and is supported by a $190 million financing package."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-11-27"
+      },
+      "575edbb8bf1e0842": {
+        "summary": {
+          "title": "New US solar trade tariffs to take effect in December",
+          "main_point": "The U.S. solar industry will face new trade regulations starting December 4 following a Section 232 proclamation.",
+          "bullets": [
+            "The policy introduces Minimum Import Prices and a 15% ad valorem tariff on polysilicon derivatives.",
+            "These measures are in addition to existing Section 301 and antidumping and countervailing duties."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-11-27"
+      },
+      "f1b1f25a74f61861": {
+        "summary": {
+          "title": "Greenhushing trend emerges among US companies",
+          "main_point": "U.S. companies are increasingly practicing 'greenhushing' by downplaying or concealing environmental goals to mitigate political and financial risks.",
+          "bullets": [
+            "Greenhushing involves a shift toward restrained communication regarding sustainability initiatives rather than a reduction in actual environmental actions."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-11-27"
       }
     },
     "shown": {
-      "mercomindia.com/sma-solars-battery-storage-sales-share-hits-56-guidance-narrows": "2026-11-16",
-      "pv-magazine.com/2026/11/16/octopus-energy-launches-plug-in-solar-kit-for-small-businesses": "2026-11-16",
-      "pv-magazine.com/2026/11/16/solar-wind-and-batteries-can-deliver-firm-power-at-e78-mwh-says-ember": "2026-11-16",
-      "pv-magazine.com/2026/11/16/ai-model-detects-small-fires-smoke-in-pv-plants": "2026-11-16",
-      "pv-magazine.com/2026/11/16/philippines-approves-solar-cell-factory-from-undisclosed-investor": "2026-11-16",
-      "pv-tech.org/indias-pli-scheme-adds-24gw-of-solar-module-manufacturing-capacity-niti-aayog": "2026-11-16",
-      "pv-magazine-usa.com/2026/11/16/californias-stricter-regulations-open-new-market-for-solar-recycling": "2026-11-16",
-      "pv-tech.org/solar-panel-recycling-fifth-pv-facility-california": "2026-11-16",
-      "pv-magazine-india.com/2026/11/16/masdar-completes-950-million-solar-and-battery-storage-project-in-california": "2026-11-16",
-      "energy-storage.news/flatiron-energy-breaks-ground-on-1-2gwh-massachusetts-bess": "2026-11-16",
-      "energy-storage.news/neovolta-anchors-us-manufacturing-ramp-up-with-us116-million-bess-agreement-as-quarterly-loss-narrows": "2026-11-16",
       "pv-magazine.com/2026/11/17/poland-awards-1-81-gw-of-solar-in-latest-renewables-auctions": "2026-11-17",
       "energy-storage.news/be-hands-on-dont-micromanage-optimiser-owner-operators": "2026-11-17",
       "pv-magazine.com/2026/11/17/italy-surpasses-1-million-renewable-linked-battery-storage-systems": "2026-11-17",
@@ -829,52 +819,67 @@
       "mercomindia.com/odisha-mandates-battery-storage-for-solar-projects-above-100-kw": "2026-11-26",
       "energy-storage.news/energy-vault-backlog-hits-us2-3-billion-as-it-closes-financing-for-150mw-texas-bess": "2026-11-26",
       "pv-magazine.com/2026/11/26/mexico-conditionally-approves-621-mw-solar-project-in-veracruz": "2026-11-26",
-      "pv-magazine-india.com/2026/11/26/beyond-silicons-ceiling-the-acceleration-of-perovskite-solar": "2026-11-26"
+      "pv-magazine-india.com/2026/11/26/beyond-silicons-ceiling-the-acceleration-of-perovskite-solar": "2026-11-26",
+      "pv-tech.org/co-locating-solar-storage-integral-minimise-disruptive-impacts-central-eastern-european-grids": "2026-11-27",
+      "pv-magazine.com/2026/11/27/eu-restrictions-on-inverters-could-cut-european-solar-deployment-by-up-to-6-says-wood-mackenzie": "2026-11-27",
+      "pv-tech.org/france-terminate-3-5gw-solar-pv-contracts": "2026-11-27",
+      "pv-magazine.com/2026/11/27/the-hydrogen-stream-bp-iberdrola-start-operations-at-spains-largest-green-hydrogen-plant": "2026-11-27",
+      "pv-magazine-india.com/2026/11/27/researchers-find-solar-powered-hydrogen-rail-system-could-achieve-lcoh-of-10-47-kg": "2026-11-27",
+      "pv-tech.org/q3-2026-was-highest-on-record-for-indian-rooftop-solar-additions-says-mercom": "2026-11-27",
+      "mercomindia.com/daily-news-wrap-up-indias-rooftop-solar-additions-rise-127-in-9m-2026": "2026-11-27",
+      "mercomindia.com/roofsol-energy-secures-\u20b92-5-billion-in-funding-for-battery-storage": "2026-11-27",
+      "pv-magazine-india.com/2026/11/27/lt-wins-300-mw-900-mwh-battery-energy-storage-project-in-gujarat": "2026-11-27",
+      "pv-tech.org/juniper-green-energy-signs-150mw-hybrid-project-ppa-with-ntpc": "2026-11-27",
+      "pv-magazine-india.com/2026/11/26/juniper-green-energy-signs-150-mw-hybrid-power-purchase-agreement-with-ntpc": "2026-11-27",
+      "pv-magazine-india.com/2026/11/27/greenvolt-power-breaks-ground-at-its-biggest-u-s-solar-and-battery-storage-project-to-date": "2026-11-27",
+      "pv-magazine-usa.com/2026/11/27/section-232-solar-tariffs-take-effect-december-4-heres-what-the-industry-needs-to-know": "2026-11-27",
+      "pv-magazine-usa.com/2026/11/27/greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck": "2026-11-27",
+      "pv-magazine.com/2026/11/27/greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck": "2026-11-27"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-11-26"
+        "last_ok": "2026-11-27"
       }
     },
     "alerts": {},
