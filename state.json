@@ -1,125 +1,14 @@
 {
   "month": "2026-11",
-  "spent_usd": 0.120669,
-  "requests": 46,
+  "spent_usd": 0.126242,
+  "requests": 48,
   "pv_tube": {
     "ledger": {
       "2026-09": 0.01426,
       "2026-10": 0.064795,
-      "2026-11": 0.048498
+      "2026-11": 0.05046
     },
     "cache": {
-      "f5dc9ae718a735c9": {
-        "summary": {
-          "title": "Poland awards 1.81 GW of solar in latest renewables auctions",
-          "main_point": "Poland's Energy Regulatory Office awarded approximately 1.81 GW of solar capacity across 65 successful bids in two recent renewable energy auctions.",
-          "bullets": [
-            "The auctions included 50 bids for projects larger than 1 MW, comprising 1,799 MW of solar and 64 MW of onshore wind.",
-            "Solar prices ranged from PLN 180/MWh to PLN 327.77/MWh, against a reference price of PLN 389/MWh.",
-            "The total value of the contracted 17.7 TWh of electricity exceeded PLN 5.5 billion."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-17"
-      },
-      "693b5a48dcbd1af0": {
-        "summary": {
-          "title": "BESS owner-operators discuss optimiser management",
-          "main_point": "Industry sources at the Battery Asset Management Summit UK & Ireland 2026 advised that operators should remain hands-on with their optimiser without micromanaging every decision.",
-          "bullets": [
-            "There is limited benefit to questioning every decision made by the optimiser."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-17"
-      },
-      "1d15edbc27d22dd2": {
-        "summary": {
-          "title": "Italy surpasses 1 million renewable-linked battery storage systems",
-          "main_point": "Italy reached 1,004,661 electrochemical energy storage systems integrated with renewables as of October 31, according to Terna.",
-          "bullets": [
-            "The systems have a combined capacity of 12,843.76 MWh and a power output of 6,497.28 MW.",
-            "In October, 13,664 new storage systems were installed, adding 194.79 MWh of capacity and 109.40 MW of power.",
-            "Terna reported 25,026 new solar installations in October, contributing 864.66 MW of capacity."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-17"
-      },
-      "08f8ef4d91edad9c": {
-        "summary": {
-          "title": "India\u2019s solar growth enters a new era",
-          "main_point": "A decade ago, solar power occupied only a small place in India\u2019s electricity mix.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-17"
-      },
-      "5e13ec2bbca9367b": {
-        "summary": {
-          "title": "Waaree and Havells expand battery manufacturing and storage portfolios in India",
-          "main_point": "Waaree ESS has started production at a 5.15GWh battery line, while Havells India has introduced modular battery storage solutions.",
-          "bullets": [
-            "Waaree ESS began commercial production at its 5.15GWh battery pack manufacturing line in Rola, Valsad, Gujarat (Energy-Storage.news).",
-            "Havells India partnered with Norway-based Pixii to offer modular battery storage solutions ranging from 3 kW to 125 kW (pv magazine India)."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-17"
-      },
-      "f01fd46b419cfe8c": {
-        "summary": {
-          "title": "Blue Elephant Energy secures financing for agri-PV projects",
-          "main_point": "Blue Elephant Energy has reached financial close for three agri-photovoltaic projects with a total capacity of nearly 96 MW.",
-          "bullets": [
-            "The projects are located in an unspecified region."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-17"
-      },
-      "e9c9eb37f1d3a381": {
-        "summary": {
-          "title": "New energy storage projects announced in the United States",
-          "main_point": "Flatiron Energy has begun construction on a 1.2 GWh facility in Massachusetts, while Soneil Spark has introduced a mobile battery system.",
-          "bullets": [
-            "The Energizar facility in Chelsea is designed for 250 MW of power and 1,200 MWh of storage, with operations expected in late 2027 (pv magazine USA).",
-            "Flatiron Energy acquired approximately $850 million in financing for the Energizar project (pv magazine USA).",
-            "Soneil Spark introduced a portable, modular Mobile Battery Energy Storage System at RE+ 2026 (Solar Power World)."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-17"
-      },
-      "70098de565c122c2": {
-        "summary": {
-          "title": "US solar\u2019s new makers, batteries for data centres and electrostates vs petrostates: PV Tech Power 46 out now!",
-          "main_point": "The latest edition of PV Tech Power is available to download, full of exclusive content for the downstream solar PV and BESS industries.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-17"
-      },
-      "80fc70e9fc04f40a": {
-        "summary": {
-          "title": "ESS Tech, Inc. files for Chapter 7 bankruptcy",
-          "main_point": "Portland-based ESS Tech, Inc. ceased operations and filed for Chapter 7 bankruptcy on November 13, 2026.",
-          "bullets": [
-            "The filing in the United States Bankruptcy Court for the District of Delaware marks an immediate end to the business."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-17"
-      },
       "dc1f1cd1dd6aefbe": {
         "summary": {
           "title": "Wind power integration reduces hybrid system costs",
@@ -679,26 +568,97 @@
         },
         "mode": "ai",
         "date": "2026-11-27"
+      },
+      "202aa950b42f69e1": {
+        "summary": {
+          "title": "Romania reports 1,625 solar and storage projects with grid connection approvals",
+          "main_point": "Romania's energy regulator ANRE reported 1,625 renewable energy and storage projects with valid grid connection approvals as of October 2026.",
+          "bullets": [
+            "Of the 1,625 projects, 749 have both connection contracts and building permits.",
+            "The figures apply to projects with an approved export capacity of at least 1 MW."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-11-28"
+      },
+      "759c6a8b3ab65dd7": {
+        "summary": {
+          "title": "Germany\u2019s solar generation tops 100 TWh in 2026",
+          "main_point": "Germany\u2019s solar power generation has exceeded 100 TWh for the first time on an annual basis, according to data from the Fraunhofer Institute for Solar Energy Systems (Fraunhofer ISE).",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-11-28"
+      },
+      "333f7ac4e955f382": {
+        "summary": {
+          "title": "BESS Industry Buzz: Battery tests questioned, hugs at RE+, IPP exit crisis and Europe\u2019s battery race loss",
+          "main_point": "Another edition of our BESS Industry Buzz, rounding up some of the hot takes, analysis and gossip from the past week on our feeds.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-11-28"
+      },
+      "a2cd664ba265c863": {
+        "summary": {
+          "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
+          "main_point": "Power system managers around the world are increasingly facing significant challenges with expanding and sustaining the integration of solar energy technologies.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-11-28"
+      },
+      "e959907ae6116218": {
+        "summary": {
+          "title": "New model optimizes perovskite-silicon tandem solar cells for satellites",
+          "main_point": "A research team led by South Korea\u2019s Yonsei University has developed a novel optical and thermal simulation framework to optimize perovskite-silicon tandem solar cells for satellite power systems.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-11-28"
+      },
+      "a964be8f29aa273a": {
+        "summary": {
+          "title": "GoodWe launches DC-coupled storage solution for commercial applications",
+          "main_point": "GoodWe introduced a DC-coupled solar and storage solution for commercial and industrial sites, combining its hybrid inverter, battery cabinet, and static transfer switch.",
+          "bullets": [
+            "Each BAT-C battery cabinet stores 261 kWh, with up to four units capable of operating in parallel for a total of 1,044 kWh.",
+            "The system uses 314 Ah lithium iron phosphate cells arranged in five 52.24 kWh packs with a nominal voltage of 832 V."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-11-28"
+      },
+      "9af2f49605224adf": {
+        "summary": {
+          "title": "PV Chart of the Week: Where are African solar cells and modules produced?",
+          "main_point": "This week's PV Chart of the Week looks at solar cell and module manufacturing in Africa and the Middle East and their export to the US.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-11-28"
+      },
+      "dd3862e0b171b775": {
+        "summary": {
+          "title": "Vena Energy secures US$113 million loan for Indonesian portfolio",
+          "main_point": "Vena Energy obtained a US$113 million green loan from BNP Paribas and Standard Chartered to refinance a 114 MW renewable energy portfolio in Indonesia.",
+          "bullets": [
+            "The financing is intended for the refinancing of existing renewable assets."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-11-28"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/11/17/poland-awards-1-81-gw-of-solar-in-latest-renewables-auctions": "2026-11-17",
-      "energy-storage.news/be-hands-on-dont-micromanage-optimiser-owner-operators": "2026-11-17",
-      "pv-magazine.com/2026/11/17/italy-surpasses-1-million-renewable-linked-battery-storage-systems": "2026-11-17",
-      "pv-magazine-india.com/2026/11/17/indias-solar-growth-enters-a-new-era": "2026-11-17",
-      "pv-magazine.com/2026/11/17/amazon-to-invest-7-billion-in-renewable-energy-in-india-by-2030": "2026-11-17",
-      "mercomindia.com/supreme-court-bars-retrospective-7030-gst-rule-for-solar-epc-firms": "2026-11-17",
-      "pv-magazine-india.com/2026/11/17/amazon-to-invest-7-billion-in-renewable-energy-in-india-by-2030": "2026-11-17",
-      "pv-magazine-india.com/2026/11/17/chinas-solar-tech-curbs-and-indias-manufacturing-gap": "2026-11-17",
-      "pv-magazine-india.com/2026/11/17/global-solar-installations-face-first-annual-decline-in-eight-years": "2026-11-17",
-      "energy-storage.news/waaree-energy-storage-says-new-5-15gwh-gujarat-battery-pack-manufacturing-line-is-milestone-for-make-in-india-strategy": "2026-11-17",
-      "pv-magazine-india.com/2026/11/17/havells-unveils-battery-energy-storage-systems": "2026-11-17",
-      "mercomindia.com/blue-elephant-energy-closes-financing-96mw-agri-pv": "2026-11-17",
-      "pv-magazine-usa.com/2026/11/17/flatiron-energy-breaks-ground-on-boston-area-1-2-gwh-energy-storage-project": "2026-11-17",
-      "solarpowerworldonline.com/2026/11/soneil-spark-introduces-its-mobile-battery-energy-storage-system": "2026-11-17",
-      "energy-storage.news/us-solars-new-makers-batteries-for-data-centres-and-electrostates-vs-petrostates-pv-tech-power-46-out-now": "2026-11-17",
-      "pv-tech.org/meet-americas-new-solar-makers-pv-tech-power-46-out-now": "2026-11-17",
-      "pv-magazine-usa.com/2026/11/17/ess-tech-inc-shuts-down-ceases-operations-files-for-bankruptcy": "2026-11-17",
       "pv-magazine-usa.com/2026/11/18/solar-wind-and-batteries-can-deliver-firm-power-at-e78-mwh-says-ember": "2026-11-18",
       "pv-magazine.com/2026/11/18/european-solar-module-prices-face-additional-pressure-from-surplus-stock-cancelled-projects": "2026-11-18",
       "pv-tech.org/solar-materials-doubles-pv-recycling-capacity-germany": "2026-11-18",
@@ -834,52 +794,61 @@
       "pv-magazine-india.com/2026/11/27/greenvolt-power-breaks-ground-at-its-biggest-u-s-solar-and-battery-storage-project-to-date": "2026-11-27",
       "pv-magazine-usa.com/2026/11/27/section-232-solar-tariffs-take-effect-december-4-heres-what-the-industry-needs-to-know": "2026-11-27",
       "pv-magazine-usa.com/2026/11/27/greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck": "2026-11-27",
-      "pv-magazine.com/2026/11/27/greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck": "2026-11-27"
+      "pv-magazine.com/2026/11/27/greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck": "2026-11-27",
+      "pv-magazine.com/2026/11/28/romanian-solar-and-storage-what-gets-financed-and-built": "2026-11-28",
+      "pv-magazine.com/2026/11/28/germanys-solar-generation-tops-100-twh-in-2026": "2026-11-28",
+      "energy-storage.news/bess-industry-buzz-battery-tests-questioned-hugs-at-re-ipp-exit-crisis-and-europes-battery-race-loss": "2026-11-28",
+      "pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa": "2026-11-28",
+      "pv-magazine.com/2026/11/27/japans-30th-solar-auction-allocates-27-7-mw-of-pv-capacity": "2026-11-28",
+      "pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites": "2026-11-28",
+      "pv-magazine.com/2026/11/28/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites": "2026-11-28",
+      "pv-tech.org/african-solar-cells-modules-production-us-exports": "2026-11-28",
+      "pv-tech.org/vena-energy-us113-million-loan-114mw-indonesia-portfolio": "2026-11-28"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-11-27"
+        "last_ok": "2026-11-28"
       }
     },
     "alerts": {},
