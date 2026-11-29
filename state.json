@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "spent_usd": 0.126242,
-  "requests": 48,
+  "requests": 49,
   "pv_tube": {
     "ledger": {
       "2026-09": 0.01426,
@@ -9,119 +9,6 @@
       "2026-11": 0.05046
     },
     "cache": {
-      "dc1f1cd1dd6aefbe": {
-        "summary": {
-          "title": "Wind power integration reduces hybrid system costs",
-          "main_point": "Adding wind power to solar and battery hybrid systems can lower the median cost of meeting 90% of electricity demand to $0.086/kWh.",
-          "bullets": [
-            "The median cost of meeting 90% of demand drops from $0.105/kWh to $0.086/kWh when wind is included in hybrid systems.",
-            "Wind power reduces the need for battery storage, with required capacity in Canada falling from 24 hours to 10 hours for 90% coverage."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-18"
-      },
-      "282beb5875b9a4da": {
-        "summary": {
-          "title": "European solar module prices face pressure from surplus stock",
-          "main_point": "European solar module prices remain under pressure due to excess production capacity and intense competition.",
-          "bullets": [
-            "Average transaction prices in September 2026 were approximately \u20ac0.114/W for bifacial TOPCon modules and \u20ac0.120/W for monofacial TOPCon modules.",
-            "Actual transaction prices vary based on factors including order volumes, brands, and technical specifications."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-18"
-      },
-      "ec11d49462275d74": {
-        "summary": {
-          "title": "Solar Materials doubles PV recycling capacity",
-          "main_point": "Solar Materials has opened a second recycling line in Magdeburg, increasing its annual processing capacity to 28,000 metric tons.",
-          "bullets": [
-            "The new line doubles the company's annual processing capacity."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-18"
-      },
-      "98802df7673833b9": {
-        "summary": {
-          "title": "Perovskite solar technology potential in India",
-          "main_point": "A study suggests perovskite solar technology could generate approximately $7.92 billion in domestic value addition in India over 15 years.",
-          "bullets": [
-            "The study by the Indian Solar Manufacturers Association and P3C Technology and Solution estimates the value at INR 74,000 crore ($7.92 billion).",
-            "Indian manufacturers are increasingly looking to diversify into energy storage and hybrid inverters due to pressure on solar module margins."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-18"
-      },
-      "f50059b842d5465f": {
-        "summary": {
-          "title": "New battery storage initiatives in India and Taiwan",
-          "main_point": "New battery storage projects and regulatory frameworks are being introduced in India and Taiwan to support grid stability.",
-          "bullets": [
-            "POWERGRID has issued two tenders for battery energy storage systems at the Talaricheruvu renewable energy project in Andhra Pradesh (Mercom India).",
-            "Taiwan's Ministry of Economic Affairs requires developers of grid-connected PV plants over 1 MW to install battery storage with a minimum capacity of 2.61 MWh per MW of rated storage power (pv magazine)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-18"
-      },
-      "98de3d1cb6366259": {
-        "summary": {
-          "title": "ADB expands solar and storage support in Bangladesh",
-          "main_point": "The Asian Development Bank is providing transaction advisory services for five additional solar and battery storage projects in Bangladesh.",
-          "bullets": [
-            "The expanded programme covers more than 1 GW of planned capacity across six projects.",
-            "The initiative is expected to mobilise more than $1 billion in private sector investment."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-18"
-      },
-      "797333bb520b0371": {
-        "summary": {
-          "title": "US Energy Storage Installations Cross 200 GWh: Report",
-          "main_point": "has surpassed 200 GWh of cumulative energy storage installations with 14.3 GWh of energy storage capacity added in the third quarter (Q3) of 2026, according to the U.S.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-18"
-      },
-      "685f445babee1cee": {
-        "summary": {
-          "title": "Inox Solar Americas and Nextnova advance manufacturing facilities",
-          "main_point": "New solar cell manufacturing facilities are advancing in North Carolina and Oklahoma.",
-          "bullets": [
-            "Inox Solar Americas has moved its 3 GW North Carolina plant into the equipment installation phase, targeting production in the second quarter of 2027 (pv magazine USA).",
-            "Nextnova has inaugurated a new solar cell manufacturing facility in Oklahoma City (Solar Power World)."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-18"
-      },
-      "07c4787a6bc268e4": {
-        "summary": {
-          "title": "ESS Inc files for bankruptcy as Stem Inc faces financial uncertainty",
-          "main_point": "ESS Inc has ceased operations and filed for Chapter 7 bankruptcy, while Stem Inc has raised concerns regarding its ability to continue as a going concern.",
-          "bullets": [
-            "ESS Tech, Inc. filed for Chapter 7 bankruptcy on November 13, 2026.",
-            "Stem Inc has sold its Athena software platform amid financial doubts."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-18"
-      },
       "2037fbb981094953": {
         "summary": {
           "title": "Solyco unveils 485 W full-black residential solar module",
@@ -659,21 +546,6 @@
       }
     },
     "shown": {
-      "pv-magazine-usa.com/2026/11/18/solar-wind-and-batteries-can-deliver-firm-power-at-e78-mwh-says-ember": "2026-11-18",
-      "pv-magazine.com/2026/11/18/european-solar-module-prices-face-additional-pressure-from-surplus-stock-cancelled-projects": "2026-11-18",
-      "pv-tech.org/solar-materials-doubles-pv-recycling-capacity-germany": "2026-11-18",
-      "mercomindia.com/energy-storage-will-be-indias-next-big-growth-opportunity-interview": "2026-11-18",
-      "pv-magazine.com/2026/11/18/perovskite-solar-technology-could-unlock-inr-74000-crore-in-domestic-value-addition-for-india-over-15-years-isma-p3c-study": "2026-11-18",
-      "mercomindia.com/powergrid-invites-bids-battery-storage-projects-andhra-pradesh": "2026-11-18",
-      "mercomindia.com/powergrid-tenders-battery-storage-projects-in-andhra-pradesh": "2026-11-18",
-      "pv-magazine.com/2026/11/18/taiwan-introduces-bidding-framework-for-storage-deployment-at-existing-pv-plants": "2026-11-18",
-      "pv-tech.org/adb-targets-us1-billion-investment-in-bangladeshs-1gw-solar-plus-storage-programme": "2026-11-18",
-      "pv-magazine.com/2026/11/18/adb-supports-1-gw-solar-storage-pipeline-in-bangladesh": "2026-11-18",
-      "mercomindia.com/us-energy-storage-installations-cross-200-gwh-report": "2026-11-18",
-      "energy-storage.news/us-energy-storage-deployments-for-first-nine-months-of-2026-up-20-from-last-year": "2026-11-18",
-      "pv-magazine-usa.com/2026/11/18/inox-solar-americas-advances-3-gw-north-carolina-cell-facility-to-equipment-installation-phase": "2026-11-18",
-      "solarpowerworldonline.com/2026/11/nextnova-unveils-solar-cell-manufacturing-facility": "2026-11-18",
-      "energy-storage.news/ess-inc-files-for-chapter-7-bankruptcy-stem-inc-flags-going-concern-doubts-amidst-athena-optimisation-platform-sale": "2026-11-18",
       "pv-magazine.com/2026/11/19/solyco-unveils-485-w-full-black-residential-solar-module-with-stainless-steel-protection": "2026-11-19",
       "energy-storage.news/italy-macse-2-0-to-see-higher-clearing-prices-lower-capex-impact-but-enel-will-still-bid-hard-again-developer-says": "2026-11-19",
       "energy-storage.news/most-bess-supply-industry-not-ready-for-eu-2027-battery-regulations-report": "2026-11-19",
@@ -808,47 +680,47 @@
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-11-28"
+        "last_ok": "2026-11-29"
       }
     },
     "alerts": {},
