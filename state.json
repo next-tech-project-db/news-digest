@@ -1,236 +1,14 @@
 {
-  "month": "2026-11",
-  "spent_usd": 0.129053,
-  "requests": 51,
+  "month": "2026-12",
+  "spent_usd": 0.006509,
+  "requests": 2,
   "pv_tube": {
     "ledger": {
-      "2026-09": 0.01426,
       "2026-10": 0.064795,
-      "2026-11": 0.053271
+      "2026-11": 0.053271,
+      "2026-12": 0.002542
     },
     "cache": {
-      "c1a17e5671ae0728": {
-        "summary": {
-          "title": "EQT to acquire Flatiron Energy and its 24 GWh project portfolio",
-          "main_point": "EQT has agreed to acquire U.S. battery storage developer Flatiron Energy from Hull Street Energy, adding a 24 GWh project portfolio to its existing storage investments.",
-          "bullets": [
-            "The acquisition is expected to close in the fourth quarter of 2026, subject to customary conditions and approvals.",
-            "Flatiron Energy's portfolio includes 6 GWh of long-term contracts awarded and 2 GWh under construction.",
-            "Financial terms of the transaction were not disclosed."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-20"
-      },
-      "106ae65513b8d33d": {
-        "summary": {
-          "title": "Spain solar project construction updates in Valladolid and Seville",
-          "main_point": "Construction work has been completed on solar projects in Valladolid and Seville, while a new project has commenced in the Northwest of Spain.",
-          "bullets": [
-            "The updates were announced by Lightsource and Green Arrow."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-20"
-      },
-      "863a560cf2cf67c9": {
-        "summary": {
-          "title": "Germany: operators progress over 4GWh of BESS towards construction ahead of year-end FID deadline",
-          "main_point": "Large-scale BESS projects in Germany have been progressed towards construction by Elements Green, Voltwise, EnBW, Green Flexibility, Flower and Dispatch totalling over 4GWh of capacity.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-20"
-      },
-      "f15cae04a0d62692": {
-        "summary": {
-          "title": "JK Cement to Source Solar Power from Hero Future Energies\u2019s Karnataka Project",
-          "main_point": "Listen to this article JK Cement has announced a \u20b951.45 million (~$554,384.54) investment to acquire a 27% equity stake in Clean Renewable Energy KK 1E,",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-20"
-      },
-      "9d1f2fc9854a90d3": {
-        "summary": {
-          "title": "China grid-connects world\u2019s first artificial-cavern CAES plant",
-          "main_point": "The Yuanchu No. 1 compressed air energy storage station in Gansu province has achieved its first grid connection.",
-          "bullets": [
-            "The facility is rated at 300 MW/1,800 MWh and features four underground rock chambers excavated 110 meters below the surface.",
-            "Total investment for the project reached approximately CNY 2.5 billion ($368 million).",
-            "The plant is designed for an eight-hour charging cycle and six hours of continuous discharge, with a projected annual generation of 600 GWh."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-20"
-      },
-      "a9c69bfa448ebde4": {
-        "summary": {
-          "title": "China begins operating 195 km hydrogen pipeline",
-          "main_point": "A 195 km hydrogen pipeline connecting Darhan Muminggan United Banner with Baotou in Inner Mongolia has commenced operations.",
-          "bullets": [
-            "The pipeline has an approved annual transport capacity of 100,000 tons, with potential to increase to 240,000 tons.",
-            "Transport costs could be reduced from about CNY 13 ($1.83)/kg via tube trailer to approximately CNY 3/kg.",
-            "ACME Group has reached a final investment decision on a $3.6 billion green ammonia project in Odisha, India."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-20"
-      },
-      "0d83adc08b3a1e57": {
-        "summary": {
-          "title": "Tesla plans $3.1 billion polysilicon facility in Texas",
-          "main_point": "Tesla has applied for a property tax limitation to build a $3.1 billion polysilicon refinery in Nueces County, Texas.",
-          "bullets": [
-            "The facility is intended to produce ultra-high-purity polysilicon for solar cells as part of a vertically integrated manufacturing platform.",
-            "Tesla stated it would not build the plant in Texas without the tax incentive and is assessing other locations."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-20"
-      },
-      "8c931b0e807edcd3": {
-        "summary": {
-          "title": "Delta showcases energy infrastructure systems for AI data centers",
-          "main_point": "Delta presented integrated energy infrastructure, including battery energy storage and solid-state transformers, at the RE+ 2026 event.",
-          "bullets": [
-            "The showcase included prefabricated solid-state transformer DC power systems designed for 800 VDC AI infrastructure.",
-            "Delta's microgrid systems are designed to coordinate utility power, onsite generation, and battery storage to manage peak loads."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-20"
-      },
-      "7ca3ba4f752e6494": {
-        "summary": {
-          "title": "Unigrid develops sodium-ion battery alternatives to lithium-ion",
-          "main_point": "San Diego-based Unigrid is developing sodium-ion battery technology as an alternative to lithium-ion for specific market segments.",
-          "bullets": [
-            "The company claims sodium-ion batteries offer better safety, longer cycle and calendar life, and higher thermal tolerance than lithium-ion.",
-            "The primary disadvantages noted for sodium-ion batteries are their weight and size requirements."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-20"
-      },
-      "f7d26e7bca07ca34": {
-        "summary": {
-          "title": "Women in Solar+ Europe celebrates men in the energy transition",
-          "main_point": "The Women in Solar+ Europe network marked International Men\u2019s Day by recognizing men who support gender inclusivity and diversity within the solar and energy storage industries.",
-          "bullets": [
-            "The network aims to celebrate men who challenge stereotypes and encourage professional growth regardless of gender.",
-            "The organization emphasizes that creating an inclusive industry is a shared responsibility."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-21"
-      },
-      "d84d061ebeeb8760": {
-        "summary": {
-          "title": "Spain introduces new sustainability requirements for data centers",
-          "main_point": "The Spanish government has approved a royal decree requiring data centers to meet new energy sustainability and environmental standards, including a mandate for 80% renewable electricity.",
-          "bullets": [
-            "Data center projects have secured grid access for 15 GW of capacity, with an additional 20 GW awaiting access.",
-            "The 15 GW of secured capacity includes 6 GW on the transmission network and 9 GW on distribution networks."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-21"
-      },
-      "e481aaadc13bdbf5": {
-        "summary": {
-          "title": "Nowy Nissan Leaf za 150 tys. z\u0142. Czy warto?",
-          "main_point": "Pierwszy Nissan Leaf, kt\u00f3ry zadebiutowa\u0142 w 2009 roku, by\u0142 jednym z tych samochod\u00f3w, kt\u00f3re za 30 lat b\u0119d\u0105 sta\u0142y w gara\u017cach kolekcjoner\u00f3w klasyk\u00f3w.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-21"
-      },
-      "dea14c057c88f242": {
-        "summary": {
-          "title": "India commissions 21.7 GW of solar parks and expands capacity",
-          "main_point": "India has commissioned 21.70 GW of solar projects through solar parks and Ultra Mega Renewable Energy Power Parks, with an additional 20 GW in the pipeline.",
-          "bullets": [
-            "Juniper Green Energy commissioned a 109 MWp solar component in Maharashtra and 95 MWh of BESS capacity in Rajasthan.",
-            "Juniper Green Energy's total operational portfolio has reached 2.95 GWp of renewable energy and 698 MWh of BESS."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-21"
-      },
-      "63a73664836fa620": {
-        "summary": {
-          "title": "Global Energy Storage Alliance launched at COP31",
-          "main_point": "The Global Energy Storage Alliance was launched in Antalya, Turkey, featuring 27 co-initiating organizations from the battery and energy sectors.",
-          "bullets": [
-            "Founding organizations include the China Energy Storage Alliance, the China Renewable Energy Engineering Institute, and China Southern Power Grid Energy Storage Co.",
-            "Co-initiators include companies such as CATL, BYD Energy Storage, EVE Energy, Hithium, Sungrow, and ACWA Power.",
-            "The Solar Energy Corporation of India has invited bids to select a trading partner for its 65.8 GW renewable energy portfolio."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-21"
-      },
-      "c2a93f31aa42dc78": {
-        "summary": {
-          "title": "Solid-state battery patent filings reach record high in 2024",
-          "main_point": "Global patent filings for solid-state batteries rose 16% to a record 2,230 in 2024, while lithium-ion battery patents declined by nearly 15% to 2,092.",
-          "bullets": [
-            "South Korea led global solid-state filings in 2024 with 873 applications, overtaking Japan, which recorded 605.",
-            "South Korea's filings represented a nearly 50% year-on-year surge, driven largely by Samsung SDI."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-21"
-      },
-      "be3353576f90d5b3": {
-        "summary": {
-          "title": "Unigrid promotes sodium-ion batteries as alternative to lithium-ion",
-          "main_point": "San Diego-based Unigrid is developing sodium-ion battery technology, highlighting advantages in safety, cycle life, and thermal tolerance.",
-          "bullets": [
-            "The company notes that sodium-ion chemistries are non-flammable and perform well in extreme temperatures.",
-            "The primary disadvantages of the technology are that the batteries are heavier and occupy more space than lithium-ion alternatives."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-21"
-      },
-      "cd3cf090cfad6aef": {
-        "summary": {
-          "title": "The U.S. solar manufacturing landscape in 2026",
-          "main_point": "There is a group of about 40 companies that are actively producing silicon PV components in the United States, from polysilicon to modules, each with a different growth model out to 2030.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-21"
-      },
-      "d1a5111318af2912": {
-        "summary": {
-          "title": "Tariffs, taxes and a BESS price rise",
-          "main_point": "US tariffs on battery energy storage system (BESS) imports rank among the steepest worldwide.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-21"
-      },
       "496d6c41b34374ef": {
         "summary": {
           "title": "Co-location of solar and storage discussed in Central and Eastern Europe",
@@ -541,36 +319,114 @@
         },
         "mode": "ai",
         "date": "2026-11-30"
+      },
+      "4736a92bf1de4c15": {
+        "summary": {
+          "title": "HSBC acquires ib vogt\u2019s Australian renewable energy business",
+          "main_point": "HSBC Asset Management has signed an agreement to purchase ib vogt\u2019s Australian business, which includes a 4 GW pipeline of solar and battery projects.",
+          "bullets": [
+            "The acquisition includes over 2 GW of advanced projects and 2 GW of early-stage assets.",
+            "The portfolio features projects such as the 120 MW/480 MWh Wagga North BESS and the 288 MW Cimitiere Plains Solar Farm."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-02"
+      },
+      "5c6fc9cf080d5274": {
+        "summary": {
+          "title": "TotalEnergies Acquires 450 MW Solar and 150 MW Storage Project in the UK",
+          "main_point": "Listen to this article TotalEnergies, a diversified multinational energy company, has completed the acquisition of the Steeple solar and battery storage project in the U.K.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-02"
+      },
+      "591824a34fc69f1e": {
+        "summary": {
+          "title": "Insolvency proceedings open for Enerparc AG",
+          "main_point": "The Hamburg District Court has opened insolvency proceedings for Enerparc AG and appointed Stefan Denkhaus as the insolvency administrator.",
+          "bullets": [
+            "More than 10 nonbinding offers have been submitted for the company.",
+            "The insolvency administrator expects to notarize the sale of solar park portfolios and project pipelines in December 2026."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-02"
+      },
+      "ee511535d46c0be6": {
+        "summary": {
+          "title": "Freyr Energy secures $10 million loan for rooftop solar expansion",
+          "main_point": "Freyr Energy has received a $10 million term loan facility from Mirova to scale its rooftop solar inventory and expand its operations.",
+          "bullets": [
+            "The funding will support the procurement of solar panels, inverters, and other equipment.",
+            "Freyr Energy plans to expand its presence into 50 additional cities across India.",
+            "The company aims to achieve revenue of INR 3,000 crore over the five-year loan tenure."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-02"
+      },
+      "c8d3fe37f9c1d390": {
+        "summary": {
+          "title": "Daily News Wrap-Up: Solar Module Capacity Under ALMM Hits 231 GW",
+          "main_point": "The Ministry of New and Renewable Energy added 5,707 MW of solar module manufacturing capacity to the Approved List of Models and Manufacturers (ALMM) List-I, taking the cumulative enlisted capacity to 231.2 GW.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-02"
+      },
+      "02a74492f2eed2c6": {
+        "summary": {
+          "title": "Ahmedabad Municipal Corporation announces solar auction winners",
+          "main_point": "The Ahmedabad Municipal Corporation has selected winners for an auction to install 5 MW of grid-connected solar projects.",
+          "bullets": [
+            "The scope includes installation and five years of comprehensive operation and maintenance."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-02"
+      },
+      "0218623b53d345d2": {
+        "summary": {
+          "title": "97% of homeowners are interested in battery storage. Here\u2019s what to do about it.",
+          "main_point": "Only 3% of homeowners say they have no interest in battery storage.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-02"
+      },
+      "efd8a6edddb52241": {
+        "summary": {
+          "title": "Georgia Power plans 2,000 MW renewable and storage solicitation",
+          "main_point": "Georgia Power is preparing a request for proposals for approximately 2,000 MW of renewable and storage resources to be issued in 2027.",
+          "bullets": [
+            "The solicitation will include standalone renewables, paired storage projects, and up to 650 MW of carbon-free energy.",
+            "As of November 2026, Georgia has 7,786 MWdc of installed solar capacity and 3.1 GWh of energy storage capacity."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-02"
+      },
+      "61bcf165172077f2": {
+        "summary": {
+          "title": "How to turn drone data into a permit-ready roof model",
+          "main_point": "Not sure how many different ways we can say it: In solar, accuracy is job 1.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-02"
       }
     },
     "shown": {
-      "pv-magazine-usa.com/2026/11/20/eqt-to-acquire-flatiron-energy-picking-up-a-24-gwh-project-portfolio": "2026-11-20",
-      "pv-tech.org/spain-pv-projects-lightsource-green-arrow-valladolid-seville": "2026-11-20",
-      "energy-storage.news/germany-operators-4gwh-large-scale-bess-construction-fid-deadline": "2026-11-20",
-      "mercomindia.com/jk-cement-to-source-solar-power-from-hero-future-energiess-karnataka-project": "2026-11-20",
-      "pv-magazine-india.com/2026/11/19/armee-infotech-signs-mou-with-msedcl-to-develop-135-mw-solar-power-project-in-maharashtra": "2026-11-20",
-      "pv-magazine.com/2026/11/20/china-grid-connects-worlds-first-artificial-cavern-caes-plant": "2026-11-20",
-      "pv-magazine.com/2026/11/20/the-hydrogen-stream-china-starts-operating-195-km-hydrogen-pipeline": "2026-11-20",
-      "pv-tech.org/tesla-3-1-billion-polysilicon-facility-texas-2030": "2026-11-20",
-      "pv-magazine-usa.com/2026/11/19/tesla-seeks-texas-tax-break-for-3-1-billion-polysilicon-plant": "2026-11-20",
-      "pv-magazine-usa.com/2026/11/20/delta-bess-u-series-and-800-vdc-sst-power-system-target-space-savings-and-ai-load-swings": "2026-11-20",
-      "pv-magazine-usa.com/2026/11/20/unigrid-looks-to-fill-gaps-in-lithium-ion-storage-with-effective-sodium-ion-alternatives": "2026-11-20",
-      "pv-magazine.com/2026/11/20/proper-voltage-unigrid-unveil-sodium-ion-storage-solution-for-data-centers": "2026-11-20",
-      "pv-magazine.com/2026/11/21/celebrating-men-challenging-stereotypes-building-a-stronger-energy-future-together": "2026-11-21",
-      "pv-magazine.com/2026/11/21/spain-approves-new-data-center-rules-requiring-80-renewable-electricity": "2026-11-21",
-      "wysokienapiecie.pl/122971-nowy-nissan-leaf-za-150-tys-zl-czy-warto": "2026-11-21",
-      "mercomindia.com/india-commissions-21-7-gw-of-solar-parks-20-gw-more-in-pipeline": "2026-11-21",
-      "mercomindia.com/solar-to-meet-over-20-of-global-power-demand-by-2035-iea": "2026-11-21",
-      "pv-magazine-india.com/2026/11/20/juniper-green-energy-commissions-109-mwp-solar-component-of-hybrid-project-in-maharashtra-adds-95-mwh-of-bess-capacity-in-rajasthan": "2026-11-21",
-      "pv-tech.org/beyond-the-pli-scheme-whats-next-indias-solar-manufacturing-ambitions": "2026-11-21",
-      "pv-magazine.com/2026/11/21/catl-byd-acwa-among-co-initiators-of-storage-alliance-unveiled-at-cop31": "2026-11-21",
-      "mercomindia.com/seci-seeks-trading-partner-for-65-8-gw-renewable-energy-portfolio": "2026-11-21",
-      "mercomindia.com/delhi-metro-floats-solar-and-battery-storage-power-procurement-tender": "2026-11-21",
-      "pv-magazine.com/2026/11/21/battery-patents-solid-state-filings-surpass-lithium-ion-to-hit-record-high": "2026-11-21",
-      "pv-magazine.com/2026/11/21/unigrid-looks-to-fill-gaps-in-lithium-ion-storage-with-effective-sodium-ion-alternatives": "2026-11-21",
-      "pv-magazine.com/2026/11/21/the-us-solar-manufacturing-landscape-in-2026-2": "2026-11-21",
-      "pv-magazine-usa.com/2026/11/20/in-case-you-missed-it-solar-stories-of-the-week-3": "2026-11-21",
-      "pv-magazine.com/2026/11/21/tariffs-taxes-and-a-bess-price-rise": "2026-11-21",
       "energy-storage.news/italys-recent-electricity-market-decree-could-reduce-bess-revenues-in-2027-28": "2026-11-23",
       "pv-magazine.com/2026/11/23/europe-turns-negative-electricity-prices-into-a-flexibility-signal": "2026-11-23",
       "pv-magazine.com/2026/11/23/jordan-plans-200-mw-solar-100-mw-400-mwh-storage-projects": "2026-11-23",
@@ -676,52 +532,67 @@
       "pv-magazine-usa.com/2026/11/30/in-case-you-missed-it-solar-stories-of-the-week-4": "2026-11-30",
       "solarpowerworldonline.com/2026/11/nextpowers-journey-from-tracker-manufacturer-to-solar-technologies-company": "2026-11-30",
       "pv-magazine.com/2026/11/30/the-us-solar-manufacturing-landscape-in-2026": "2026-11-30",
-      "pv-magazine-usa.com/2026/11/30/global-electricity-generation-doubled-between-2000-and-2025-with-renewables-growing-more-than-twice-as-fast-as-all-other-sources": "2026-11-30"
+      "pv-magazine-usa.com/2026/11/30/global-electricity-generation-doubled-between-2000-and-2025-with-renewables-growing-more-than-twice-as-fast-as-all-other-sources": "2026-11-30",
+      "pv-magazine.com/2026/12/01/hsbc-buys-ib-vogts-australian-business-with-4-gw-pipeline": "2026-12-02",
+      "pv-tech.org/ib-vogt-sells-4gw-australian-solar-bess-business-to-hsbc": "2026-12-02",
+      "mercomindia.com/totalenergies-acquires-450-mw-solar-150mw-storage-project-uk": "2026-12-02",
+      "pv-magazine.com/2026/12/01/enerparc-insolvency-proceedings-open-as-investor-talks-advance": "2026-12-02",
+      "mercomindia.com/freyr-energy-secures-10-million-from-mirova-for-rooftop-solar-expansion": "2026-12-02",
+      "pv-magazine-india.com/2026/12/01/freyr-energy-secures-10-million-from-mirova-to-scale-rooftop-solar-inventory-and-expand-presence": "2026-12-02",
+      "pv-magazine.com/2026/12/01/philippines-looks-to-lower-rooftop-solar-installations-costs": "2026-12-02",
+      "mercomindia.com/daily-news-wrap-up-solar-module-capacity-under-almm-hits-231-gw": "2026-12-02",
+      "pv-magazine-india.com/2026/12/01/acme-solars-operational-capacity-reaches-3-34-gw-of-renewable-energy-and-6-98-gwh-of-bess": "2026-12-02",
+      "mercomindia.com/ahmedabad-municipal-corporation-announces-winners-5-mw-solar-auction": "2026-12-02",
+      "solarpowerworldonline.com/2026/12/97-of-homeowners-are-interested-in-battery-storage-heres-what-to-do-about-it": "2026-12-02",
+      "pv-magazine-usa.com/2026/12/01/from-solar-trackers-to-24-7-clean-energy-nextpower-eyes-7-5-billion-revenue-target-by-2030": "2026-12-02",
+      "pv-magazine-usa.com/2026/12/01/rfp-alert-georgia-power-seeks-roughly-2000-mw-of-renewable-and-storage-resources": "2026-12-02",
+      "solarpowerworldonline.com/2026/11/solar-power-world-2026-rising-stars": "2026-12-02",
+      "solarpowerworldonline.com/2026/12/how-to-turn-drone-data-into-a-permit-ready-roof-model": "2026-12-02"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-11-30"
+        "last_ok": "2026-12-02"
       }
     },
     "alerts": {},
