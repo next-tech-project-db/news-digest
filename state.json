@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.006509,
-  "requests": 2,
+  "spent_usd": 0.013243,
+  "requests": 4,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.002542
+      "2026-12": 0.00573
     },
     "cache": {
       "496d6c41b34374ef": {
@@ -424,6 +424,126 @@
         },
         "mode": "extractive",
         "date": "2026-12-02"
+      },
+      "9ed17ea50bcba1d8": {
+        "summary": {
+          "title": "BayWa r.e. to become independent company, rebrand as Neo r.e.",
+          "main_point": "German renewable energy company BayWa r.e. will rebrand as Neo r.e. on March 1, 2027, as part of a planned separation from shareholders BayWa AG and Energy Infrastructure Partners.",
+          "bullets": [
+            "The company has built around 600 wind turbines and installed more than 11 million solar modules over the past three decades.",
+            "The company has connected more than 7 GW of renewable energy capacity to the grid.",
+            "The rebranding will not affect existing projects, contractual relationships, customers, partners, or investors."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-03"
+      },
+      "a531810ae66ee8c5": {
+        "summary": {
+          "title": "First Nations group could take majority stake in Canadian solar factory",
+          "main_point": "The Southern Chiefs\u2019 Organization and RCT Solutions are exploring a joint venture for a solar panel and glass manufacturing facility in Manitoba, Canada.",
+          "bullets": [
+            "The Southern Chiefs\u2019 Organization could acquire up to 51% of the proposed joint venture.",
+            "Preliminary estimates for the investment are CAD 4.5 billion ($3.2 billion).",
+            "The project is estimated to create about 8,000 direct jobs and 17,000 indirect jobs."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-03"
+      },
+      "49ae52be4dc1e9ca": {
+        "summary": {
+          "title": "British Gas launches plug-in solar kits for UK households",
+          "main_point": "British Gas has introduced plug-in solar kits for UK households, starting at a price of GBP 649 ($844).",
+          "bullets": [
+            "The kits include two 465 W bifacial dual glass solar panels, one APsystems EZ1-M microinverter, and mounting hardware.",
+            "The Perlight solar panels feature n-type monocrystalline TOPcon cell technology with a reported efficiency of 23.27%.",
+            "The panels come with a 15-year product warranty and 30-year performance warranty, while the microinverter has a 12-year warranty."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-03"
+      },
+      "d08d98e1a108a73f": {
+        "summary": {
+          "title": "SECI announces winner of 5.5 MW rooftop solar auction and RJ Corp expands",
+          "main_point": "The Solar Energy Corporation of India announced a winner for a 5.5 MW rooftop solar auction, while RJ Corp announced plans for a solar manufacturing facility and a 2,500 MW solar portfolio in Africa.",
+          "bullets": [
+            "RJ Corp is investing INR 1,400 crore in a solar cell and module manufacturing facility in Andhra Pradesh with a planned annual capacity of 2.14 GW.",
+            "RJ Corp holds a 51% stake in the manufacturing joint venture with Solarfront Energy Industries.",
+            "The Africa Green Giant Programme involves a 2,500 MW AC solar portfolio with a total capital expenditure of approximately $1.5 billion."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-03"
+      },
+      "71ae7fb86d8470e2": {
+        "summary": {
+          "title": "Kabra commissions battery storage project and GK Energy incorporates new subsidiaries",
+          "main_point": "Kabra Extrusiontechnik has commissioned a 15 MWh battery energy storage project in Rajasthan, while GK Energy has established two new subsidiaries for renewable energy and storage.",
+          "bullets": [
+            "Kabra's 15 MWh project in Jaisalmer was executed on a turnkey basis.",
+            "GK Energy incorporated GK Energy BESS One Pvt Ltd and GK Energy BESS Two Pvt Ltd to focus on energy storage, battery manufacturing, and other clean energy services."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-03"
+      },
+      "ee05685df228098e": {
+        "summary": {
+          "title": "Vikram Solar named top performer in Kiwa PVEL scorecard",
+          "main_point": "Vikram Solar Ltd has been recognized as a top performer in the Kiwa PVEL PV Module Reliability Scorecard for the ninth year.",
+          "bullets": [
+            "The recognition covers the HYPERSOL G12R 132-cell module and the 96-cell Full Black module.",
+            "The modules were tested as part of the Product Qualification Program, which uses accelerated stress tests to simulate long-term field exposure."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-03"
+      },
+      "9c221091a9b1e2eb": {
+        "summary": {
+          "title": "US module prices rise following Section 232 trade rules",
+          "main_point": "Solar module prices in the United States are increasing due to the implementation of Section 232 trade rules, despite global manufacturing oversupply.",
+          "bullets": [
+            "Intertek CEA reports a global gap between manufacturing capacity and installation volume of 430 GW to 1,190 GW for 2026.",
+            "The Section 232 regime, effective December 4, introduces the country's first floor price on imports of polysilicon and its derivatives (PV Tech)."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-03"
+      },
+      "d92d88913cfa9362": {
+        "summary": {
+          "title": "US Congress passes energy permitting reform legislation",
+          "main_point": "The U.S. House of Representatives passed the Bipartisan American Affordability and Jobs Act of 2026, which overhauls federal energy and infrastructure permitting rules.",
+          "bullets": [
+            "The bill has been sent to President Donald Trump for his signature."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-03"
+      },
+      "a2e474ed2f56477f": {
+        "summary": {
+          "title": "Automated hail stow protects 452 MW solar project in Texas",
+          "main_point": "A 452 MW solar portfolio in West Texas maintained damage levels under 0.02% during a severe hail storm on June 5, 2025, using automated tracker controls.",
+          "bullets": [
+            "The Texas Solar Nova 1 and 2 projects utilized NX Horizon trackers with Hail Pro automation and NX Navigator software.",
+            "VDE Americas analysis indicates that 3-inch hail can fall in the project's region up to once every three years."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-03"
       }
     },
     "shown": {
@@ -547,52 +667,70 @@
       "pv-magazine-usa.com/2026/12/01/from-solar-trackers-to-24-7-clean-energy-nextpower-eyes-7-5-billion-revenue-target-by-2030": "2026-12-02",
       "pv-magazine-usa.com/2026/12/01/rfp-alert-georgia-power-seeks-roughly-2000-mw-of-renewable-and-storage-resources": "2026-12-02",
       "solarpowerworldonline.com/2026/11/solar-power-world-2026-rising-stars": "2026-12-02",
-      "solarpowerworldonline.com/2026/12/how-to-turn-drone-data-into-a-permit-ready-roof-model": "2026-12-02"
+      "solarpowerworldonline.com/2026/12/how-to-turn-drone-data-into-a-permit-ready-roof-model": "2026-12-02",
+      "pv-magazine.com/2026/12/02/baywa-r-e-to-become-independent-company-rebrand-as-neo-r-e": "2026-12-03",
+      "pv-magazine-usa.com/2026/12/02/first-nations-group-could-take-majority-stake-in-canadian-solar-factory": "2026-12-03",
+      "pv-magazine.com/2026/12/02/british-gas-launches-plug-in-solar-kits-for-uk-households": "2026-12-03",
+      "mercomindia.com/seci-announces-winner-of-its-5-5-mw-of-rooftop-solar-projects-auction": "2026-12-03",
+      "mercomindia.com/hescom-announces-winners-of-303-mw-solar-auction": "2026-12-03",
+      "pv-magazine-india.com/2026/12/02/rj-corp-forays-into-solar-manufacturing-and-renewable-energy-with-significant-investments-in-india-and-africa": "2026-12-03",
+      "mercomindia.com/kabra-commissions-15-mwh-battery-storage-project-in-rajasthan": "2026-12-03",
+      "pv-magazine-india.com/2026/12/02/gk-energy-sets-up-renewables-and-storage-subsidiaries": "2026-12-03",
+      "pv-magazine-india.com/2026/12/03/vikram-solar-named-top-performer-in-kiwa-pvels-mid-year-scorecard-update": "2026-12-03",
+      "pv-magazine.com/2026/12/02/sc-solar-launches-pib-dispensing-machine-for-solar-module-manufacturing": "2026-12-03",
+      "pv-magazine-india.com/2026/12/03/us-module-prices-reach-over-0-40-w-after-section-232-rules": "2026-12-03",
+      "pv-magazine.com/2026/12/02/u-s-module-prices-reach-over-0-40-per-watt-after-section-232-rules-as-global-oversupply-hits-430-gw-to-1190-gw": "2026-12-03",
+      "pv-magazine-usa.com/2026/12/02/u-s-module-prices-reach-over-0-40-per-watt-after-section-232-rules-as-global-oversupply-hits-430-gw-to-1190-gw": "2026-12-03",
+      "pv-tech.org/us-section-232-solar-explainer": "2026-12-03",
+      "pv-magazine-india.com/2026/12/02/global-solar-nears-650-gw-in-2026-while-15-u-s-tariffs-and-china-energy-standards-reshape-supply": "2026-12-03",
+      "solarpowerworldonline.com/2026/12/energy-permitting-reform-could-reshape-the-u-s-solar-market-but-with-trade-offs": "2026-12-03",
+      "pv-magazine-usa.com/2026/12/02/u-s-congress-passes-permitting-reform-law-overhauling-federal-energy-approvals": "2026-12-03",
+      "pv-magazine-usa.com/2026/12/02/automated-hail-stow-keeps-solar-damage-under-0-02-across-452-mw-in-west-texas-project": "2026-12-03"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-02"
+        "last_ok": "2026-12-03"
       }
     },
     "alerts": {},
