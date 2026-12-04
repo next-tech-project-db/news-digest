@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.013243,
-  "requests": 4,
+  "spent_usd": 0.020401,
+  "requests": 6,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.00573
+      "2026-12": 0.008686
     },
     "cache": {
       "496d6c41b34374ef": {
@@ -544,23 +544,124 @@
         },
         "mode": "ai",
         "date": "2026-12-03"
+      },
+      "5445bbde2f0b75b9": {
+        "summary": {
+          "title": "HydrogenPro files for bankruptcy following failed financing efforts",
+          "main_point": "Norwegian electrolyzer manufacturer HydrogenPro has filed for bankruptcy after failing to secure sufficient funding to continue operations beyond February 2027.",
+          "bullets": [
+            "The company cited project delays, regulatory uncertainty, and a slower-than-expected green hydrogen market as key factors in its financial difficulties.",
+            "Orica has secured a AUD 150 million ($99 million) government loan for its 50 MW Hunter Valley Hydrogen Hub in Australia."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-04"
+      },
+      "f6ed76bc373d5232": {
+        "summary": {
+          "title": "TotalEnergies completes acquisition of Shell\u2019s Dutch renewable energy business",
+          "main_point": "TotalEnergies has finalized the purchase of Shell\u2019s onshore renewable energy assets in the Netherlands, comprising six solar parks and one combined solar and wind site.",
+          "bullets": [
+            "The total installed capacity of the acquired portfolio is 253 MW.",
+            "The deal includes the Energiepark Pottendijk site in Emmen, which generates both solar and wind power."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-04"
+      },
+      "592aa74f7f5e4e40": {
+        "summary": {
+          "title": "JinkoSolar and JA Solar initiate patent lawsuits in Europe",
+          "main_point": "Chinese solar manufacturers have filed new patent infringement lawsuits in Europe, targeting competitors over TOPCon solar cell technology.",
+          "bullets": [
+            "JinkoSolar subsidiaries filed a lawsuit against Tongwei and SEC SolarEnergyConsult Energiesysteme GmbH regarding patent EP4372829B1.",
+            "The patent concerns surface microstructures on semiconductor substrates designed to improve solar cell performance."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-04"
+      },
+      "2089db173155d202": {
+        "summary": {
+          "title": "South Korea to fund grid storage and solar in 2027 climate budget",
+          "main_point": "South Korea\u2019s Ministry of Climate, Energy and Environment (MCEE) said its 2027 budget and fund plan has been confirmed at KRW 25.2 trillion ($19.1 billion), up 15.8% from this year\u2019s main budget of KRW 21.8 trillion.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-04"
+      },
+      "d2b8ebddd37f0db7": {
+        "summary": {
+          "title": "China connects 100 MW/400 MWh vanadium flow battery storage plant",
+          "main_point": "China Southern Power Grid Energy Storage has connected a 100 MW/400 MWh vanadium redox flow battery storage facility in Yunnan province.",
+          "bullets": [
+            "The Baohua Energy Storage Station represents an investment of approximately CNY 490 million ($72 million).",
+            "The project includes a 220 kV substation with a 150 MVA transformer and 10 km of transmission lines."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-04"
+      },
+      "434b12537df1fa27": {
+        "summary": {
+          "title": "Chinese power giants advance large-scale solar module procurement",
+          "main_point": "China Energy Investment Corp. and China Three Gorges Corp. have progressed with centralized solar module procurement programs for 2026 and 2027.",
+          "bullets": [
+            "CHN Energy launched prequalification for 6 GW of modules, requiring minimum conversion efficiencies between 23.2% and 23.8%.",
+            "China Three Gorges Corp. shortlisted six suppliers for 5.24 GW of capacity, with the lowest bid recorded at CNY 0.7088 ($0.104)/W."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-04"
+      },
+      "3dbaf185eaa9c866": {
+        "summary": {
+          "title": "Zelestra secures financing for Texas solar projects",
+          "main_point": "Zelestra has closed financing for utility-scale solar projects in Texas backed by long-term power purchase agreements with Meta.",
+          "bullets": [
+            "The projects total 500 MW (pv magazine USA) or 489 MW (PV Tech) of generation capacity.",
+            "The projects are scheduled for completion between June 2027 and May 2028."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-04"
+      },
+      "bbfc376f33afb941": {
+        "summary": {
+          "title": "Canadian Solar reports Q3 loss and U.S. clean energy investment trends",
+          "main_point": "Canadian Solar reported a net loss of US$321 million for the third quarter of 2026, while U.S. clean energy manufacturing saw $2.95 billion in new investments in October.",
+          "bullets": [
+            "Canadian Solar module shipments fell 31% in the third quarter of 2026.",
+            "U.S. clean energy manufacturing projects announced in October 2026 are expected to create at least 2,583 jobs.",
+            "Six U.S. clean energy projects were canceled or scaled back in October, affecting $205 million in investments."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-04"
+      },
+      "b166e862bdcd3825": {
+        "summary": {
+          "title": "Voltage Energy introduces modular microgrid system",
+          "main_point": "Voltage Energy has unveiled a deployable microgrid system featuring 64 kW of solar capacity and 224 kWh of battery storage.",
+          "bullets": [
+            "The system includes a foldable PV mounting structure and a power skid with lithium iron phosphate batteries.",
+            "It provides a maximum AC output of 36 kW and features an aerosol-based fire suppression system."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-04"
       }
     },
     "shown": {
-      "energy-storage.news/italys-recent-electricity-market-decree-could-reduce-bess-revenues-in-2027-28": "2026-11-23",
-      "pv-magazine.com/2026/11/23/europe-turns-negative-electricity-prices-into-a-flexibility-signal": "2026-11-23",
-      "pv-magazine.com/2026/11/23/jordan-plans-200-mw-solar-100-mw-400-mwh-storage-projects": "2026-11-23",
-      "pv-tech.org/jinkosolar-35-24-topcon-perovskite-tandem-cell-efficiency": "2026-11-23",
-      "pv-magazine-india.com/2026/11/23/jinkosolar-claims-35-24-efficiency-for-perovskite-silicon-tandem-solar-cell": "2026-11-23",
-      "mercomindia.com/west-bengal-invites-bids-for-rooftop-solar-projects": "2026-11-23",
-      "pv-magazine-india.com/2026/11/23/from-solar-panels-to-rural-transformation-making-model-solar-villages-work": "2026-11-23",
-      "mercomindia.com/cerc-waives-interstate-transmission-charges-for-166-mw-wind-solar-project": "2026-11-23",
-      "mercomindia.com/central-regulator-allows-ists-charges-waiver-for-150-mw-solar-project": "2026-11-23",
-      "pv-tech.org/sunpower-q3-revenue-growth-launches-522w-hjt-solar-panel": "2026-11-23",
-      "solarpowerworldonline.com/2026/11/steel-solar-panel-frames-hit-the-mainstream": "2026-11-23",
-      "pv-tech.org/first-solar-ceo-backs-bipartisan-support-trump-section-232-tariffs": "2026-11-23",
-      "solarpowerworldonline.com/2026/11/thornova-solar-and-nextpower-strengthen-strategic-cooperation": "2026-11-23",
-      "pv-magazine-usa.com/2026/11/23/u-s-solar-manufacturing-enters-the-third-wave": "2026-11-23",
       "mercomindia.com/ze-energy-acquires-59-mw-472-mwh-battery-storage-project-in-northern-italy": "2026-11-24",
       "pv-magazine.com/2026/11/24/cyprus-plans-to-deploy-over-300-mw-of-battery-storage": "2026-11-24",
       "pv-magazine.com/2026/11/24/solar-and-storage-insolvencies-hit-larger-german-companies": "2026-11-24",
@@ -685,52 +786,69 @@
       "pv-magazine-india.com/2026/12/02/global-solar-nears-650-gw-in-2026-while-15-u-s-tariffs-and-china-energy-standards-reshape-supply": "2026-12-03",
       "solarpowerworldonline.com/2026/12/energy-permitting-reform-could-reshape-the-u-s-solar-market-but-with-trade-offs": "2026-12-03",
       "pv-magazine-usa.com/2026/12/02/u-s-congress-passes-permitting-reform-law-overhauling-federal-energy-approvals": "2026-12-03",
-      "pv-magazine-usa.com/2026/12/02/automated-hail-stow-keeps-solar-damage-under-0-02-across-452-mw-in-west-texas-project": "2026-12-03"
+      "pv-magazine-usa.com/2026/12/02/automated-hail-stow-keeps-solar-damage-under-0-02-across-452-mw-in-west-texas-project": "2026-12-03",
+      "pv-magazine.com/2026/12/04/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy": "2026-12-04",
+      "pv-magazine.com/2026/12/04/totalenergies-closes-purchase-of-shells-dutch-solar-and-wind-parks": "2026-12-04",
+      "pv-magazine.com/2026/12/04/jinkosolar-files-patent-suit-against-tongwei-ja-solar-takes-legal-action-against-longi-in-europe": "2026-12-04",
+      "pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget": "2026-12-04",
+      "pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant": "2026-12-04",
+      "pv-magazine-india.com/2026/12/04/zetwerk-to-acquire-lithium-battery-solutions-company-ogo-energy-india": "2026-12-04",
+      "pv-magazine-india.com/2026/12/04/geon-commissions-15-mwh-bess-project-in-jaisalmer": "2026-12-04",
+      "pv-magazine-india.com/2026/12/03/tata-powers-bhivpuri-psp-secures-330-mw-2640-mwh-energy-storage-contract-from-sjvn": "2026-12-04",
+      "pv-magazine-india.com/2026/12/03/avaada-secures-260-mw-2080-mwh-pumped-hydro-storage-project-from-sjvn": "2026-12-04",
+      "pv-magazine.com/2026/12/04/chinese-pv-industry-brief-power-giants-advance-14-24-gw-of-solar-module-procurement": "2026-12-04",
+      "pv-magazine-usa.com/2026/12/04/zelestra-closes-financing-for-500-mw-of-meta-backed-texas-solar": "2026-12-04",
+      "pv-tech.org/zelestra-secures-us754-million-green-financing-for-489mw-texas-solar-portfolio": "2026-12-04",
+      "pv-tech.org/canadian-solar-q3-solar-module-shipments-fall-31": "2026-12-04",
+      "pv-magazine-usa.com/2026/12/03/solar-manufacturing-leads-nearly-3-billion-in-new-u-s-clean-energy-investments": "2026-12-04",
+      "pv-magazine-usa.com/2026/12/03/cables-transformers-and-switchgear-drive-majority-of-solar-insurance-claims-in-2026-analysis": "2026-12-04",
+      "pv-magazine-usa.com/2026/12/04/voltage-energy-unveils-deployable-microgrid-with-64-kw-of-solar-224-kwh-of-storage": "2026-12-04",
+      "pv-magazine-usa.com/2026/12/04/samsung-ships-first-u-s-made-lfp-storage-system": "2026-12-04"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-03"
+        "last_ok": "2026-12-04"
       }
     },
     "alerts": {},
