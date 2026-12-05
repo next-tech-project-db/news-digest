@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.020401,
-  "requests": 6,
+  "spent_usd": 0.027563,
+  "requests": 8,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.008686
+      "2026-12": 0.011266
     },
     "cache": {
       "496d6c41b34374ef": {
@@ -659,27 +659,124 @@
         },
         "mode": "ai",
         "date": "2026-12-04"
+      },
+      "72500974dbec4403": {
+        "summary": {
+          "title": "Standalone solar projects face financing difficulties in Germany",
+          "main_point": "A Trina Solar executive stated that standalone solar projects are largely unviable in Germany due to market conditions and financing pressures.",
+          "bullets": [
+            "Falling capture prices, negative electricity prices, and curtailment are complicating project financing.",
+            "Martin Supancic of Trina Solar described standalone PV as \"pretty much dead\" in Germany at this time."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-05"
+      },
+      "cf7d532e28abf77c": {
+        "summary": {
+          "title": "Cybersecurity expert warns of potential solar industry threats",
+          "main_point": "SolarDefend CEO Uri Sadot warned that the solar industry must urgently adopt advanced cybersecurity practices to prevent major incidents.",
+          "bullets": [
+            "Sadot stated that artificial intelligence is lowering the barrier to entry for hackers.",
+            "The industry is urged to adopt protection levels comparable to the financial services sector."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-05"
+      },
+      "6902bc0d05cdd7f0": {
+        "summary": {
+          "title": "German wholesale electricity prices reach record highs",
+          "main_point": "Low wind generation and high demand caused German wholesale electricity prices to hit record levels in the German-Luxembourg bidding zone.",
+          "bullets": [
+            "Day-ahead prices reached \u20ac994.19/MWh during a 15-minute period on Thursday (pv magazine).",
+            "Peak-load wholesale prices reached \u20ac786.69/MWh, the highest level since the bidding zone was introduced in October 2018 (pv magazine)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-05"
+      },
+      "bd515dcf57639bc1": {
+        "summary": {
+          "title": "Zetwerk to acquire OGO Energy India",
+          "main_point": "Zetwerk Manufacturing Businesses is acquiring 100% of OGO Energy India to expand its capabilities in battery storage and power electronics.",
+          "bullets": [
+            "The acquisition is valued at \u20b980 million (Mercom India) or INR 8 crore (pv magazine India).",
+            "The deal includes 98,04,500 equity shares priced at INR 10 each (pv magazine India)."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-05"
+      },
+      "3c3a63f256a7b904": {
+        "summary": {
+          "title": "RJ Corp enters solar manufacturing and power generation",
+          "main_point": "Conglomerate RJ Corp announced investments in solar cell and module manufacturing in India and solar power generation in Africa.",
+          "bullets": [
+            "India's total installed renewable energy capacity reached 308.02 GW as of September 2026 (pv magazine India).",
+            "Domestic solar module manufacturing capacity in India grew from 2.3 GW in 2014 to approximately 225 GW by October 2026 (pv magazine India)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-05"
+      },
+      "5300449c190c502d": {
+        "summary": {
+          "title": "Global solar capacity reaches nearly 3 TW",
+          "main_point": "Worldwide solar installations reached approximately 690 GW in 2025, bringing cumulative capacity to nearly 3 TW.",
+          "bullets": [
+            "China accounted for about 60% of new capacity in 2025.",
+            "Asia and the Pacific represented nearly three quarters of new global installations."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-05"
+      },
+      "850c78f9744786eb": {
+        "summary": {
+          "title": "US energy legislation and Canadian Solar financial results",
+          "main_point": "The US Congress passed the Bipartisan American Affordability and Jobs Act, while Canadian Solar reported a quarterly loss.",
+          "bullets": [
+            "The Bipartisan American Affordability and Jobs Act passed the House in a 249-176 vote (pv magazine USA).",
+            "Canadian Solar reported a net loss of US$321 million for the third quarter of 2026 (PV Tech)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-05"
+      },
+      "9b3ea25e74ff86fd": {
+        "summary": {
+          "title": "Challenges in commercializing perovskite-silicon tandem solar cells",
+          "main_point": "Manufacturers are navigating technical hurdles in scaling two-terminal perovskite-silicon tandem devices, leading some to explore four-terminal alternatives.",
+          "bullets": [
+            "Two-terminal designs offer potential efficiency and energy yield benefits."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-05"
+      },
+      "d94fa4376ce15114": {
+        "summary": {
+          "title": "President Trump signs BAAJA into law",
+          "main_point": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 into law.",
+          "bullets": [
+            "The legislation impacts the BESS, renewable energy, oil, and gas industries."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-05"
       }
     },
     "shown": {
-      "mercomindia.com/ze-energy-acquires-59-mw-472-mwh-battery-storage-project-in-northern-italy": "2026-11-24",
-      "pv-magazine.com/2026/11/24/cyprus-plans-to-deploy-over-300-mw-of-battery-storage": "2026-11-24",
-      "pv-magazine.com/2026/11/24/solar-and-storage-insolvencies-hit-larger-german-companies": "2026-11-24",
-      "pv-tech.org/pv-tech-research-upstream-sourcing-inverter-cybersecurity": "2026-11-24",
-      "pv-tech.org/pv-inverter-pcs-cybersecurity-structural-risk": "2026-11-24",
-      "pv-magazine.com/2026/11/24/france-may-tie-5-5-solar-vat-rate-to-rg5-hail-resistance": "2026-11-24",
-      "mercomindia.com/ntpc-invites-bids-to-replace-solar-modules-at-telangana-project": "2026-11-24",
-      "mercomindia.com/bihar-invites-bids-for-solar-projects-with-battery-storage": "2026-11-24",
-      "mercomindia.com/recpdcl-invites-bids-for-rooftop-solar-projects-icar-institutes": "2026-11-24",
-      "pv-magazine-india.com/2026/11/23/sjvn-commissions-45-mw-solar-in-assam": "2026-11-24",
-      "mercomindia.com/nvvn-invites-bids-for-battery-energy-storage-projects": "2026-11-24",
-      "pv-magazine-india.com/2026/11/23/indias-battery-storage-boom-needs-an-honesty-problem-solved-before-it-needs-more-gigawatt-hours": "2026-11-24",
-      "mercomindia.com/maharashtra-approves-tariffs-for-4000-mwh-battery-storage-procurement": "2026-11-24",
-      "mercomindia.com/energy-vault-closes-78-million-texas-storage-project": "2026-11-24",
-      "pv-magazine-usa.com/2026/11/24/energy-vault-closes-78-million-financing-for-300-mwh-texas-bess": "2026-11-24",
-      "energy-storage.news/cmblu-highlights-community-participation-in-california-long-duration-non-lithium-battery-project-for-tribal-and-desert-community-resilience": "2026-11-24",
-      "pv-magazine-usa.com/2026/11/24/standard-solar-two-decades-of-distributed-solar": "2026-11-24",
-      "pv-tech.org/enel-317mw-south-carolina-solar-pv-portfolio-acquisition": "2026-11-24",
       "pv-magazine.com/2026/11/25/ress-6-provisional-results-solar-pv-ireland": "2026-11-25",
       "pv-magazine.com/2026/11/25/italy-awards-16-gwh-of-battery-storage-in-second-auction": "2026-11-25",
       "pv-magazine.com/2026/11/25/belgium-forecast-to-reach-28-6-gw-of-solar-by-2035": "2026-11-25",
@@ -803,52 +900,67 @@
       "pv-magazine-usa.com/2026/12/03/solar-manufacturing-leads-nearly-3-billion-in-new-u-s-clean-energy-investments": "2026-12-04",
       "pv-magazine-usa.com/2026/12/03/cables-transformers-and-switchgear-drive-majority-of-solar-insurance-claims-in-2026-analysis": "2026-12-04",
       "pv-magazine-usa.com/2026/12/04/voltage-energy-unveils-deployable-microgrid-with-64-kw-of-solar-224-kwh-of-storage": "2026-12-04",
-      "pv-magazine-usa.com/2026/12/04/samsung-ships-first-u-s-made-lfp-storage-system": "2026-12-04"
+      "pv-magazine-usa.com/2026/12/04/samsung-ships-first-u-s-made-lfp-storage-system": "2026-12-04",
+      "pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany": "2026-12-05",
+      "pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl": "2026-12-05",
+      "pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes": "2026-12-05",
+      "mercomindia.com/zetwerk-to-acquire-100-stake-in-battery-storage-manufacturer-ogo-energy": "2026-12-05",
+      "pv-magazine-india.com/2026/12/04/oriano-clean-energy-achieves-financial-closure-for-its-57-mw-ac-guvnl-solar-project-in-gujarat": "2026-12-05",
+      "mercomindia.com/rj-corp-enters-solar-manufacturing-and-power-generation-in-india-africa": "2026-12-05",
+      "pv-magazine-india.com/2026/12/04/indias-clean-energy-manufacturing-strengthening-the-domestic-supply-chain": "2026-12-05",
+      "pv-magazine-india.com/2026/12/04/indias-solar-growth-beyond-200-gw": "2026-12-05",
+      "pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down": "2026-12-05",
+      "pv-magazine-india.com/2026/12/04/china-wafer-prices-extend-declines-as-year-end-cash-flow-pressure-mounts": "2026-12-05",
+      "pv-magazine-india.com/2026/12/04/solar-set-to-overtake-coal-in-2034-and-gas-in-2035-say-analysts": "2026-12-05",
+      "pv-magazine-usa.com/2026/12/04/in-case-you-missed-it-solar-stories-of-the-week-1204": "2026-12-05",
+      "pv-magazine-usa.com/2026/12/04/new-jersey-new-york-and-oregon-lead-q3-2026-community-solar-growth": "2026-12-05",
+      "pv-magazine.com/2026/12/05/putting-two-and-two-together": "2026-12-05",
+      "energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory": "2026-12-05"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-04"
+        "last_ok": "2026-12-05"
       }
     },
     "alerts": {},
