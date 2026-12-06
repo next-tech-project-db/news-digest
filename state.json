@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.027563,
-  "requests": 8,
+  "spent_usd": 0.031244,
+  "requests": 10,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.011266
+      "2026-12": 0.011779
     },
     "cache": {
       "496d6c41b34374ef": {
@@ -774,26 +774,21 @@
         },
         "mode": "ai",
         "date": "2026-12-05"
+      },
+      "fa12a1f627e4cc6a": {
+        "summary": {
+          "title": "France proposes termination of legacy solar feed-in tariff contracts",
+          "main_point": "The French government plans to prematurely end 20-year solar power purchase contracts for 3.7 GW of capacity.",
+          "bullets": [
+            "Incentives are scheduled to end in February 2027 for systems 500 kW or larger, July 2027 for systems between 100 kW and 500 kW, and November 2027 for systems below 100 kW."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-06"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/11/25/ress-6-provisional-results-solar-pv-ireland": "2026-11-25",
-      "pv-magazine.com/2026/11/25/italy-awards-16-gwh-of-battery-storage-in-second-auction": "2026-11-25",
-      "pv-magazine.com/2026/11/25/belgium-forecast-to-reach-28-6-gw-of-solar-by-2035": "2026-11-25",
-      "pv-tech.org/standalone-solar-central-eastern-europe-storage-demand-growth": "2026-11-25",
-      "pv-magazine.com/2026/11/25/utmolight-unsw-achieve-19-6-efficiency-for-2-81-m%c2%b2-perovskite-solar-module": "2026-11-25",
-      "pv-magazine-india.com/2026/11/25/gokin-solar-launches-510-w-all-black-bc-panel-with-25-0-efficiency": "2026-11-25",
-      "pv-magazine.com/2026/11/25/poweroad-unveils-modular-lfp-battery-system-with-up-to-245-76-kwh-of-storage": "2026-11-25",
-      "mercomindia.com/ntpc-green-announces-winners-of-3-3-gwh-battery-storage-projects-auction": "2026-11-25",
-      "mercomindia.com/uttar-pradesh-regulator-approves-tariff-for-250-mwh-battery-storage-project": "2026-11-25",
-      "mercomindia.com/uttar-pradesh-regulator-adopts-tariff-for-500-mwh-battery-storage-project": "2026-11-25",
-      "pv-magazine-india.com/2026/11/25/cleantech-solar-signs-inr-8140-crore-mou-to-develop-1-1-gw-of-renewable-energy-projects-in-tamil-nadu": "2026-11-25",
-      "pv-magazine-india.com/2026/11/25/npcls-300-mw-round-the-clock-renewable-energy-tender-yields-tariffs-of-inr-4-43-4-44-kwh": "2026-11-25",
-      "pv-magazine-usa.com/2026/11/25/ugly-and-mishmashy-u-s-solar-policy-leaves-important-questions-unanswered": "2026-11-25",
-      "pv-magazine-usa.com/2026/11/25/beyond-silicons-ceiling-the-acceleration-of-perovskite-solar": "2026-11-25",
-      "pv-magazine-india.com/2026/11/25/u-s-solar-manufacturing-enters-the-third-wave": "2026-11-25",
-      "pv-magazine-usa.com/2026/11/25/second-nationwide-plug-in-solar-bill-introduced": "2026-11-25",
-      "energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy": "2026-11-25",
       "pv-tech.org/project-roundup-scatec-withdraws-288mw-solar-project-from-reipppp-construction-operations-in-us-italy": "2026-11-26",
       "pv-magazine.com/2026/11/26/norwegian-ipp-shifts-south-african-solar-project-to-corporate-buyers": "2026-11-26",
       "pv-magazine.com/2026/11/26/estonian-hybrid-park-energized-with-55-mw-250-mwh-battery": "2026-11-26",
@@ -915,52 +910,53 @@
       "pv-magazine-usa.com/2026/12/04/in-case-you-missed-it-solar-stories-of-the-week-1204": "2026-12-05",
       "pv-magazine-usa.com/2026/12/04/new-jersey-new-york-and-oregon-lead-q3-2026-community-solar-growth": "2026-12-05",
       "pv-magazine.com/2026/12/05/putting-two-and-two-together": "2026-12-05",
-      "energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory": "2026-12-05"
+      "energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory": "2026-12-05",
+      "pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar": "2026-12-06"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-05"
+        "last_ok": "2026-12-06"
       }
     },
     "alerts": {},
