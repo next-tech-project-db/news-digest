@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.042307,
-  "requests": 16,
+  "spent_usd": 0.049198,
+  "requests": 18,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.018717
+      "2026-12": 0.021403
     },
     "cache": {
       "d22e04232f916122": {
@@ -912,6 +912,115 @@
         },
         "mode": "extractive",
         "date": "2026-12-09"
+      },
+      "6377d04895b9df82": {
+        "summary": {
+          "title": "European Commission proposes measures to reduce inverter supply chain risks",
+          "main_point": "The European Commission has proposed a Diversification Instrument that could exclude high-risk inverter suppliers from EU-funded projects and impose trade measures on imports.",
+          "bullets": [
+            "The EU's dependency on inverters has reached 80% for solar panels and 60% for storage batteries.",
+            "The commission identified inverters and permanent magnets as priority areas for diversification efforts."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-10"
+      },
+      "5a46cdbd37cccfe3": {
+        "summary": {
+          "title": "German study compares co-located and standalone battery storage revenues",
+          "main_point": "A Suena Energy study found that co-located battery storage revenues are within 4% of standalone systems when using gray-power charging models.",
+          "bullets": [
+            "Green-power batteries generate 60.2% to 67.8% less marketing revenue than co-located gray-power batteries, excluding the market premium.",
+            "The study used backtests based on market data from July 1, 2025, to June 30, 2026."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-10"
+      },
+      "145b73fb5005d23c": {
+        "summary": {
+          "title": "Octopus, DTEK receive EC approval for Ukraine solar and storage JV",
+          "main_point": "The UK\u2019s Octopus Energy and its Ukrainian counterpart, DTEK, have received EC approval for a programme to deliver rooftop solar and battery storage systems to businesses and public institutions in the war-torn country.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-10"
+      },
+      "e4fb055960990073": {
+        "summary": {
+          "title": "AMPIN Energy Transition secures financing and BluPine Energy adopts AI platform",
+          "main_point": "AMPIN Energy Transition received \u20ac25 million in financing for expansion, while BluPine Energy will deploy an AI platform across its battery storage portfolio.",
+          "bullets": [
+            "The financing from Oesterreichische Entwicklungsbank AG brings its total commitment to AMPIN to \u20ac50 million.",
+            "Smartgrid Analytics will deploy its Solvyn AURA platform across BluPine Energy's battery storage systems, starting with 160 MWh of capacity."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-10"
+      },
+      "a30863fc3693fa53": {
+        "summary": {
+          "title": "India reports record battery storage growth and solar capacity expansion",
+          "main_point": "India added 13.8 GWh of battery energy storage capacity in the first nine months of 2026, while total solar capacity reached 150.26 GW by March 2026.",
+          "bullets": [
+            "The 13.8 GWh of battery storage added in the first nine months of 2026 is nearly 118 times the 116 MWh installed during the same period in 2025.",
+            "India's solar capacity grew from approximately 2.8 GW in 2014 to 150.26 GW in March 2026."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-10"
+      },
+      "2a49542f11c5c237": {
+        "summary": {
+          "title": "Egypt launches rooftop solar initiative for factories",
+          "main_point": "Egypt's Ministry of Industry has launched the Shams El-Sinaa initiative to finance up to 1 GW of rooftop solar capacity across 7,000 factories.",
+          "bullets": [
+            "The program offers financing at a 14% interest rate, with the Ministry of Finance covering the interest rate differential."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-10"
+      },
+      "8bd29a2e4ab84423": {
+        "summary": {
+          "title": "US solar capacity surpasses 300 GW as new projects come online",
+          "main_point": "Total U.S. solar capacity reached 310 GW following 10.4 GW of installations in the third quarter of 2026.",
+          "bullets": [
+            "Solar and energy storage accounted for 76% of all new generating capacity added to the U.S. grid through the third quarter.",
+            "Arevon Energy has commenced commercial operations at its 124MWdc Big Muddy Solar Project in Illinois."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-10"
+      },
+      "e707fe3bf7caf072": {
+        "summary": {
+          "title": "Otero County approves bonds for NextEra energy storage projects",
+          "main_point": "The Otero County Commission approved up to US$468 million in industrial revenue bonds for two NextEra Energy storage projects in New Mexico.",
+          "bullets": [
+            "The projects are located south of Alamogordo, New Mexico."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-10"
+      },
+      "814622ab0f0fc5d4": {
+        "summary": {
+          "title": "Why ageing PV projects deserve a second look",
+          "main_point": "PV Talk: As a growing number of US solar projects enter their teenage years, New York-based David Katz has launched Do Good Energy, a new solar company that upends industry perceptions of PV asset value.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-10"
       }
     },
     "shown": {
@@ -1045,52 +1154,70 @@
       "pv-tech.org/inox-solar-americas-987mw-module-supply-us-utility-solar-projects": "2026-12-09",
       "pv-magazine-india.com/2026/12/09/us-solar-capacity-tops-300-gw-as-developers-secure-250-gw-pipeline": "2026-12-09",
       "pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries": "2026-12-09",
-      "energy-storage.news/nextpower-energy-storage-targets-20-30-growth-standalone-division-gaining-traction-post-acquisition": "2026-12-09"
+      "energy-storage.news/nextpower-energy-storage-targets-20-30-growth-standalone-division-gaining-traction-post-acquisition": "2026-12-09",
+      "pv-tech.org/european-commission-diversifyeu-package-solar-inverter-supply-chain-risks": "2026-12-10",
+      "pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies": "2026-12-10",
+      "pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone": "2026-12-10",
+      "energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland": "2026-12-10",
+      "pv-tech.org/octopus-energy-detek-ec-approval-solar-storage-jv-ukraine": "2026-12-10",
+      "mercomindia.com/ampin-secures-e25-million-energy-storage-cell-manufacturing-expansion": "2026-12-10",
+      "pv-magazine-india.com/2026/12/10/smartgrid-analytics-to-deploy-solvyn-aura-platform-across-blupine-energys-battery-storage-portfolio": "2026-12-10",
+      "mercomindia.com/india-adds-record-13-8-gwh-of-battery-energy-storage-capacity-in-9m-2026": "2026-12-10",
+      "pv-magazine-india.com/2026/12/10/indias-solar-surge-what-will-define-the-next-phase-of-growth": "2026-12-10",
+      "pv-magazine-india.com/2026/12/10/coal-india-receives-loa-for-975-mw-solar-project-with-2540-mwh-battery-storage-in-rajasthan": "2026-12-10",
+      "pv-magazine.com/2026/12/10/nicaragua-targets-100-mw-of-battery-storage-capacity-by-june-2027": "2026-12-10",
+      "pv-magazine-india.com/2026/12/09/solaryaan-launches-aio-3h-all-in-one-solar-energy-storage-system-for-indian-homes": "2026-12-10",
+      "mercomindia.com/maharashtra-industrial-unit-cuts-power-costs-with-rooftop-solar-and-storage": "2026-12-10",
+      "pv-magazine-india.com/2026/12/10/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories": "2026-12-10",
+      "pv-magazine-usa.com/2026/12/10/utility-scale-project-roundup-michigan-grid-additions-illinois-solar-texas-corporate-procurement-and-more": "2026-12-10",
+      "pv-tech.org/arevon-puts-124mwdc-illinois-solar-project-into-commercial-operation": "2026-12-10",
+      "energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico": "2026-12-10",
+      "pv-tech.org/do-good-energy-ageing-pv-lifetime-value": "2026-12-10"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-09"
+        "last_ok": "2026-12-10"
       }
     },
     "alerts": {},
