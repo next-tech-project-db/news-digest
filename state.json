@@ -1,123 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.049198,
-  "requests": 18,
+  "spent_usd": 0.056481,
+  "requests": 20,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.021403
+      "2026-12": 0.024687
     },
     "cache": {
-      "d22e04232f916122": {
-        "summary": {
-          "title": "Premier Energies to acquire 10% stake in German firm RCT Space",
-          "main_point": "Indian solar manufacturer Premier Energies has agreed to purchase a 10% equity stake in Germany-based RCT Space to enter the space-grade solar market.",
-          "bullets": [
-            "The investment involves a mix of primary and secondary transactions and includes a technology partnership for R&D and manufacturing.",
-            "Premier Energies intends to produce space-grade solar cells at its existing PERC and TOPCon facilities in Hyderabad.",
-            "The companies plan to establish a joint R&D center in India utilizing RCT Space\u2019s patented technologies."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-11-30"
-      },
-      "3dc5f7e7e5d3614f": {
-        "summary": {
-          "title": "France Proposes Ending Feed-in Tariffs for 3.5 GW of Solar Projects",
-          "main_point": "The Government of France has proposed terminating legacy feed-in tariff contracts covering approximately 3.5 GW of solar power projects in phases between February and November 2027, citing excessive returns and incompatibility with European Union (EU) state aid requirements.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-30"
-      },
-      "6d56cd345748459d": {
-        "summary": {
-          "title": "\u2018Too much, too fast\u2019 or a \u2018landmark\u2019 scheme?: UK BESS firms debate LDES cap-and-floor",
-          "main_point": "UK BESS owner-operators Field, Zenob\u0113 and Gore Street Capital LDES discussed the government\u2019s LDES cap-and-floor at a recent panel discussion.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-30"
-      },
-      "45793dd12fa873aa": {
-        "summary": {
-          "title": "India installs 35.2 GW of solar capacity in first nine months of 2026",
-          "main_point": "India added approximately 35.2 GW of new solar capacity between January and September 2026, according to JMK Research.",
-          "bullets": [
-            "Utility-scale solar additions reached 24.4 GW, an 8% increase compared to the same period in 2025.",
-            "Rooftop solar installations grew 66% year on year to 9.8 GW, largely driven by the PM Surya Ghar: Muft Bijli Yojana subsidy scheme.",
-            "Off-grid solar additions declined 17% year on year to approximately 1 GW.",
-            "JMK Research projects 19.5 GW of new capacity will be added in the fourth quarter of 2026 and the first quarter of 2027."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-30"
-      },
-      "b3bb6978194dd6cb": {
-        "summary": {
-          "title": "India expands solar module manufacturing capacity under ALMM",
-          "main_point": "The Ministry of New and Renewable Energy has increased the cumulative capacity under the Approved List of Models and Manufacturers to 231.2 GW.",
-          "bullets": [
-            "The expansion follows the addition of 5,707 MW of solar module capacity to the list."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-30"
-      },
-      "c66ef93964b99284": {
-        "summary": {
-          "title": "BloombergNEF reports global solar market slump in 2026",
-          "main_point": "Bloomberg New Energy Finance states that the global solar PV market is experiencing an unprecedented slump due to market saturation and a downturn in Chinese deployments.",
-          "bullets": [
-            "The market is described as entering uncharted territory."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-11-30"
-      },
-      "4ca67b8a3cb87ab0": {
-        "summary": {
-          "title": "US solar generation trends and publication updates",
-          "main_point": "The United States generated 9.66% of its electricity from solar on a rolling 12-month basis through September 2026, with projections to exceed 10% by early 2027.",
-          "bullets": [
-            "Solar generation in the U.S. increased by almost 19% over the last year.",
-            "Solar Power World announced that its November 2026 issue will be the final regularly printed edition of the magazine."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-30"
-      },
-      "3b87974a20f6d5b5": {
-        "summary": {
-          "title": "The US solar manufacturing landscape in 2026",
-          "main_point": "There is a group of about 40 companies that are actively producing silicon PV components in the United States, from polysilicon to modules, each with a different growth model out to 2030.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-11-30"
-      },
-      "43c8ac8f2240350f": {
-        "summary": {
-          "title": "Global electricity generation and renewable energy growth from 2000 to 2025",
-          "main_point": "Global electricity generation reached 31.8 trillion kWh in 2025, with renewables accounting for 34% of the total generation mix.",
-          "bullets": [
-            "Renewable generation grew from 19% of the mix in 2000 to 34% in 2025, surpassing coal at 33%.",
-            "Renewables accounted for 7.7 trillion kWh of the 16.7 trillion kWh growth in global generation over the 25-year period."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-11-30"
-      },
       "4736a92bf1de4c15": {
         "summary": {
           "title": "HSBC acquires ib vogt\u2019s Australian renewable energy business",
@@ -1021,27 +912,127 @@
         },
         "mode": "extractive",
         "date": "2026-12-10"
+      },
+      "aee2c548e05fbf90": {
+        "summary": {
+          "title": "DTEK and Fluence deliver battery storage in Ukraine",
+          "main_point": "DTEK and Fluence have deployed 200 MW/400 MWh of battery energy storage across six sites in Ukraine, while Octopus Energy and DTEK received approval for a rooftop solar and storage program.",
+          "bullets": [
+            "DTEK and Fluence delivered 200 MW/400 MWh of battery energy storage system capacity across six sites in Ukraine (pv magazine)."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "2043f773bbd570c2": {
+        "summary": {
+          "title": "Silic\u00e9o Group acquires solar and EV charging provider Solengie",
+          "main_point": "France-based solar EPC and project development company Silic\u00e9o Group has acquired the solar photovoltaic installer Solengie.",
+          "bullets": [
+            "Silic\u00e9o Group, a France-based solar EPC and project development company, has acquired Solengie, a solar photovoltaic installer (Mercom India)."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "2380e6298d4b251d": {
+        "summary": {
+          "title": "EU selects eight solar projects for cross-border funding",
+          "main_point": "The European Commission has allocated \u20ac31.2 million to eight solar projects in Finland and Bulgaria totaling 500 MW of capacity.",
+          "bullets": [
+            "The 2026 call for the EU Renewable Energy Financing Mechanism had a \u20ac54.9 million budget financed by Luxembourg (pv magazine).",
+            "A total of \u20ac31.2 million was allocated to eight selected projects representing 500 MW of solar capacity (pv magazine).",
+            "Selected projects include a 99.9 MW agrivoltaic plant in Siikajoki receiving \u20ac4.89 million, a 90 MW project in Kajaani receiving \u20ac8.19 million, and a 65 MW project in Hartola receiving \u20ac4.25 million (pv magazine)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "94f8f8258da3475c": {
+        "summary": {
+          "title": "Sri Lanka battery tender prices drop as Japan secures supply",
+          "main_point": "Sri Lanka's second grid-scale battery tender saw a price reduction of 11% compared to the first round, while Saft signed a 200 MWh supply deal in Japan.",
+          "bullets": [
+            "Sri Lanka's second battery energy storage system tender received a bid of LKR 1.808 million per MW per month, 11% lower than the first round (pv magazine).",
+            "The second tender in Sri Lanka seeks 25 projects of 10 MW/40 MWh each, totaling 250 MW/1,000 MWh (pv magazine).",
+            "Saft will supply battery energy storage system equipment for two projects in Japan totaling 100 MW/200 MWh (Energy-Storage.news)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "05d53c7f41f0fa67": {
+        "summary": {
+          "title": "NLC India Renewables wins 1,000 MW solar and storage project",
+          "main_point": "NLC India Renewables has secured a contract for a 1,000 MW solar project integrated with 660 MW/2,640 MWh of battery storage in Rajasthan.",
+          "bullets": [
+            "NLC India Renewables received a Letter of Award for 1,000 MW of solar power integrated with 660 MW/2,640 MWh of battery energy storage at Pugal Solar Park (pv magazine India).",
+            "Maharashtra State Electricity Distribution Company has invited bids for battery energy storage systems on a build, own and operate basis (Mercom India)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "d984a84962d78ad3": {
+        "summary": {
+          "title": "China prepares policy package to support solar industry",
+          "main_point": "The Chinese government is developing a policy package to address grid integration and industry competition, while the industry moves toward consolidation.",
+          "bullets": [
+            "The National Energy Administration is preparing a policy package to support renewable energy development, focusing on grid integration and curbing excessive competition (pv magazine).",
+            "A solar module quality improvement initiative was launched on Dec. 10 by the CPIA and other organizations (pv magazine).",
+            "China's PV manufacturing market is beginning to rebalance as the industry moves from price wars to consolidation (PV Tech)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "27ea4b357cd97856": {
+        "summary": {
+          "title": "Arevon brings Illinois solar project online",
+          "main_point": "Arevon Energy has started commercial operations at its 124 MWdc Big Muddy Solar Project in Illinois.",
+          "bullets": [
+            "The 124 MWdc Big Muddy Solar Project in Jackson County, Illinois, has begun commercial operations (Solar Power World).",
+            "Canadian Solar reported a $321 million Q3 net loss (pv magazine USA)."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "9b3ac9994a682781": {
+        "summary": {
+          "title": "Rystad Energy forecasts 2027 renewable and storage growth",
+          "main_point": "Rystad Energy projects 462 GW of new solar and 159 GW of battery storage in 2027, predicting a shift in electricity price patterns.",
+          "bullets": [
+            "Rystad Energy expects 159 GW of new battery storage and 462 GW of solar capacity in 2027 (pv magazine USA)."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "6fe6ad9822c0dbbd": {
+        "summary": {
+          "title": "Survey finds C&I companies prioritizing onsite power",
+          "main_point": "A survey of 213 commercial and industrial power decision makers indicates that 51% plan to generate their own power for new or expanded facilities.",
+          "bullets": [
+            "82% of survey respondents identified power procurement as a business priority (pv magazine USA).",
+            "17% of facilities managed by respondents are currently fully powered by onsite generation, with expectations for this to reach 34% by 2035 (pv magazine USA).",
+            "52% of facilities are expected to draw at least 30% of their power from onsite generation by 2035 (pv magazine USA)."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
       }
     },
     "shown": {
-      "mercomindia.com/premier-energies-to-buy-10-stake-in-german-solar-firm-rct-space": "2026-11-30",
-      "pv-magazine-india.com/2026/11/30/premier-energies-enters-space-solar-market-with-10-stake-in-germanys-rct-space": "2026-11-30",
-      "pv-tech.org/premier-energies-enters-space-solar-market-stake-germanys-rct-space": "2026-11-30",
-      "pv-magazine-india.com/2026/11/30/eu-restrictions-on-inverters-could-cut-european-solar-deployment-by-up-to-6-says-wood-mackenzie": "2026-11-30",
-      "mercomindia.com/france-proposes-ending-feed-in-tariffs-for-3-5-gw-of-solar-projects": "2026-11-30",
-      "energy-storage.news/too-much-too-fast-or-a-landmark-scheme-uk-bess-firms-debate-ldes-cap-and-floor": "2026-11-30",
-      "mercomindia.com/bihar-invites-bids-to-install-rooftop-solar-systems-on-government-buildings": "2026-11-30",
-      "pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026": "2026-11-30",
-      "mercomindia.com/solar-module-manufacturing-capacity-under-almm-rises-to-231-gw": "2026-11-30",
-      "pv-magazine-india.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026": "2026-11-30",
-      "pv-magazine-india.com/2026/11/30/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa": "2026-11-30",
-      "pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026": "2026-11-30",
-      "solarpowerworldonline.com/2026/11/november-2026-magazine": "2026-11-30",
-      "pv-magazine-usa.com/2026/11/30/the-u-s-will-break-10-of-electricity-from-solar-in-the-coming-months": "2026-11-30",
-      "pv-magazine-usa.com/2026/11/30/in-case-you-missed-it-solar-stories-of-the-week-4": "2026-11-30",
-      "solarpowerworldonline.com/2026/11/nextpowers-journey-from-tracker-manufacturer-to-solar-technologies-company": "2026-11-30",
-      "pv-magazine.com/2026/11/30/the-us-solar-manufacturing-landscape-in-2026": "2026-11-30",
-      "pv-magazine-usa.com/2026/11/30/global-electricity-generation-doubled-between-2000-and-2025-with-renewables-growing-more-than-twice-as-fast-as-all-other-sources": "2026-11-30",
       "pv-magazine.com/2026/12/01/hsbc-buys-ib-vogts-australian-business-with-4-gw-pipeline": "2026-12-02",
       "pv-tech.org/ib-vogt-sells-4gw-australian-solar-bess-business-to-hsbc": "2026-12-02",
       "mercomindia.com/totalenergies-acquires-450-mw-solar-150mw-storage-project-uk": "2026-12-02",
@@ -1172,52 +1163,70 @@
       "pv-magazine-usa.com/2026/12/10/utility-scale-project-roundup-michigan-grid-additions-illinois-solar-texas-corporate-procurement-and-more": "2026-12-10",
       "pv-tech.org/arevon-puts-124mwdc-illinois-solar-project-into-commercial-operation": "2026-12-10",
       "energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico": "2026-12-10",
-      "pv-tech.org/do-good-energy-ageing-pv-lifetime-value": "2026-12-10"
+      "pv-tech.org/do-good-energy-ageing-pv-lifetime-value": "2026-12-10",
+      "pv-magazine.com/2026/12/11/projects-rapid-rollout": "2026-12-12",
+      "pv-magazine-india.com/2026/12/11/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing": "2026-12-12",
+      "mercomindia.com/siliceo-group-acquires-solar-and-ev-charging-solutions-provider-solengie": "2026-12-12",
+      "pv-magazine.com/2026/12/11/eu-cross-border-tender-backs-eight-solar-projects-in-finland-bulgaria": "2026-12-12",
+      "pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery": "2026-12-12",
+      "pv-magazine.com/2026/12/11/sri-lanka-plans-1-2-gw-of-batteries-as-storage-bid-drops-11": "2026-12-12",
+      "energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors": "2026-12-12",
+      "mercomindia.com/msedcl-invites-bids-for-battery-energy-storage-projects": "2026-12-12",
+      "pv-magazine-india.com/2026/12/11/nlc-india-renewables-secures-loa-for-1000-mw-solar-project-with-660-mw-2640-mwh-battery-storage": "2026-12-12",
+      "pv-magazine-india.com/2026/12/11/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027": "2026-12-12",
+      "pv-magazine.com/2026/12/11/chinese-pv-industry-brief-pv-exports-up-16-9-as-output-falls": "2026-12-12",
+      "pv-magazine-india.com/2026/12/11/gopin-semicon-to-expand-into-solar-ingot-and-wafer-manufacturing": "2026-12-12",
+      "pv-tech.org/china-pv-industry-review-2026-market-rebalancing-slump-not-over": "2026-12-12",
+      "pv-magazine-usa.com/2026/12/11/in-case-you-missed-it-solar-stories-of-the-week-5": "2026-12-12",
+      "solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois": "2026-12-12",
+      "pv-magazine-usa.com/2026/12/11/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027": "2026-12-12",
+      "pv-magazine-usa.com/2026/12/11/more-than-half-of-ci-companies-plan-to-pursue-onsite-power-as-grid-constraints-tighten-survey-finds": "2026-12-12",
+      "pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050": "2026-12-12"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-10"
+        "last_ok": "2026-12-11"
       }
     },
     "alerts": {},
