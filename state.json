@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.056481,
-  "requests": 20,
+  "spent_usd": 0.062033,
+  "requests": 22,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.024687
+      "2026-12": 0.026419
     },
     "cache": {
       "4736a92bf1de4c15": {
@@ -1030,6 +1030,76 @@
         },
         "mode": "ai",
         "date": "2026-12-12"
+      },
+      "70a02b32658583fe": {
+        "summary": {
+          "title": "Greece passes law allowing renewable energy sharing",
+          "main_point": "Greece has enacted legislation enabling households, businesses, and public entities to generate and share renewable energy.",
+          "bullets": [
+            "The law transposes EU Directive 2024/1711, allowing participants to manage energy sharing privately or through a third-party company.",
+            "Energy sharing schemes are capped at 6 MW of installed renewable energy or energy storage capacity.",
+            "Participants must ensure that energy sharing is not their primary commercial or professional activity."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "03a0918cd579bdb3": {
+        "summary": {
+          "title": "France considers 25 MW grid connections for hybrid solar and storage",
+          "main_point": "France\u2019s Energy Regulatory Commission (CRE) has issued a favorable opinion on a draft decree that would increase the maximum capacity for connecting hybrid generation and storage installations to distribution networks.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-12"
+      },
+      "7bd4e013427a49a5": {
+        "summary": {
+          "title": "DTEK and Fluence deliver battery storage capacity in Ukraine",
+          "main_point": "DTEK and Fluence have deployed 200 MW/400 MWh of battery energy storage across six sites in Ukraine.",
+          "bullets": [
+            "The project was recognized as the winner of the pv magazine Awards 2026 in the projects category."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "4256df406616f0af": {
+        "summary": {
+          "title": "Dubai selects winner for 3.2 GW solar and 9.6 GWh storage tender",
+          "main_point": "The Dubai Electricity and Water Authority has announced the winner of its tender for an integrated solar and battery project.",
+          "bullets": [
+            "The tender involves 3.2 GW of solar capacity and 9.6 GWh of energy storage."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "49661e758da9d1c9": {
+        "summary": {
+          "title": "Gujarat regulator upholds 30% limit on captive solar energy banking",
+          "main_point": "The Gujarat Electricity Regulatory Commission rejected a textile manufacturer's request to allow 100% banking of surplus captive solar energy.",
+          "bullets": [
+            "The commission maintained the 30% energy banking limit previously set by power distribution companies."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-12"
+      },
+      "0f0e3f57f4cc4add": {
+        "summary": {
+          "title": "In case you missed it: Solar stories of the week",
+          "main_point": "Analyst estimates SpaceX\u2019s first HJT solar cell manufacturing line at 0.7 GW, sees 30 GW buildout by 2031 A solar cell manufacturing equipment order from Singulus Technologies is expected to supply a new SpaceX facility in Bastrop, Texas.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-12"
       }
     },
     "shown": {
@@ -1181,52 +1251,59 @@
       "solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois": "2026-12-12",
       "pv-magazine-usa.com/2026/12/11/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027": "2026-12-12",
       "pv-magazine-usa.com/2026/12/11/more-than-half-of-ci-companies-plan-to-pursue-onsite-power-as-grid-constraints-tighten-survey-finds": "2026-12-12",
-      "pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050": "2026-12-12"
+      "pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050": "2026-12-12",
+      "pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power": "2026-12-12",
+      "pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects": "2026-12-12",
+      "pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage": "2026-12-12",
+      "mercomindia.com/dubai-selects-winner-of-3-2-gw-solar-9-6-gwh-energy-storage-auction": "2026-12-12",
+      "mercomindia.com/new-south-wales-awards-7-1-gw-renewable-15-6-gwh-storage-projects": "2026-12-12",
+      "pv-magazine-india.com/2026/12/11/beyond-spec-sheets-why-system-engineering-and-lifecycle-economics-will-define-solar-plus-storage": "2026-12-12",
+      "mercomindia.com/gerc-rejects-captive-solar-consumers-plea-for-100-surplus-energy-banking": "2026-12-12"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-11"
+        "last_ok": "2026-12-12"
       }
     },
     "alerts": {},
