@@ -1,119 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.062033,
-  "requests": 22,
+  "spent_usd": 0.065901,
+  "requests": 24,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.026419
+      "2026-12": 0.027015
     },
     "cache": {
-      "4736a92bf1de4c15": {
-        "summary": {
-          "title": "HSBC acquires ib vogt\u2019s Australian renewable energy business",
-          "main_point": "HSBC Asset Management has signed an agreement to purchase ib vogt\u2019s Australian business, which includes a 4 GW pipeline of solar and battery projects.",
-          "bullets": [
-            "The acquisition includes over 2 GW of advanced projects and 2 GW of early-stage assets.",
-            "The portfolio features projects such as the 120 MW/480 MWh Wagga North BESS and the 288 MW Cimitiere Plains Solar Farm."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-02"
-      },
-      "5c6fc9cf080d5274": {
-        "summary": {
-          "title": "TotalEnergies Acquires 450 MW Solar and 150 MW Storage Project in the UK",
-          "main_point": "Listen to this article TotalEnergies, a diversified multinational energy company, has completed the acquisition of the Steeple solar and battery storage project in the U.K.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-02"
-      },
-      "591824a34fc69f1e": {
-        "summary": {
-          "title": "Insolvency proceedings open for Enerparc AG",
-          "main_point": "The Hamburg District Court has opened insolvency proceedings for Enerparc AG and appointed Stefan Denkhaus as the insolvency administrator.",
-          "bullets": [
-            "More than 10 nonbinding offers have been submitted for the company.",
-            "The insolvency administrator expects to notarize the sale of solar park portfolios and project pipelines in December 2026."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-02"
-      },
-      "ee511535d46c0be6": {
-        "summary": {
-          "title": "Freyr Energy secures $10 million loan for rooftop solar expansion",
-          "main_point": "Freyr Energy has received a $10 million term loan facility from Mirova to scale its rooftop solar inventory and expand its operations.",
-          "bullets": [
-            "The funding will support the procurement of solar panels, inverters, and other equipment.",
-            "Freyr Energy plans to expand its presence into 50 additional cities across India.",
-            "The company aims to achieve revenue of INR 3,000 crore over the five-year loan tenure."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-02"
-      },
-      "c8d3fe37f9c1d390": {
-        "summary": {
-          "title": "Daily News Wrap-Up: Solar Module Capacity Under ALMM Hits 231 GW",
-          "main_point": "The Ministry of New and Renewable Energy added 5,707 MW of solar module manufacturing capacity to the Approved List of Models and Manufacturers (ALMM) List-I, taking the cumulative enlisted capacity to 231.2 GW.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-02"
-      },
-      "02a74492f2eed2c6": {
-        "summary": {
-          "title": "Ahmedabad Municipal Corporation announces solar auction winners",
-          "main_point": "The Ahmedabad Municipal Corporation has selected winners for an auction to install 5 MW of grid-connected solar projects.",
-          "bullets": [
-            "The scope includes installation and five years of comprehensive operation and maintenance."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-02"
-      },
-      "0218623b53d345d2": {
-        "summary": {
-          "title": "97% of homeowners are interested in battery storage. Here\u2019s what to do about it.",
-          "main_point": "Only 3% of homeowners say they have no interest in battery storage.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-02"
-      },
-      "efd8a6edddb52241": {
-        "summary": {
-          "title": "Georgia Power plans 2,000 MW renewable and storage solicitation",
-          "main_point": "Georgia Power is preparing a request for proposals for approximately 2,000 MW of renewable and storage resources to be issued in 2027.",
-          "bullets": [
-            "The solicitation will include standalone renewables, paired storage projects, and up to 650 MW of carbon-free energy.",
-            "As of November 2026, Georgia has 7,786 MWdc of installed solar capacity and 3.1 GWh of energy storage capacity."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-02"
-      },
-      "61bcf165172077f2": {
-        "summary": {
-          "title": "How to turn drone data into a permit-ready roof model",
-          "main_point": "Not sure how many different ways we can say it: In solar, accuracy is job 1.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-02"
-      },
       "9ed17ea50bcba1d8": {
         "summary": {
           "title": "BayWa r.e. to become independent company, rebrand as Neo r.e.",
@@ -1100,24 +995,35 @@
         },
         "mode": "extractive",
         "date": "2026-12-12"
+      },
+      "5d02b910be97a78d": {
+        "summary": {
+          "title": "HyperStrong showcases energy storage solutions for artificial intelligence data centers",
+          "main_point": "Energy storage manufacturer HyperStrong presented new utility-scale battery systems and solutions tailored for the power needs of artificial intelligence data centers at the RE+ conference.",
+          "bullets": [
+            "The company is targeting energy storage applications beyond traditional renewable energy projects.",
+            "The new systems are designed to address the complex power requirements of artificial intelligence data centers."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-13"
+      },
+      "38a7a9c985064fd8": {
+        "summary": {
+          "title": "Holliston activates solar-plus-storage project on former landfill",
+          "main_point": "The Town of Holliston and Onyx Renewables have activated a 3.4-megawatt solar-plus-storage installation on a former municipal landfill.",
+          "bullets": [
+            "The Marshall Street project combines solar generation with battery storage.",
+            "The installation is located on previously used municipal land in Holliston, Massachusetts."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-13"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/12/01/hsbc-buys-ib-vogts-australian-business-with-4-gw-pipeline": "2026-12-02",
-      "pv-tech.org/ib-vogt-sells-4gw-australian-solar-bess-business-to-hsbc": "2026-12-02",
-      "mercomindia.com/totalenergies-acquires-450-mw-solar-150mw-storage-project-uk": "2026-12-02",
-      "pv-magazine.com/2026/12/01/enerparc-insolvency-proceedings-open-as-investor-talks-advance": "2026-12-02",
-      "mercomindia.com/freyr-energy-secures-10-million-from-mirova-for-rooftop-solar-expansion": "2026-12-02",
-      "pv-magazine-india.com/2026/12/01/freyr-energy-secures-10-million-from-mirova-to-scale-rooftop-solar-inventory-and-expand-presence": "2026-12-02",
-      "pv-magazine.com/2026/12/01/philippines-looks-to-lower-rooftop-solar-installations-costs": "2026-12-02",
-      "mercomindia.com/daily-news-wrap-up-solar-module-capacity-under-almm-hits-231-gw": "2026-12-02",
-      "pv-magazine-india.com/2026/12/01/acme-solars-operational-capacity-reaches-3-34-gw-of-renewable-energy-and-6-98-gwh-of-bess": "2026-12-02",
-      "mercomindia.com/ahmedabad-municipal-corporation-announces-winners-5-mw-solar-auction": "2026-12-02",
-      "solarpowerworldonline.com/2026/12/97-of-homeowners-are-interested-in-battery-storage-heres-what-to-do-about-it": "2026-12-02",
-      "pv-magazine-usa.com/2026/12/01/from-solar-trackers-to-24-7-clean-energy-nextpower-eyes-7-5-billion-revenue-target-by-2030": "2026-12-02",
-      "pv-magazine-usa.com/2026/12/01/rfp-alert-georgia-power-seeks-roughly-2000-mw-of-renewable-and-storage-resources": "2026-12-02",
-      "solarpowerworldonline.com/2026/11/solar-power-world-2026-rising-stars": "2026-12-02",
-      "solarpowerworldonline.com/2026/12/how-to-turn-drone-data-into-a-permit-ready-roof-model": "2026-12-02",
       "pv-magazine.com/2026/12/02/baywa-r-e-to-become-independent-company-rebrand-as-neo-r-e": "2026-12-03",
       "pv-magazine-usa.com/2026/12/02/first-nations-group-could-take-majority-stake-in-canadian-solar-factory": "2026-12-03",
       "pv-magazine.com/2026/12/02/british-gas-launches-plug-in-solar-kits-for-uk-households": "2026-12-03",
@@ -1258,52 +1164,54 @@
       "mercomindia.com/dubai-selects-winner-of-3-2-gw-solar-9-6-gwh-energy-storage-auction": "2026-12-12",
       "mercomindia.com/new-south-wales-awards-7-1-gw-renewable-15-6-gwh-storage-projects": "2026-12-12",
       "pv-magazine-india.com/2026/12/11/beyond-spec-sheets-why-system-engineering-and-lifecycle-economics-will-define-solar-plus-storage": "2026-12-12",
-      "mercomindia.com/gerc-rejects-captive-solar-consumers-plea-for-100-surplus-energy-banking": "2026-12-12"
+      "mercomindia.com/gerc-rejects-captive-solar-consumers-plea-for-100-surplus-energy-banking": "2026-12-12",
+      "solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier": "2026-12-13",
+      "solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy": "2026-12-13"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-12"
+        "last_ok": "2026-12-13"
       }
     },
     "alerts": {},
