@@ -1,249 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.065901,
-  "requests": 24,
+  "spent_usd": 0.072617,
+  "requests": 26,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.027015
+      "2026-12": 0.029644
     },
     "cache": {
-      "9ed17ea50bcba1d8": {
-        "summary": {
-          "title": "BayWa r.e. to become independent company, rebrand as Neo r.e.",
-          "main_point": "German renewable energy company BayWa r.e. will rebrand as Neo r.e. on March 1, 2027, as part of a planned separation from shareholders BayWa AG and Energy Infrastructure Partners.",
-          "bullets": [
-            "The company has built around 600 wind turbines and installed more than 11 million solar modules over the past three decades.",
-            "The company has connected more than 7 GW of renewable energy capacity to the grid.",
-            "The rebranding will not affect existing projects, contractual relationships, customers, partners, or investors."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-03"
-      },
-      "a531810ae66ee8c5": {
-        "summary": {
-          "title": "First Nations group could take majority stake in Canadian solar factory",
-          "main_point": "The Southern Chiefs\u2019 Organization and RCT Solutions are exploring a joint venture for a solar panel and glass manufacturing facility in Manitoba, Canada.",
-          "bullets": [
-            "The Southern Chiefs\u2019 Organization could acquire up to 51% of the proposed joint venture.",
-            "Preliminary estimates for the investment are CAD 4.5 billion ($3.2 billion).",
-            "The project is estimated to create about 8,000 direct jobs and 17,000 indirect jobs."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-03"
-      },
-      "49ae52be4dc1e9ca": {
-        "summary": {
-          "title": "British Gas launches plug-in solar kits for UK households",
-          "main_point": "British Gas has introduced plug-in solar kits for UK households, starting at a price of GBP 649 ($844).",
-          "bullets": [
-            "The kits include two 465 W bifacial dual glass solar panels, one APsystems EZ1-M microinverter, and mounting hardware.",
-            "The Perlight solar panels feature n-type monocrystalline TOPcon cell technology with a reported efficiency of 23.27%.",
-            "The panels come with a 15-year product warranty and 30-year performance warranty, while the microinverter has a 12-year warranty."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-03"
-      },
-      "d08d98e1a108a73f": {
-        "summary": {
-          "title": "SECI announces winner of 5.5 MW rooftop solar auction and RJ Corp expands",
-          "main_point": "The Solar Energy Corporation of India announced a winner for a 5.5 MW rooftop solar auction, while RJ Corp announced plans for a solar manufacturing facility and a 2,500 MW solar portfolio in Africa.",
-          "bullets": [
-            "RJ Corp is investing INR 1,400 crore in a solar cell and module manufacturing facility in Andhra Pradesh with a planned annual capacity of 2.14 GW.",
-            "RJ Corp holds a 51% stake in the manufacturing joint venture with Solarfront Energy Industries.",
-            "The Africa Green Giant Programme involves a 2,500 MW AC solar portfolio with a total capital expenditure of approximately $1.5 billion."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-03"
-      },
-      "71ae7fb86d8470e2": {
-        "summary": {
-          "title": "Kabra commissions battery storage project and GK Energy incorporates new subsidiaries",
-          "main_point": "Kabra Extrusiontechnik has commissioned a 15 MWh battery energy storage project in Rajasthan, while GK Energy has established two new subsidiaries for renewable energy and storage.",
-          "bullets": [
-            "Kabra's 15 MWh project in Jaisalmer was executed on a turnkey basis.",
-            "GK Energy incorporated GK Energy BESS One Pvt Ltd and GK Energy BESS Two Pvt Ltd to focus on energy storage, battery manufacturing, and other clean energy services."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-03"
-      },
-      "ee05685df228098e": {
-        "summary": {
-          "title": "Vikram Solar named top performer in Kiwa PVEL scorecard",
-          "main_point": "Vikram Solar Ltd has been recognized as a top performer in the Kiwa PVEL PV Module Reliability Scorecard for the ninth year.",
-          "bullets": [
-            "The recognition covers the HYPERSOL G12R 132-cell module and the 96-cell Full Black module.",
-            "The modules were tested as part of the Product Qualification Program, which uses accelerated stress tests to simulate long-term field exposure."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-03"
-      },
-      "9c221091a9b1e2eb": {
-        "summary": {
-          "title": "US module prices rise following Section 232 trade rules",
-          "main_point": "Solar module prices in the United States are increasing due to the implementation of Section 232 trade rules, despite global manufacturing oversupply.",
-          "bullets": [
-            "Intertek CEA reports a global gap between manufacturing capacity and installation volume of 430 GW to 1,190 GW for 2026.",
-            "The Section 232 regime, effective December 4, introduces the country's first floor price on imports of polysilicon and its derivatives (PV Tech)."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-03"
-      },
-      "d92d88913cfa9362": {
-        "summary": {
-          "title": "US Congress passes energy permitting reform legislation",
-          "main_point": "The U.S. House of Representatives passed the Bipartisan American Affordability and Jobs Act of 2026, which overhauls federal energy and infrastructure permitting rules.",
-          "bullets": [
-            "The bill has been sent to President Donald Trump for his signature."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-03"
-      },
-      "a2e474ed2f56477f": {
-        "summary": {
-          "title": "Automated hail stow protects 452 MW solar project in Texas",
-          "main_point": "A 452 MW solar portfolio in West Texas maintained damage levels under 0.02% during a severe hail storm on June 5, 2025, using automated tracker controls.",
-          "bullets": [
-            "The Texas Solar Nova 1 and 2 projects utilized NX Horizon trackers with Hail Pro automation and NX Navigator software.",
-            "VDE Americas analysis indicates that 3-inch hail can fall in the project's region up to once every three years."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-03"
-      },
-      "5445bbde2f0b75b9": {
-        "summary": {
-          "title": "HydrogenPro files for bankruptcy following failed financing efforts",
-          "main_point": "Norwegian electrolyzer manufacturer HydrogenPro has filed for bankruptcy after failing to secure sufficient funding to continue operations beyond February 2027.",
-          "bullets": [
-            "The company cited project delays, regulatory uncertainty, and a slower-than-expected green hydrogen market as key factors in its financial difficulties.",
-            "Orica has secured a AUD 150 million ($99 million) government loan for its 50 MW Hunter Valley Hydrogen Hub in Australia."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-04"
-      },
-      "f6ed76bc373d5232": {
-        "summary": {
-          "title": "TotalEnergies completes acquisition of Shell\u2019s Dutch renewable energy business",
-          "main_point": "TotalEnergies has finalized the purchase of Shell\u2019s onshore renewable energy assets in the Netherlands, comprising six solar parks and one combined solar and wind site.",
-          "bullets": [
-            "The total installed capacity of the acquired portfolio is 253 MW.",
-            "The deal includes the Energiepark Pottendijk site in Emmen, which generates both solar and wind power."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-04"
-      },
-      "592aa74f7f5e4e40": {
-        "summary": {
-          "title": "JinkoSolar and JA Solar initiate patent lawsuits in Europe",
-          "main_point": "Chinese solar manufacturers have filed new patent infringement lawsuits in Europe, targeting competitors over TOPCon solar cell technology.",
-          "bullets": [
-            "JinkoSolar subsidiaries filed a lawsuit against Tongwei and SEC SolarEnergyConsult Energiesysteme GmbH regarding patent EP4372829B1.",
-            "The patent concerns surface microstructures on semiconductor substrates designed to improve solar cell performance."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-04"
-      },
-      "2089db173155d202": {
-        "summary": {
-          "title": "South Korea to fund grid storage and solar in 2027 climate budget",
-          "main_point": "South Korea\u2019s Ministry of Climate, Energy and Environment (MCEE) said its 2027 budget and fund plan has been confirmed at KRW 25.2 trillion ($19.1 billion), up 15.8% from this year\u2019s main budget of KRW 21.8 trillion.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-04"
-      },
-      "d2b8ebddd37f0db7": {
-        "summary": {
-          "title": "China connects 100 MW/400 MWh vanadium flow battery storage plant",
-          "main_point": "China Southern Power Grid Energy Storage has connected a 100 MW/400 MWh vanadium redox flow battery storage facility in Yunnan province.",
-          "bullets": [
-            "The Baohua Energy Storage Station represents an investment of approximately CNY 490 million ($72 million).",
-            "The project includes a 220 kV substation with a 150 MVA transformer and 10 km of transmission lines."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-04"
-      },
-      "434b12537df1fa27": {
-        "summary": {
-          "title": "Chinese power giants advance large-scale solar module procurement",
-          "main_point": "China Energy Investment Corp. and China Three Gorges Corp. have progressed with centralized solar module procurement programs for 2026 and 2027.",
-          "bullets": [
-            "CHN Energy launched prequalification for 6 GW of modules, requiring minimum conversion efficiencies between 23.2% and 23.8%.",
-            "China Three Gorges Corp. shortlisted six suppliers for 5.24 GW of capacity, with the lowest bid recorded at CNY 0.7088 ($0.104)/W."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-04"
-      },
-      "3dbaf185eaa9c866": {
-        "summary": {
-          "title": "Zelestra secures financing for Texas solar projects",
-          "main_point": "Zelestra has closed financing for utility-scale solar projects in Texas backed by long-term power purchase agreements with Meta.",
-          "bullets": [
-            "The projects total 500 MW (pv magazine USA) or 489 MW (PV Tech) of generation capacity.",
-            "The projects are scheduled for completion between June 2027 and May 2028."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-04"
-      },
-      "bbfc376f33afb941": {
-        "summary": {
-          "title": "Canadian Solar reports Q3 loss and U.S. clean energy investment trends",
-          "main_point": "Canadian Solar reported a net loss of US$321 million for the third quarter of 2026, while U.S. clean energy manufacturing saw $2.95 billion in new investments in October.",
-          "bullets": [
-            "Canadian Solar module shipments fell 31% in the third quarter of 2026.",
-            "U.S. clean energy manufacturing projects announced in October 2026 are expected to create at least 2,583 jobs.",
-            "Six U.S. clean energy projects were canceled or scaled back in October, affecting $205 million in investments."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-04"
-      },
-      "b166e862bdcd3825": {
-        "summary": {
-          "title": "Voltage Energy introduces modular microgrid system",
-          "main_point": "Voltage Energy has unveiled a deployable microgrid system featuring 64 kW of solar capacity and 224 kWh of battery storage.",
-          "bullets": [
-            "The system includes a foldable PV mounting structure and a power skid with lithium iron phosphate batteries.",
-            "It provides a maximum AC output of 36 kW and features an aerosol-based fire suppression system."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-04"
-      },
       "72500974dbec4403": {
         "summary": {
           "title": "Standalone solar projects face financing difficulties in Germany",
@@ -1021,44 +786,123 @@
         },
         "mode": "ai",
         "date": "2026-12-13"
+      },
+      "4cf6c2d3e1c6d3b2": {
+        "summary": {
+          "title": "EU proposes curbs on high-risk solar and storage inverter suppliers",
+          "main_point": "The European Commission has proposed excluding high-risk inverter suppliers from EU-funded clean energy projects to reduce foreign dependency.",
+          "bullets": [
+            "The proposal aims to strengthen domestic manufacturing capabilities within the European Union."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-15"
+      },
+      "2f41d152c08df23b": {
+        "summary": {
+          "title": "Rooftop PV study finds snow and frost reduce winter yield",
+          "main_point": "A study in southern Norway found that snow and frost can reduce winter solar yield by nearly 17%.",
+          "bullets": [
+            "Researchers monitored two 315 W IBC monocrystalline silicon modules between November 2025 and February 2026.",
+            "The study found that the Marion snow loss model systematically overestimated losses compared to field measurements."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-15"
+      },
+      "15dfa2b5ce6df20c": {
+        "summary": {
+          "title": "EU awards cross-border tender deals to 500MW solar PV capacity",
+          "main_point": "The European Union has selected eight projects in Finland and Bulgaria to receive \u20ac38.18 million in funding.",
+          "bullets": [
+            "The funding supports seven solar PV projects in Finland and one solar-plus-storage facility in Bulgaria.",
+            "The total funding amount is equivalent to US$41 million."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-15"
+      },
+      "e0112af86a31331d": {
+        "summary": {
+          "title": "KP Group to set up energy storage park in Gujarat",
+          "main_point": "KP Group has begun construction on an integrated battery manufacturing and energy storage park in Ajamnagar, Gujarat.",
+          "bullets": [
+            "The facility is planned to house 10 GWh of BESS assembly and 10 GWh of LFP cell manufacturing capacity (pv magazine India).",
+            "The first phase involves an investment of approximately INR 5,000 crore (pv magazine India)."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-15"
+      },
+      "7b6b33962dfe1805": {
+        "summary": {
+          "title": "Dr Reddy\u2019s to procure clean energy from AMPIN project",
+          "main_point": "AMPIN Energy Transition has signed a power purchase agreement with Dr. Reddy\u2019s Laboratories for a 68.8 MW wind-solar project.",
+          "bullets": [
+            "India is currently working toward a target of 500 GW of non-fossil fuel-based installed electricity capacity by 2030 (pv magazine India)."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-15"
+      },
+      "c7868dfe579c2c2a": {
+        "summary": {
+          "title": "Pace Digitek wins Coal India battery storage contract",
+          "main_point": "Pace Digitek Ltd has been awarded an EPC contract by Coal India Ltd for a 187.5 MW/750 MWh battery energy storage system in Telangana.",
+          "bullets": [
+            "The contract is valued at INR 10,737.37 million, including GST.",
+            "The project includes 15 years of operation and maintenance services and is scheduled for completion within 11 months."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-15"
+      },
+      "ab5b88e84dc5fd5e": {
+        "summary": {
+          "title": "US launches security probe into battery and energy storage imports",
+          "main_point": "The U.S. Department of Commerce has initiated an investigation into imports of batteries and their derivatives.",
+          "bullets": [
+            "U.S. utility-scale battery storage capacity reached 55.7 GW in September, with most growth driven by lithium-ion technology (pv magazine USA)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-15"
+      },
+      "fc744900ef229878": {
+        "summary": {
+          "title": "DEWA and Massachusetts town announce solar-plus-storage projects",
+          "main_point": "New solar-plus-storage projects have been announced in Dubai and Massachusetts.",
+          "bullets": [
+            "DEWA awarded a solar-plus-storage project with an LCOE of 2.485 US cents per kWh (PV Tech).",
+            "The Town of Holliston and Onyx Renewables activated a 3.4-MW solar-plus-storage project on a former municipal landfill (Solar Power World)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-15"
+      },
+      "c60e9b1097970d09": {
+        "summary": {
+          "title": "Hawaiian Electric secures $3 billion conditional DOE loan",
+          "main_point": "The U.S. Department of Energy has announced a $3 billion conditional loan commitment to Hawaiian Electric Company.",
+          "bullets": [
+            "The funding will support the 40 MW/160 MWh Waena Battery Energy Storage System and the repowering of the Waiau Power Plant.",
+            "The commitment is provided under the Energy Dominance Financing Program."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-15"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/12/02/baywa-r-e-to-become-independent-company-rebrand-as-neo-r-e": "2026-12-03",
-      "pv-magazine-usa.com/2026/12/02/first-nations-group-could-take-majority-stake-in-canadian-solar-factory": "2026-12-03",
-      "pv-magazine.com/2026/12/02/british-gas-launches-plug-in-solar-kits-for-uk-households": "2026-12-03",
-      "mercomindia.com/seci-announces-winner-of-its-5-5-mw-of-rooftop-solar-projects-auction": "2026-12-03",
-      "mercomindia.com/hescom-announces-winners-of-303-mw-solar-auction": "2026-12-03",
-      "pv-magazine-india.com/2026/12/02/rj-corp-forays-into-solar-manufacturing-and-renewable-energy-with-significant-investments-in-india-and-africa": "2026-12-03",
-      "mercomindia.com/kabra-commissions-15-mwh-battery-storage-project-in-rajasthan": "2026-12-03",
-      "pv-magazine-india.com/2026/12/02/gk-energy-sets-up-renewables-and-storage-subsidiaries": "2026-12-03",
-      "pv-magazine-india.com/2026/12/03/vikram-solar-named-top-performer-in-kiwa-pvels-mid-year-scorecard-update": "2026-12-03",
-      "pv-magazine.com/2026/12/02/sc-solar-launches-pib-dispensing-machine-for-solar-module-manufacturing": "2026-12-03",
-      "pv-magazine-india.com/2026/12/03/us-module-prices-reach-over-0-40-w-after-section-232-rules": "2026-12-03",
-      "pv-magazine.com/2026/12/02/u-s-module-prices-reach-over-0-40-per-watt-after-section-232-rules-as-global-oversupply-hits-430-gw-to-1190-gw": "2026-12-03",
-      "pv-magazine-usa.com/2026/12/02/u-s-module-prices-reach-over-0-40-per-watt-after-section-232-rules-as-global-oversupply-hits-430-gw-to-1190-gw": "2026-12-03",
-      "pv-tech.org/us-section-232-solar-explainer": "2026-12-03",
-      "pv-magazine-india.com/2026/12/02/global-solar-nears-650-gw-in-2026-while-15-u-s-tariffs-and-china-energy-standards-reshape-supply": "2026-12-03",
-      "solarpowerworldonline.com/2026/12/energy-permitting-reform-could-reshape-the-u-s-solar-market-but-with-trade-offs": "2026-12-03",
-      "pv-magazine-usa.com/2026/12/02/u-s-congress-passes-permitting-reform-law-overhauling-federal-energy-approvals": "2026-12-03",
-      "pv-magazine-usa.com/2026/12/02/automated-hail-stow-keeps-solar-damage-under-0-02-across-452-mw-in-west-texas-project": "2026-12-03",
-      "pv-magazine.com/2026/12/04/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy": "2026-12-04",
-      "pv-magazine.com/2026/12/04/totalenergies-closes-purchase-of-shells-dutch-solar-and-wind-parks": "2026-12-04",
-      "pv-magazine.com/2026/12/04/jinkosolar-files-patent-suit-against-tongwei-ja-solar-takes-legal-action-against-longi-in-europe": "2026-12-04",
-      "pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget": "2026-12-04",
-      "pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant": "2026-12-04",
-      "pv-magazine-india.com/2026/12/04/zetwerk-to-acquire-lithium-battery-solutions-company-ogo-energy-india": "2026-12-04",
-      "pv-magazine-india.com/2026/12/04/geon-commissions-15-mwh-bess-project-in-jaisalmer": "2026-12-04",
-      "pv-magazine-india.com/2026/12/03/tata-powers-bhivpuri-psp-secures-330-mw-2640-mwh-energy-storage-contract-from-sjvn": "2026-12-04",
-      "pv-magazine-india.com/2026/12/03/avaada-secures-260-mw-2080-mwh-pumped-hydro-storage-project-from-sjvn": "2026-12-04",
-      "pv-magazine.com/2026/12/04/chinese-pv-industry-brief-power-giants-advance-14-24-gw-of-solar-module-procurement": "2026-12-04",
-      "pv-magazine-usa.com/2026/12/04/zelestra-closes-financing-for-500-mw-of-meta-backed-texas-solar": "2026-12-04",
-      "pv-tech.org/zelestra-secures-us754-million-green-financing-for-489mw-texas-solar-portfolio": "2026-12-04",
-      "pv-tech.org/canadian-solar-q3-solar-module-shipments-fall-31": "2026-12-04",
-      "pv-magazine-usa.com/2026/12/03/solar-manufacturing-leads-nearly-3-billion-in-new-u-s-clean-energy-investments": "2026-12-04",
-      "pv-magazine-usa.com/2026/12/03/cables-transformers-and-switchgear-drive-majority-of-solar-insurance-claims-in-2026-analysis": "2026-12-04",
-      "pv-magazine-usa.com/2026/12/04/voltage-energy-unveils-deployable-microgrid-with-64-kw-of-solar-224-kwh-of-storage": "2026-12-04",
-      "pv-magazine-usa.com/2026/12/04/samsung-ships-first-u-s-made-lfp-storage-system": "2026-12-04",
       "pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany": "2026-12-05",
       "pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl": "2026-12-05",
       "pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes": "2026-12-05",
@@ -1166,52 +1010,71 @@
       "pv-magazine-india.com/2026/12/11/beyond-spec-sheets-why-system-engineering-and-lifecycle-economics-will-define-solar-plus-storage": "2026-12-12",
       "mercomindia.com/gerc-rejects-captive-solar-consumers-plea-for-100-surplus-energy-banking": "2026-12-12",
       "solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier": "2026-12-13",
-      "solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy": "2026-12-13"
+      "solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy": "2026-12-13",
+      "mercomindia.com/eu-proposes-curbs-on-high-risk-solar-and-storage-inverter-suppliers": "2026-12-15",
+      "pv-magazine-usa.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17": "2026-12-15",
+      "pv-magazine.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17": "2026-12-15",
+      "pv-tech.org/eu-awards-cross-border-tender-deals-to-500mw-solar-pv-capacity": "2026-12-15",
+      "pv-tech.org/european-energy-secures-us195-million-for-323mw-danish-solar-plus-storage-portfolio": "2026-12-15",
+      "mercomindia.com/kp-group-to-set-up-20-gwh-energy-storage-park-in-gujarat": "2026-12-15",
+      "pv-magazine-india.com/2026/12/14/kp-group-forays-into-battery-manufacturing-with-10-gwh-bess-assembly-and-cell-manufacturing-plans-in-gujarat": "2026-12-15",
+      "mercomindia.com/chhattisgarh-mandates-energy-storage-renewable-projects-above-5-mw": "2026-12-15",
+      "mercomindia.com/dr-reddys-to-procure-clean-energy-from-ampins-68-8-mw-wind-solar-project": "2026-12-15",
+      "pv-magazine-india.com/2026/12/14/the-missing-link-in-indias-renewable-energy-growth-is-access-to-timely-finance": "2026-12-15",
+      "mercomindia.com/coal-india-announces-winner-of-750-mwh-battery-storage-auction": "2026-12-15",
+      "mercomindia.com/amea-power-secures-326-million-750mw-battery-storage-projects": "2026-12-15",
+      "pv-magazine-india.com/2026/12/14/pace-digitek-secures-187-5-mw-750-mwh-bess-epc-contract-from-coal-india": "2026-12-15",
+      "mercomindia.com/us-launches-security-probe-into-battery-and-energy-storage-system-imports": "2026-12-15",
+      "pv-magazine-usa.com/2026/12/14/flow-battery-makers-hope-pilot-projects-lead-to-mainstream-success": "2026-12-15",
+      "pv-magazine-usa.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems": "2026-12-15",
+      "pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems": "2026-12-15",
+      "pv-tech.org/dewa-lowest-solar-plus-storage-lcoe-latest-tender": "2026-12-15",
+      "pv-magazine-usa.com/2026/12/14/hawaiian-electric-secures-3-billion-conditional-doe-loan-commitment-for-major-energy-projects": "2026-12-15"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-13"
+        "last_ok": "2026-12-15"
       }
     },
     "alerts": {},
