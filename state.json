@@ -1,129 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.072617,
-  "requests": 26,
+  "spent_usd": 0.078934,
+  "requests": 28,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.029644
+      "2026-12": 0.032315
     },
     "cache": {
-      "72500974dbec4403": {
-        "summary": {
-          "title": "Standalone solar projects face financing difficulties in Germany",
-          "main_point": "A Trina Solar executive stated that standalone solar projects are largely unviable in Germany due to market conditions and financing pressures.",
-          "bullets": [
-            "Falling capture prices, negative electricity prices, and curtailment are complicating project financing.",
-            "Martin Supancic of Trina Solar described standalone PV as \"pretty much dead\" in Germany at this time."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-05"
-      },
-      "cf7d532e28abf77c": {
-        "summary": {
-          "title": "Cybersecurity expert warns of potential solar industry threats",
-          "main_point": "SolarDefend CEO Uri Sadot warned that the solar industry must urgently adopt advanced cybersecurity practices to prevent major incidents.",
-          "bullets": [
-            "Sadot stated that artificial intelligence is lowering the barrier to entry for hackers.",
-            "The industry is urged to adopt protection levels comparable to the financial services sector."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-05"
-      },
-      "6902bc0d05cdd7f0": {
-        "summary": {
-          "title": "German wholesale electricity prices reach record highs",
-          "main_point": "Low wind generation and high demand caused German wholesale electricity prices to hit record levels in the German-Luxembourg bidding zone.",
-          "bullets": [
-            "Day-ahead prices reached \u20ac994.19/MWh during a 15-minute period on Thursday (pv magazine).",
-            "Peak-load wholesale prices reached \u20ac786.69/MWh, the highest level since the bidding zone was introduced in October 2018 (pv magazine)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-05"
-      },
-      "bd515dcf57639bc1": {
-        "summary": {
-          "title": "Zetwerk to acquire OGO Energy India",
-          "main_point": "Zetwerk Manufacturing Businesses is acquiring 100% of OGO Energy India to expand its capabilities in battery storage and power electronics.",
-          "bullets": [
-            "The acquisition is valued at \u20b980 million (Mercom India) or INR 8 crore (pv magazine India).",
-            "The deal includes 98,04,500 equity shares priced at INR 10 each (pv magazine India)."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-05"
-      },
-      "3c3a63f256a7b904": {
-        "summary": {
-          "title": "RJ Corp enters solar manufacturing and power generation",
-          "main_point": "Conglomerate RJ Corp announced investments in solar cell and module manufacturing in India and solar power generation in Africa.",
-          "bullets": [
-            "India's total installed renewable energy capacity reached 308.02 GW as of September 2026 (pv magazine India).",
-            "Domestic solar module manufacturing capacity in India grew from 2.3 GW in 2014 to approximately 225 GW by October 2026 (pv magazine India)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-05"
-      },
-      "5300449c190c502d": {
-        "summary": {
-          "title": "Global solar capacity reaches nearly 3 TW",
-          "main_point": "Worldwide solar installations reached approximately 690 GW in 2025, bringing cumulative capacity to nearly 3 TW.",
-          "bullets": [
-            "China accounted for about 60% of new capacity in 2025.",
-            "Asia and the Pacific represented nearly three quarters of new global installations."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-05"
-      },
-      "850c78f9744786eb": {
-        "summary": {
-          "title": "US energy legislation and Canadian Solar financial results",
-          "main_point": "The US Congress passed the Bipartisan American Affordability and Jobs Act, while Canadian Solar reported a quarterly loss.",
-          "bullets": [
-            "The Bipartisan American Affordability and Jobs Act passed the House in a 249-176 vote (pv magazine USA).",
-            "Canadian Solar reported a net loss of US$321 million for the third quarter of 2026 (PV Tech)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-05"
-      },
-      "9b3ea25e74ff86fd": {
-        "summary": {
-          "title": "Challenges in commercializing perovskite-silicon tandem solar cells",
-          "main_point": "Manufacturers are navigating technical hurdles in scaling two-terminal perovskite-silicon tandem devices, leading some to explore four-terminal alternatives.",
-          "bullets": [
-            "Two-terminal designs offer potential efficiency and energy yield benefits."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-05"
-      },
-      "d94fa4376ce15114": {
-        "summary": {
-          "title": "President Trump signs BAAJA into law",
-          "main_point": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 into law.",
-          "bullets": [
-            "The legislation impacts the BESS, renewable energy, oil, and gas industries."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-05"
-      },
       "fa12a1f627e4cc6a": {
         "summary": {
           "title": "France proposes termination of legacy solar feed-in tariff contracts",
@@ -900,24 +785,125 @@
         },
         "mode": "ai",
         "date": "2026-12-15"
+      },
+      "507f8aaf5f313ebc": {
+        "summary": {
+          "title": "EU solar market expected to reach record installations in 2026",
+          "main_point": "SolarPower Europe forecasts the EU will add 69.2 GW of new solar capacity in 2026, though the bloc is expected to miss its 2030 deployment target by 5%.",
+          "bullets": [
+            "The 69.2 GW figure is a medium scenario estimate, with potential additions ranging from 66.3 GW to 73.9 GW (pv magazine).",
+            "Total installed solar capacity in the EU is projected to reach 480 GW by the end of 2026 (pv magazine).",
+            "The market is expected to contract in 2027 following the record-setting 2026 (pv magazine)."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "4272f4ae13258815": {
+        "summary": {
+          "title": "European Parliament proposes stricter EU content requirements for renewable auctions",
+          "main_point": "The European Parliament is moving to make EU origin a prequalification requirement for renewable energy auctions, covering at least 40% of annual volume or 8 GW per year.",
+          "bullets": [
+            "Solar inverters and one other main component must originate in the EU two years after legislation enters into force.",
+            "Requirements for polysilicon and solar cells will take effect after three years.",
+            "The proposal includes cybersecurity requirements and excludes high-risk suppliers from critical systems in auctions."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "c1666b8223e33207": {
+        "summary": {
+          "title": "EU committees support Industrial Accelerator Act for solar industry",
+          "main_point": "European Parliament committees have backed the Industrial Accelerator Act to support EU-made solar, though industry groups note gaps in protection remain.",
+          "bullets": [
+            "The solar industry views the vote as a strengthening of support for domestic manufacturing.",
+            "Industry representatives warn that further measures are needed to provide meaningful protection for manufacturers."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "96a4f5880655d978": {
+        "summary": {
+          "title": "ADB provides $200 million financing to AU Small Finance Bank",
+          "main_point": "The Asian Development Bank signed a $200 million financing agreement with AU Small Finance Bank to support distributed solar in agriculture and MSME lending.",
+          "bullets": [
+            "The package includes $50 million for agricultural solar under the PM-KUSUM scheme and $100 million for MSME lending (pv magazine India).",
+            "The financing is equivalent to approximately \u20b918.44 billion (Mercom India).",
+            "At least 75% of the MSME financing is designated for businesses in economically lagging states (pv magazine India)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "03d9195322b4614f": {
+        "summary": {
+          "title": "Himachal Pradesh Power Corporation issues solar project tender",
+          "main_point": "The Himachal Pradesh Power Corporation has issued a tender to develop a solar power project in Sukohan village, Una district.",
+          "bullets": [
+            "The project is located in the Una district of Himachal Pradesh."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "b098b87ce62b1f6c": {
+        "summary": {
+          "title": "BlueWave secures $149 million for community solar portfolio",
+          "main_point": "Solar and energy storage developer BlueWave has closed $149 million in financing commitments from a tax credit buyer.",
+          "bullets": [
+            "The funding is designated for the company's community solar portfolio."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "9955a36cc3f6ec97": {
+        "summary": {
+          "title": "US Department of Commerce releases Section 232 polysilicon onshoring guidance",
+          "main_point": "The US Department of Commerce has issued guidance for onshoring PV manufacturing under Section 232, allowing companies with approved plans to import certain products duty-free.",
+          "bullets": [
+            "Approved onshoring plans must include a commitment to build, refurbish, or expand a US facility.",
+            "Construction for these facilities must start by January 20, 2029."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "8781027fdd06ed6a": {
+        "summary": {
+          "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
+          "main_point": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-16"
+      },
+      "675fb33fda42e49a": {
+        "summary": {
+          "title": "House passes farm bill reversing USDA rural solar restrictions",
+          "main_point": "The U.S. House of Representatives passed the Farm, Food, and National Security Act of 2026, which voids USDA restrictions on rural solar and energy storage funding.",
+          "bullets": [
+            "The bill passed with a bipartisan vote of 376\u201343.",
+            "The USDA must issue a new Notice of Funding Opportunity within 60 days of the bill's enactment.",
+            "The legislation removes a requirement that forced project owners to construct systems before applying for REAP grants."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany": "2026-12-05",
-      "pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl": "2026-12-05",
-      "pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes": "2026-12-05",
-      "mercomindia.com/zetwerk-to-acquire-100-stake-in-battery-storage-manufacturer-ogo-energy": "2026-12-05",
-      "pv-magazine-india.com/2026/12/04/oriano-clean-energy-achieves-financial-closure-for-its-57-mw-ac-guvnl-solar-project-in-gujarat": "2026-12-05",
-      "mercomindia.com/rj-corp-enters-solar-manufacturing-and-power-generation-in-india-africa": "2026-12-05",
-      "pv-magazine-india.com/2026/12/04/indias-clean-energy-manufacturing-strengthening-the-domestic-supply-chain": "2026-12-05",
-      "pv-magazine-india.com/2026/12/04/indias-solar-growth-beyond-200-gw": "2026-12-05",
-      "pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down": "2026-12-05",
-      "pv-magazine-india.com/2026/12/04/china-wafer-prices-extend-declines-as-year-end-cash-flow-pressure-mounts": "2026-12-05",
-      "pv-magazine-india.com/2026/12/04/solar-set-to-overtake-coal-in-2034-and-gas-in-2035-say-analysts": "2026-12-05",
-      "pv-magazine-usa.com/2026/12/04/in-case-you-missed-it-solar-stories-of-the-week-1204": "2026-12-05",
-      "pv-magazine-usa.com/2026/12/04/new-jersey-new-york-and-oregon-lead-q3-2026-community-solar-growth": "2026-12-05",
-      "pv-magazine.com/2026/12/05/putting-two-and-two-together": "2026-12-05",
-      "energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory": "2026-12-05",
       "pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar": "2026-12-06",
       "mercomindia.com/uk-approves-7-65-gw-of-long-duration-energy-storage-projects": "2026-12-07",
       "pv-magazine.com/2026/12/07/key-takeaways-from-sustainable-solutions-2026-in-dusseldorf-germany": "2026-12-07",
@@ -1029,52 +1015,66 @@
       "pv-magazine-usa.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems": "2026-12-15",
       "pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems": "2026-12-15",
       "pv-tech.org/dewa-lowest-solar-plus-storage-lcoe-latest-tender": "2026-12-15",
-      "pv-magazine-usa.com/2026/12/14/hawaiian-electric-secures-3-billion-conditional-doe-loan-commitment-for-major-energy-projects": "2026-12-15"
+      "pv-magazine-usa.com/2026/12/14/hawaiian-electric-secures-3-billion-conditional-doe-loan-commitment-for-major-energy-projects": "2026-12-15",
+      "pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target": "2026-12-16",
+      "pv-magazine.com/2026/12/15/eus-solar-market-to-contract-in-2027": "2026-12-16",
+      "pv-magazine.com/2026/12/15/european-parliament-moves-to-strengthen-eu-content-requirements-for-renewables-auctions": "2026-12-16",
+      "pv-tech.org/europe-industrial-accelerator-act-solar-tougher-lanuage": "2026-12-16",
+      "mercomindia.com/adb-pledges-200-million-for-au-banks-distributed-solar-msme-push": "2026-12-16",
+      "pv-magazine-india.com/2026/12/15/au-small-finance-bank-secures-200-million-adb-loan-for-agricultural-solar-and-msme-financing": "2026-12-16",
+      "mercomindia.com/himachal-pradesh-issues-tender-for-solar-project": "2026-12-16",
+      "mercomindia.com/cerc-orders-restoration-of-connectivity-for-150-mw-solar-project-in-rajasthan": "2026-12-16",
+      "mercomindia.com/bluewave-secures-149-million-financing-for-community-solar-portfolio": "2026-12-16",
+      "pv-tech.org/us-commerce-section-232-polysilicon-onshoring-plan-procedures": "2026-12-16",
+      "pv-magazine-usa.com/2026/12/15/t1-energy-announces-submission-of-section-232-onshoring-plan-with-department-of-commerce": "2026-12-16",
+      "pv-tech.org/t1-energy-files-section-232-onshoring-plan-us-commerce": "2026-12-16",
+      "utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952": "2026-12-16",
+      "pv-magazine-usa.com/2026/12/15/house-passes-bipartisan-farm-bill-reversing-usda-restrictions-on-rural-solar": "2026-12-16"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-15"
+        "last_ok": "2026-12-16"
       }
     },
     "alerts": {},
