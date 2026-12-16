@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.078934,
-  "requests": 28,
+  "spent_usd": 0.085824,
+  "requests": 30,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.032315
+      "2026-12": 0.034843
     },
     "cache": {
       "fa12a1f627e4cc6a": {
@@ -901,6 +901,115 @@
         },
         "mode": "ai",
         "date": "2026-12-16"
+      },
+      "42806eb0202bd536": {
+        "summary": {
+          "title": "Aurys develops 3.2 mm hail-resistant solar glass",
+          "main_point": "French manufacturer Aurys has launched OStorm Resist Solar, a 3.2 mm tempered glass designed for extreme weather conditions.",
+          "bullets": [
+            "The glass passed RG5 hail testing using 50 mm hailstones, exceeding the conventional 25 mm test diameter.",
+            "It features an impact resistance of 30 J, a Mohs hardness of 6, a Young\u2019s modulus of 70 GPa, and a Poisson\u2019s ratio of 0.2.",
+            "The product weighs approximately 8 kg/m\u00b2 and is produced without antimony."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "2b9afdfb62aca832": {
+        "summary": {
+          "title": "Swiss researchers achieve \u2018unprecedented long-term durability\u2019 for perovskite solar cells",
+          "main_point": "Swiss researchers claim to have achieved \u201cunprecedented long-term durability\u201d for a perovskite solar cell without compromising energy efficiency.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-16"
+      },
+      "750ea8ba5d2b0fb0": {
+        "summary": {
+          "title": "Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark",
+          "main_point": "IPPs Qair, Decade Energy, BattMan Energy and European Energy have progressed projects towards construction with supply deals, investment decisions and financings, spanning three countries and 1.75GWh of combined capacity.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-16"
+      },
+      "475396b96e4c9c31": {
+        "summary": {
+          "title": "Chennai Port and SECI invite solar and storage project bids",
+          "main_point": "Chennai Port Authority and the Solar Energy Corp. of India have issued separate tenders for solar and energy storage projects.",
+          "bullets": [
+            "Chennai Port Authority is seeking a grid-connected rooftop solar project with battery storage under the RESCO model.",
+            "SECI has invited bids for 12 GWh (1.5 GW/8 hours) of interstate transmission system-connected pumped storage projects.",
+            "SECI also invited bids for 1.2 GW of solar-plus-storage projects (pv magazine)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "6714c462a65be4fe": {
+        "summary": {
+          "title": "ISRO floats tender for solar project in Tamil Nadu",
+          "main_point": "The Indian Space Research Organization has invited bids for a ground-mounted solar power project in Kulasekarapatinam.",
+          "bullets": [
+            "The project is to be located at the Small Satellite Launch Vehicle Launch Complex."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "b8eddf4d543cc369": {
+        "summary": {
+          "title": "Philippines nears halfway mark of 10 GW fast-track power program",
+          "main_point": "The Philippines has operationalized over 4.2 GW of capacity under its Task Force 200 initiative.",
+          "bullets": [
+            "A total of 62 projects with 4,236.77 MW of capacity are currently operational.",
+            "The operational total includes 3,532.10 MW of renewable energy, 482.10 MW of conventional power, and 222.57 MW of energy storage.",
+            "An additional 11 projects totaling 464.66 MW are targeted for commercial operation in December."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "4ae50d0adf2b00b1": {
+        "summary": {
+          "title": "Premier Energies partners with Heliene to expand US solar manufacturing",
+          "main_point": "Premier Energies has entered a partnership and equity investment agreement with U.S.-based manufacturer Heliene.",
+          "bullets": [
+            "Premier Energies will provide technical and manufacturing support for solar module operations."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "5f49160f88864d3c": {
+        "summary": {
+          "title": "Commerce releases guidance for Section 232 polysilicon onshoring plan",
+          "main_point": "The US Department of Commerce has issued guidance regarding the onshoring of PV manufacturing under Section 232.",
+          "bullets": [
+            "Approved onshoring plans allow companies to import certain volumes of polysilicon, ingots, wafers, cells, and equipment duty-free.",
+            "Plans must include a commitment to build, refurbish, or expand a US facility and start construction by January 20, 2029."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-16"
+      },
+      "4820b2bb4a5390e7": {
+        "summary": {
+          "title": "California to tax new solar and batteries",
+          "main_point": "California homeowners, renters, and businesses face higher costs for installing solar after a 40-year-old property tax exclusion for solar and battery storage systems failed to advance in the state legislature.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-16"
       }
     },
     "shown": {
@@ -1029,7 +1138,25 @@
       "pv-magazine-usa.com/2026/12/15/t1-energy-announces-submission-of-section-232-onshoring-plan-with-department-of-commerce": "2026-12-16",
       "pv-tech.org/t1-energy-files-section-232-onshoring-plan-us-commerce": "2026-12-16",
       "utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952": "2026-12-16",
-      "pv-magazine-usa.com/2026/12/15/house-passes-bipartisan-farm-bill-reversing-usda-restrictions-on-rural-solar": "2026-12-16"
+      "pv-magazine-usa.com/2026/12/15/house-passes-bipartisan-farm-bill-reversing-usda-restrictions-on-rural-solar": "2026-12-16",
+      "pv-magazine.com/2026/12/16/aurys-develops-3-2-mm-hail-resistant-solar-glass": "2026-12-16",
+      "pv-tech.org/epfl-perovskite-solar-cell-durability-breakthrough-25-percent-efficiency": "2026-12-16",
+      "energy-storage.news/qair-decade-battman-progress-bess-construction-poland-france-denmark": "2026-12-16",
+      "mercomindia.com/chennai-port-invites-bids-rooftop-solar-project-battery-storage": "2026-12-16",
+      "mercomindia.com/karnataka-tenders-rooftop-solar-projects-across-52-warehouses": "2026-12-16",
+      "mercomindia.com/lineage-power-secures-\u20b92-6-billion-battery-storage-systems-order-from-u-solar": "2026-12-16",
+      "pv-magazine.com/2026/12/16/seci-tenders-1-5-gw-of-pumped-storage-and-1-2-gw-of-solar-plus-storage-in-india": "2026-12-16",
+      "mercomindia.com/seci-tenders-solar-plus-storage-projects-in-ladakh": "2026-12-16",
+      "pv-magazine-india.com/2026/12/16/seci-invites-bids-for-1-5-gw-12-gwh-pumped-storage-1-2-gw-solar-with-battery-storage": "2026-12-16",
+      "mercomindia.com/isro-floats-tender-for-solar-project-in-tamil-nadu": "2026-12-16",
+      "mercomindia.com/karnataka-discom-floats-tender-for-distributed-solar-projects": "2026-12-16",
+      "pv-magazine.com/2026/12/16/philippines-nears-halfway-mark-of-10-gw-fast-track-power-program": "2026-12-16",
+      "pv-magazine.com/2026/12/16/thailand-raises-residential-solar-rebates-by-50-lowers-minimum-system-size": "2026-12-16",
+      "mercomindia.com/premier-energies-partners-with-heliene-to-expand-us-solar-manufacturing": "2026-12-16",
+      "pv-tech.org/premier-energies-takes-equity-stake-in-heliene-renews-us-solar-manufacturing-push": "2026-12-16",
+      "pv-magazine-india.com/2026/12/16/premier-energies-deepens-us-presence-through-equity-investment-in-heliene-inc": "2026-12-16",
+      "pv-magazine.com/2026/12/16/california-to-tax-new-solar-and-batteries": "2026-12-16",
+      "pv-magazine-usa.com/2026/12/16/california-to-tax-new-solar-and-batteries": "2026-12-16"
     },
     "health": {
       "pv magazine": {
