@@ -1,26 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.085824,
-  "requests": 30,
+  "spent_usd": 0.092386,
+  "requests": 32,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.034843
+      "2026-12": 0.037471
     },
     "cache": {
-      "fa12a1f627e4cc6a": {
-        "summary": {
-          "title": "France proposes termination of legacy solar feed-in tariff contracts",
-          "main_point": "The French government plans to prematurely end 20-year solar power purchase contracts for 3.7 GW of capacity.",
-          "bullets": [
-            "Incentives are scheduled to end in February 2027 for systems 500 kW or larger, July 2027 for systems between 100 kW and 500 kW, and November 2027 for systems below 100 kW."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-06"
-      },
       "3fc26853269c4d32": {
         "summary": {
           "title": "UK approves 7.65 GW of long duration energy storage projects",
@@ -1010,10 +998,119 @@
         },
         "mode": "extractive",
         "date": "2026-12-16"
+      },
+      "1af7434d1c369317": {
+        "summary": {
+          "title": "Irish solar capture rates reach record low in 2026",
+          "main_point": "Solar capture rates in Ireland have trended downward since 2024, hitting a record low of 81% in April 2026.",
+          "bullets": [
+            "Analysis by Kilowatt.ie founder Dominic \u00d3 Gallach\u00f3ir indicates capture rates were near 100% until 2024.",
+            "The EU is expected to install a record 69.2 GW of solar capacity by the end of 2026 (Mercom India)."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-17"
+      },
+      "adc706b6c0ef2a5b": {
+        "summary": {
+          "title": "European Commission urges member states to adopt building energy rules",
+          "main_point": "The European Commission has issued reasoned opinions to ten member states for failing to transpose the revised Energy Performance of Buildings Directive.",
+          "bullets": [
+            "The directive aims for a zero-emission building stock by 2050 and includes requirements for solar installations on certain buildings.",
+            "Member states were required to notify the commission of transposition measures by May 29."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-17"
+      },
+      "8d87d0481b7059a4": {
+        "summary": {
+          "title": "Onyx Solar completes BIPV installation at historic Spanish building",
+          "main_point": "Onyx Solar installed 491 square meters of photovoltaic glazing at the Nuncio Nuevo building in Toledo, Spain.",
+          "bullets": [
+            "The system uses 216 amorphous silicon modules across four skylights, totaling 16.64 kW of solar capacity.",
+            "The installation features four 5 kW Fronius Symo inverters, providing a total inverter capacity of 20 kW.",
+            "The project is expected to generate approximately 23,800 kWh of electricity annually."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-17"
+      },
+      "d3397f6dae208e57": {
+        "summary": {
+          "title": "SECI invites bids for solar and energy storage projects in India",
+          "main_point": "The Solar Energy Corp. of India has issued tenders for solar-plus-storage and pumped storage projects.",
+          "bullets": [
+            "SECI is seeking 1,200 MW of solar projects integrated with 1,200 MW/4,800 MWh of battery energy storage in Ladakh (PV Tech).",
+            "SECI also invited bids for 1.5 GW/12 GWh of interstate transmission system-connected pumped storage projects (pv magazine India)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-17"
+      },
+      "9ec055a225cc995b": {
+        "summary": {
+          "title": "Chinese solar industry faces challenges following 2026 downturn",
+          "main_point": "After a difficult 2026 marked by halving installations, the Chinese solar industry is planning for a recovery in 2027.",
+          "bullets": [
+            "Leading manufacturers are implementing self-help measures to stimulate future growth."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-17"
+      },
+      "35505bae01da5ecd": {
+        "summary": {
+          "title": "NTPC Invites EoI from C&I Consumers for Captive Power Projects",
+          "main_point": "NTPC has invited expressions of interest (EoI) from commercial and industrial (C&I) entities willing to hold a minimum equity stake of 26% in captive coal-based power generation or renewable energy projects and enter into long-term power offtake arrangements.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-17"
+      },
+      "81f5cd1a56f9c066": {
+        "summary": {
+          "title": "Cybersecurity and the architecture of modern grid equipment",
+          "main_point": "power grid is becoming more digital, more interconnected, and more dependent than ever on software-driven equipment.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-17"
+      },
+      "6a034baebcbf8e2a": {
+        "summary": {
+          "title": "Geronimo Power commissions Bee Hollow solar plant in Illinois",
+          "main_point": "Independent power producer Geronimo Power has started commercial operations at its 150 MW Bee Hollow Solar plant.",
+          "bullets": [
+            "The facility is located in St. Clair County, Illinois."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-17"
+      },
+      "8d3f4067521b7afc": {
+        "summary": {
+          "title": "Pii Energy receives grant for plug-in solar-plus-battery solution",
+          "main_point": "New Mexico-based Pii Energy was awarded a $50,000 grant to develop its Edge 2000 solar-plus-battery system.",
+          "bullets": [
+            "The grant is part of the New Mexico Economic Development Department\u2019s $725,000 Science and Technology Business Startup Grant program.",
+            "The Edge 2000 system includes 1.2 kW of solar panels and 2 kWh of battery backup."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-17"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar": "2026-12-06",
       "mercomindia.com/uk-approves-7-65-gw-of-long-duration-energy-storage-projects": "2026-12-07",
       "pv-magazine.com/2026/12/07/key-takeaways-from-sustainable-solutions-2026-in-dusseldorf-germany": "2026-12-07",
       "pv-tech.org/french-senate-rejects-terminating-solar-pv-contracts": "2026-12-07",
@@ -1156,52 +1253,65 @@
       "pv-tech.org/premier-energies-takes-equity-stake-in-heliene-renews-us-solar-manufacturing-push": "2026-12-16",
       "pv-magazine-india.com/2026/12/16/premier-energies-deepens-us-presence-through-equity-investment-in-heliene-inc": "2026-12-16",
       "pv-magazine.com/2026/12/16/california-to-tax-new-solar-and-batteries": "2026-12-16",
-      "pv-magazine-usa.com/2026/12/16/california-to-tax-new-solar-and-batteries": "2026-12-16"
+      "pv-magazine-usa.com/2026/12/16/california-to-tax-new-solar-and-batteries": "2026-12-16",
+      "pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026": "2026-12-17",
+      "pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables": "2026-12-17",
+      "mercomindia.com/eu-to-add-record-69-2-gw-of-solar-in-2026-installations-to-fall-in-2027": "2026-12-17",
+      "pv-magazine-india.com/2026/12/17/eus-solar-market-to-contract-in-2027": "2026-12-17",
+      "pv-magazine.com/2026/12/17/eu-warns-member-states-over-transposing-building-energy-rules": "2026-12-17",
+      "pv-magazine.com/2026/12/17/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain": "2026-12-17",
+      "pv-tech.org/seci-invites-bids-1-2gw-4-8gwh-solar-plus-bess-ladakh": "2026-12-17",
+      "pv-tech.org/how-chinas-pv-industry-is-hoping-to-bounce-back-in-2027": "2026-12-17",
+      "mercomindia.com/ntpc-invites-eoi-from-ci-consumers-for-captive-power-projects": "2026-12-17",
+      "mercomindia.com/jakeda-invites-bids-for-rooftop-solar-projects-on-government-buildings": "2026-12-17",
+      "pv-magazine-india.com/2026/12/17/cybersecurity-and-the-architecture-of-modern-grid-equipment": "2026-12-17",
+      "pv-tech.org/geronimo-power-150mw-bee-hollow-solar-plant-illinois": "2026-12-17",
+      "pv-magazine-usa.com/2026/12/16/plug-in-solar-startup-pii-energy-awarded-new-mexico-economic-development-grant": "2026-12-17"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-16"
+        "last_ok": "2026-12-17"
       }
     },
     "alerts": {},
