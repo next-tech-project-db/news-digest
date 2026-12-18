@@ -1,123 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.092386,
-  "requests": 32,
+  "spent_usd": 0.099482,
+  "requests": 34,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.037471
+      "2026-12": 0.040282
     },
     "cache": {
-      "3fc26853269c4d32": {
-        "summary": {
-          "title": "UK approves 7.65 GW of long duration energy storage projects",
-          "main_point": "The UK\u2019s Office of Gas and Electricity Markets has approved 16 long duration electricity storage projects with a total capacity of 7.65 GW.",
-          "bullets": [
-            "The projects were approved under the newly introduced cap-and-floor program."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-07"
-      },
-      "d69f799acbe732b5": {
-        "summary": {
-          "title": "Sustainable Solutions 2026 trade show held in Dusseldorf",
-          "main_point": "The Sustainable Solutions 2026 event in Dusseldorf highlighted market maturity and a trend toward larger storage systems.",
-          "bullets": [
-            "The event focused on the DACH and Benelux regions.",
-            "Suppliers are expanding into new segments, with companies like EcoFlow and Jackery moving from portable power into plug-in and home storage."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-07"
-      },
-      "a6cd749a16188b94": {
-        "summary": {
-          "title": "French Senate rejects termination of legacy solar contracts",
-          "main_point": "The French Senate unanimously voted against the early termination of 3.5 GW of legacy solar PV contracts known as S6/S10.",
-          "bullets": [
-            "The rejected contracts were originally established in 2006 and 2010."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-07"
-      },
-      "04e2751f24cf8dcf": {
-        "summary": {
-          "title": "Godawari secures funding for 20 GWh battery storage facility",
-          "main_point": "Godawari Power and Ispat\u2019s clean energy arm received approval for \u20b921.75 billion in credit from the State Bank of India to build a 20 GWh battery manufacturing plant.",
-          "bullets": [
-            "The facility will be located in Maharashtra.",
-            "The credit facility is equivalent to approximately $233.96 million."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-07"
-      },
-      "cd8acb7577ec30c1": {
-        "summary": {
-          "title": "Orb Energy to develop 50 MW solar park in Karnataka",
-          "main_point": "Orb Energy announced plans to develop a 50 MW solar park in the Kalaburagi district of Karnataka for small and medium enterprises.",
-          "bullets": [
-            "The project is aimed at supporting small and medium enterprises."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-07"
-      },
-      "9875ea6bcc6eadaa": {
-        "summary": {
-          "title": "Rajkot Municipal Corporation invites bids for rooftop solar",
-          "main_point": "The Rajkot Municipal Corporation has issued four tenders for the installation of grid-connected rooftop solar systems on municipal buildings.",
-          "bullets": [
-            "The projects will be located across the East, West, and Central zones of Rajkot, Gujarat."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-07"
-      },
-      "3e474ec28fe607ee": {
-        "summary": {
-          "title": "Heron Power wins pv magazine award for inverter technology",
-          "main_point": "Heron Power won the pv magazine award for its Heron Link modular 5 MW medium-voltage inverter.",
-          "bullets": [
-            "The platform eliminates the need for a step-up transformer by combining the low-voltage inverter and medium-voltage step-up transformer into a single conversion stage.",
-            "The system accepts up to 1,500 V DC."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-07"
-      },
-      "e6f2ccde6587b4ed": {
-        "summary": {
-          "title": "Founder Group plans $100 million investment in Malaysian solar",
-          "main_point": "Founder Group intends to invest up to US$100 million to develop 100MWac of solar assets in Malaysia over three years.",
-          "bullets": [
-            "The investment target is 100MWac capacity."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-07"
-      },
-      "94283599d698f13b": {
-        "summary": {
-          "title": "Canadian Solar posts $321 million Q3 net loss as Recurrent Energy troubles weigh on results",
-          "main_point": "As Canadian Solar Inc.\u2019s Q3 2026 earnings call began on the morning of Dec.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-07"
-      },
       "6a53540d001838aa": {
         "summary": {
           "title": "Statkraft, Eurowind and Energix advance solar and storage projects in Eastern Europe",
@@ -1108,21 +999,124 @@
         },
         "mode": "ai",
         "date": "2026-12-17"
+      },
+      "4421f2f55ac66ffa": {
+        "summary": {
+          "title": "Poland\u2019s solar capacity to overtake coal in 2027",
+          "main_point": "GlobalData forecasts that solar energy will become Poland's largest source of installed capacity by 2027.",
+          "bullets": [
+            "Solar capacity is expected to more than double between 2025 and 2035.",
+            "Coal capacity is forecast to decline by more than a third between 2025 and 2035.",
+            "Solar capacity grew at a compound annual growth rate of more than 40% from 2020 to 2025."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-18"
+      },
+      "4ee454a7485f5071": {
+        "summary": {
+          "title": "German battery storage projects advance with 3.5GWh total capacity",
+          "main_point": "Several German energy companies have reached project milestones for a combined 3.5GWh of battery energy storage systems.",
+          "bullets": [
+            "EnBW has taken final investment decision on a 2.7GWh battery energy storage system.",
+            "Luxcara is proceeding to construction on a 600MWh battery energy storage system.",
+            "ju:niz Energy, Tesvolt and Envision have reached ready-to-build status on a 240MWh system."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-18"
+      },
+      "eb62ccae297c7286": {
+        "summary": {
+          "title": "UK startup raises \u00a32.4 million for AI-powered solar forecasting",
+          "main_point": "SKAIY has secured \u00a32.4 million in funding to deploy AI technology that forecasts solar output volatility.",
+          "bullets": [
+            "The company also received a \u00a3500,000 grant from the Innovate UK Growth Catalyst programme.",
+            "The technology uses ground-based sky cameras to provide forecasts ranging from less than five minutes to 60 minutes ahead."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-18"
+      },
+      "901cef6073b1b6b6": {
+        "summary": {
+          "title": "Indian government agencies invite bids for solar and storage projects",
+          "main_point": "SJVN and the Solar Energy Corporation of India have issued separate tenders for rooftop solar and solar-plus-storage projects.",
+          "bullets": [
+            "SJVN is seeking developers for grid-connected rooftop solar projects on central and state government buildings.",
+            "The Solar Energy Corporation of India invited bids for 1,200MW of solar integrated with 4,800MWh of battery storage in Ladakh (Energy-Storage.news)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-18"
+      },
+      "3b0e3a61dbd11f8c": {
+        "summary": {
+          "title": "India updates solar module efficiency standards and proposes inverter regulations",
+          "main_point": "The Ministry of New and Renewable Energy has revised solar module efficiency thresholds and proposed a new approval regime for inverters.",
+          "bullets": [
+            "New efficiency requirements for solar modules under the Approved List of Models and Manufacturers will take effect on April 1, 2027, and January 1, 2029.",
+            "The ministry has proposed an Approved List of Models and Manufacturers regime for solar inverters."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-18"
+      },
+      "b923d1504b873bc7": {
+        "summary": {
+          "title": "Celloraa Energy commits over INR 3,000 crore to Gujarat solar manufacturing",
+          "main_point": "Celloraa Energy signed an agreement with the Government of Gujarat to invest over INR 3,000 crore in solar manufacturing facilities.",
+          "bullets": [
+            "The investment supports 1.2 GW of solar cell manufacturing capacity, with commissioning expected by the end of 2027.",
+            "The project is expected to generate more than 1,500 direct and indirect employment opportunities."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-18"
+      },
+      "c49a247070102761": {
+        "summary": {
+          "title": "Arevon Secures $566 Million for Energy Storage Project in California",
+          "main_point": "U.S.-based energy developer, owner, and operator Arevon Energy has closed approximately $566 million in financing for its\u2026",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-18"
+      },
+      "2a44b6684b950fac": {
+        "summary": {
+          "title": "Recurrent Energy commissions Arizona projects as US solar capacity grows",
+          "main_point": "Recurrent Energy has commissioned a 150MWac solar project and 600MWh battery system in Arizona, while national data shows solar leading capacity additions.",
+          "bullets": [
+            "In 2025, the U.S. added 36.7 GW of renewable capacity, with solar accounting for 29.8 GW (pv magazine USA).",
+            "Solar captured 60% of new U.S. electricity capacity additions in the first quarter of 2026 (pv magazine USA)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-18"
+      },
+      "4283b05f09a111bf": {
+        "summary": {
+          "title": "Crux raises US$100 million in Series C funding",
+          "main_point": "Crux has secured US$100 million in Series C funding to expand its energy financing operations.",
+          "bullets": [
+            "The funding round was led by G2 Venture Partners and CalSTRS."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-18"
       }
     },
     "shown": {
-      "mercomindia.com/uk-approves-7-65-gw-of-long-duration-energy-storage-projects": "2026-12-07",
-      "pv-magazine.com/2026/12/07/key-takeaways-from-sustainable-solutions-2026-in-dusseldorf-germany": "2026-12-07",
-      "pv-tech.org/french-senate-rejects-terminating-solar-pv-contracts": "2026-12-07",
-      "mercomindia.com/godawari-secure-\u20b921-75-billion-from-sbi-for-20-gwh-battery-storage-facility": "2026-12-07",
-      "mercomindia.com/aiib-pledges-1-25-billion-for-renewables-battery-storage-projects-in-india": "2026-12-07",
-      "mercomindia.com/orb-energy-to-develop-50-mw-solar-park-for-smes-in-karnataka": "2026-12-07",
-      "mercomindia.com/rumsl-floats-tender-for-round-the-clock-renewable-power": "2026-12-07",
-      "mercomindia.com/seci-invites-bids-to-set-up-renewable-energy-asset-management-center": "2026-12-07",
-      "mercomindia.com/rajkot-municipal-corporation-invites-bids-for-rooftop-solar-projects": "2026-12-07",
-      "pv-magazine.com/2026/12/07/inverters-stepping-up-to-solid-state": "2026-12-07",
-      "pv-tech.org/founder-group-us100-million-100mw-malaysian-solar-pv-portfolio": "2026-12-07",
-      "pv-magazine-usa.com/2026/12/07/canadian-solar-posts-321-million-q3-net-loss-as-recurrent-energy-troubles-weigh-on-results": "2026-12-07",
       "pv-tech.org/project-round-up-statkraft-eurowind-energix-advance-solar-energy-storage-in-eastern-europe": "2026-12-08",
       "pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe": "2026-12-08",
       "pv-magazine-india.com/2026/12/08/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar": "2026-12-08",
@@ -1266,52 +1260,70 @@
       "mercomindia.com/jakeda-invites-bids-for-rooftop-solar-projects-on-government-buildings": "2026-12-17",
       "pv-magazine-india.com/2026/12/17/cybersecurity-and-the-architecture-of-modern-grid-equipment": "2026-12-17",
       "pv-tech.org/geronimo-power-150mw-bee-hollow-solar-plant-illinois": "2026-12-17",
-      "pv-magazine-usa.com/2026/12/16/plug-in-solar-startup-pii-energy-awarded-new-mexico-economic-development-grant": "2026-12-17"
+      "pv-magazine-usa.com/2026/12/16/plug-in-solar-startup-pii-energy-awarded-new-mexico-economic-development-grant": "2026-12-17",
+      "pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027": "2026-12-18",
+      "energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline": "2026-12-18",
+      "pv-magazine.com/2026/12/18/uk-startup-raises-2-4-million-for-ai-powered-solar-forecasting": "2026-12-18",
+      "mercomindia.com/sjvn-invites-bids-for-rooftop-solar-projects-government-buildings": "2026-12-18",
+      "energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh": "2026-12-18",
+      "pv-magazine-india.com/2026/12/18/beyond-solar-panels-why-inverter-technology-will-define-indias-next-solar-growth-phase": "2026-12-18",
+      "mercomindia.com/mnre-raises-minimum-solar-module-efficiency-thresholds-under-almm": "2026-12-18",
+      "pv-tech.org/indias-mnre-proposes-almm-regime-solar-inverters": "2026-12-18",
+      "pv-magazine-india.com/2026/12/18/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat": "2026-12-18",
+      "pv-magazine-india.com/2026/12/18/sunfraa-global-crosses-175-mw-in-commissioned-solar-capacity-eyes-bess-expansion": "2026-12-18",
+      "pv-magazine-india.com/2026/12/18/malaysia-extends-residential-solar-rebates-launches-pv-incentive-scheme-for-religious-and-welfare-organizations": "2026-12-18",
+      "mercomindia.com/arevon-secures-566-million-for-energy-storage-project-in-california": "2026-12-18",
+      "pv-magazine-usa.com/2026/12/17/jupiter-power-earns-20-year-280-million-municipal-agreement-to-advance-700-mw-battery-storage-project": "2026-12-18",
+      "energy-storage.news/developer-arevon-raises-us566-million-for-in-construction-california-bess-project": "2026-12-18",
+      "pv-tech.org/recurrent-energy-begins-commercial-operations-arizona-solar-bess-projects": "2026-12-18",
+      "pv-magazine-usa.com/2026/12/17/why-u-s-solar-policy-is-fighting-yesterdays-battles-while-the-industry-moves-ahead": "2026-12-18",
+      "pv-magazine-usa.com/2026/12/17/surplus-solar-wind-power-could-reshape-us-industrial-energy-use": "2026-12-18",
+      "pv-tech.org/crux-raises-us100-million-in-series-c-funding": "2026-12-18"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-17"
+        "last_ok": "2026-12-18"
       }
     },
     "alerts": {},
