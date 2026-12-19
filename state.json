@@ -1,125 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.099482,
-  "requests": 34,
+  "spent_usd": 0.106454,
+  "requests": 36,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.040282
+      "2026-12": 0.043109
     },
     "cache": {
-      "6a53540d001838aa": {
-        "summary": {
-          "title": "Statkraft, Eurowind and Energix advance solar and storage projects in Eastern Europe",
-          "main_point": "Statkraft, Eurowind and Energix are progressing with solar and energy storage developments in Eastern Europe.",
-          "bullets": [
-            "The projects involve solar and energy storage developments in the region."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-08"
-      },
-      "09179e67ec64e868": {
-        "summary": {
-          "title": "French government and Senate disagree on termination of legacy solar contracts",
-          "main_point": "The French government is seeking to terminate legacy solar contracts, while the French Senate has rejected the move.",
-          "bullets": [
-            "The French Ministry of Economy and Energy plans to terminate 3.7 GW of legacy solar contracts (pv magazine India).",
-            "The French Senate has unanimously rejected the termination of 3.5 GW of legacy solar contracts (PV Tech)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-08"
-      },
-      "4c466877ca9c6cf0": {
-        "summary": {
-          "title": "JA launches European sales of 25.5% efficient back-contact modules",
-          "main_point": "JA has begun selling its HyperGen Pro back-contact module series in Europe.",
-          "bullets": [
-            "The modules feature 25.5% efficiency.",
-            "This is the company's first major commercial offering using BC technology."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-08"
-      },
-      "ecb3b36f246e1340": {
-        "summary": {
-          "title": "World Bank Backs NaBFID\u2019s $1 Billion Lending for Solar, Storage Projects in India",
-          "main_point": "The World Bank Group\u2019s Multilateral Investment Guarantee Agency (MIGA) has signed an agreement to provide guarantees for a term loan facility of up to $1 billion (~\u20b992.78 billion) to the National Bank for Financing Infrastructure and Development (NaBFID) to finance solar and battery energy storage s",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-08"
-      },
-      "fbb34cb8cef9bfe5": {
-        "summary": {
-          "title": "NTPC Green Energy tenders robotic cleaning for Rajasthan solar project",
-          "main_point": "NTPC Green Energy has invited bids for robotic dry module cleaning systems for a 296 MW solar project in Jaisalmer.",
-          "bullets": [
-            "The scope includes design, supply, fabrication, transportation, assembly, and erection of the systems.",
-            "The systems are intended for a fixed tilt 2P solar module structure."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-08"
-      },
-      "bd421202362774c9": {
-        "summary": {
-          "title": "Egypt launches initiative for 1 GW of rooftop solar",
-          "main_point": "Egypt\u2019s Ministry of Industry has introduced the Shams El-Senaa initiative to install 1 GW of rooftop solar capacity.",
-          "bullets": [
-            "The program aims to install capacity across 7,000 sites."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-08"
-      },
-      "4cf6e7400765dcd6": {
-        "summary": {
-          "title": "US solar capacity exceeds 300 GW milestone",
-          "main_point": "Total US solar capacity reached 310 GW in the third quarter of 2026 following 10.4 GW of new installations.",
-          "bullets": [
-            "Third quarter additions included 8.7 GW utility-scale, 870 MW residential, 598 MW C&I, and 283 MW community solar (pv magazine).",
-            "The country is estimated to install 46 GW of new solar capacity in 2026 (pv magazine)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-08"
-      },
-      "b3c309fda2df92a4": {
-        "summary": {
-          "title": "Maine launches BESS solicitation and Noon Energy deploys pilot storage",
-          "main_point": "Maine has initiated its first competitive energy storage solicitation, while Noon Energy has deployed a commercial-scale pilot.",
-          "bullets": [
-            "Maine's solicitation is for 360 MW of BESS (Energy-Storage.news).",
-            "Noon Energy's pilot in California features a 100-hour storage system with 10 MWh of capacity (pv magazine USA)."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-08"
-      },
-      "1207ea1574dd0226": {
-        "summary": {
-          "title": "North American virtual power plant capacity reaches 47.2 GW",
-          "main_point": "Virtual power plant capacity in North America grew 25.9% year-over-year to reach 47.2 GW.",
-          "bullets": [
-            "The capacity is sufficient to supply roughly 30 million homes under typical conditions."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-08"
-      },
       "cb17986dd92fe66b": {
         "summary": {
           "title": "Cambridge Energy wins award for prefabricated solar tracker",
@@ -1114,24 +1003,123 @@
         },
         "mode": "ai",
         "date": "2026-12-18"
+      },
+      "a6bd3a1b5868fc0b": {
+        "summary": {
+          "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
+          "main_point": "Activ8 Solar Energies and SSE Airtricity have launched a funded solar PPA model for large energy users in Ireland, backed by a \u20ac200 million fund.",
+          "bullets": [
+            "The partnership involves a \u20ac200 million ($214 million) fund established in May 2026.",
+            "The model offers funded solar assets over 15, 20, or 25-year periods, with Activ8 acting as developer and operator while SSE Airtricity handles funding and billing."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-19"
+      },
+      "35722f7f0b145a41": {
+        "summary": {
+          "title": "Storage takes center stage in Italy",
+          "main_point": "Italy is seeing an increase in negative day-ahead market prices, driving interest in battery energy storage systems.",
+          "bullets": [
+            "The national wholesale price reached zero for 14 hours between May and July 2026, compared to 10 instances in 2025.",
+            "Italy currently has approximately 19 GWh of battery storage capacity, with an additional 14 GWh expected to enter the market."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-19"
+      },
+      "040258ae13408d17": {
+        "summary": {
+          "title": "UK government pauses grid connection offers beyond 2030",
+          "main_point": "The UK government has halted new grid connection offers for projects scheduled to connect after 2030 to reset the connection process.",
+          "bullets": [
+            "The government stated that the volume of projects eligible for Gate 2 offers beyond 2030 is significantly oversubscribed.",
+            "Projects with existing Phase 1 offers for connections up to 2030 remain unaffected."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-19"
+      },
+      "88a436623630dd09": {
+        "summary": {
+          "title": "MNRE retains December 31 ALMM-II deadline and proposes inverter ALMM",
+          "main_point": "India's Ministry of New and Renewable Energy will not grant a blanket extension for the ALMM-II deadline while proposing a new ALMM regime for inverters.",
+          "bullets": [
+            "The December 31, 2026, deadline for the ALMM-II mandate for solar cells remains, though project-specific exemptions will be considered (Mercom India).",
+            "The ministry has proposed an ALMM regime for solar inverters that would restrict projects to ministry-cleared models (PV Tech)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-19"
+      },
+      "0197d2b1abf2caee": {
+        "summary": {
+          "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+          "main_point": "Celloraa Energy has committed to invest over INR 30 billion in solar manufacturing in Gujarat, including ingot, wafer, and cell production.",
+          "bullets": [
+            "The investment includes a 1.2 GW TOPCon solar cell facility in Surat expected to be commissioned by the end of 2027.",
+            "StarlinePS Enterprises announced a plan in July to invest INR 1.6 billion for a 50% stake in Celloraa."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-19"
+      },
+      "7a1ba001c9cd32aa": {
+        "summary": {
+          "title": "Dynolt raises $5 million for R&D in EV charging and storage",
+          "main_point": "Bengaluru-based startup Dynolt raised $5 million in a Pre-Series A round to expand R&D for power conversion technologies.",
+          "bullets": [
+            "The funding round was led by Transition VC.",
+            "Capital will support R&D for battery energy storage systems, drones, four-wheeler EV charging, and renewables."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-19"
+      },
+      "048536f6f7155cd6": {
+        "summary": {
+          "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
+          "main_point": "Solar manufacturing round-up: Midsummer secures CIGS equipment order, SolarMax builds US plant, Tongwei and Mission Solar ship new modules.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-19"
+      },
+      "4d4c35543cce4cb3": {
+        "summary": {
+          "title": "U.S. energy storage deploys record 6.7 GW in Q3",
+          "main_point": "The U.S. energy storage market reached a record 6.7 GW of installations in the third quarter of 2026.",
+          "bullets": [
+            "Utility-scale installations hit a record 5,969 MW / 15,101 MWh in the third quarter.",
+            "The full-year 2026 installation forecast was revised upward by 18% from the prior quarter."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-19"
+      },
+      "22a22a5511879461": {
+        "summary": {
+          "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
+          "main_point": "Active Surfaces secured $8 million to commercialize ultralight solar modules designed for roofs that cannot support standard panels.",
+          "bullets": [
+            "The funding round included participation from Safar Partners, the Pershing Square Foundation, and J-POWER, among others.",
+            "The technology targets buildings that cannot support the typical 6 pounds per square foot required for conventional solar arrays."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-19"
       }
     },
     "shown": {
-      "pv-tech.org/project-round-up-statkraft-eurowind-energix-advance-solar-energy-storage-in-eastern-europe": "2026-12-08",
-      "pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe": "2026-12-08",
-      "pv-magazine-india.com/2026/12/08/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar": "2026-12-08",
-      "pv-tech.org/ja-back-contact-pv-module-hypergen-european-launch": "2026-12-08",
-      "mercomindia.com/world-bank-backs-nabfids-1-billion-lending-for-solar-storage-projects-in-india": "2026-12-08",
-      "pv-magazine-india.com/2026/12/08/seci-invites-bids-for-6-gw-solar-projects-with-4-hour-bess": "2026-12-08",
-      "mercomindia.com/ngel-tenders-robotic-module-cleaning-systems-for-solar-project-in-rajasthan": "2026-12-08",
-      "mercomindia.com/mena-weekly-round-up-egypt-eyes-1-gw-rooftop-solar-with-financing-program": "2026-12-08",
-      "pv-magazine.com/2026/12/08/us-solar-capacity-tops-300-gw-as-developers-secure-250-gw-pipeline": "2026-12-08",
-      "pv-magazine-usa.com/2026/12/08/how-ai-turns-utility-scale-solar-drone-imagery-into-field-action": "2026-12-08",
-      "pv-magazine-usa.com/2026/12/08/u-s-solar-capacity-tops-300-gw-as-developers-plan-more-than-250-gw-of-safe-harbored-projects-before-2031": "2026-12-08",
-      "pv-tech.org/us-solar-installations-reach-300gw-q3-2026": "2026-12-08",
-      "energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess": "2026-12-08",
-      "pv-magazine-usa.com/2026/12/08/noon-energy-deploys-commercial-scale-100-hour-storage-system-for-10-mwh-behind-the-meter-pilot": "2026-12-08",
-      "pv-magazine-usa.com/2026/12/08/behind-the-meter-virtual-power-plant-capacity-climbs-25-9-year-over-year-to-47-2-gw": "2026-12-08",
       "pv-magazine.com/2026/12/09/bos-optimizing-costs": "2026-12-09",
       "pv-magazine.com/2026/12/09/germany-expects-renewables-to-supply-59-of-electricity-in-2026-2": "2026-12-09",
       "pv-magazine.com/2026/12/09/work-underway-on-262-mw-solar-plus-storage-project-in-romania": "2026-12-09",
@@ -1278,52 +1266,65 @@
       "pv-tech.org/recurrent-energy-begins-commercial-operations-arizona-solar-bess-projects": "2026-12-18",
       "pv-magazine-usa.com/2026/12/17/why-u-s-solar-policy-is-fighting-yesterdays-battles-while-the-industry-moves-ahead": "2026-12-18",
       "pv-magazine-usa.com/2026/12/17/surplus-solar-wind-power-could-reshape-us-industrial-energy-use": "2026-12-18",
-      "pv-tech.org/crux-raises-us100-million-in-series-c-funding": "2026-12-18"
+      "pv-tech.org/crux-raises-us100-million-in-series-c-funding": "2026-12-18",
+      "pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model": "2026-12-19",
+      "pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy": "2026-12-19",
+      "pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030": "2026-12-19",
+      "mercomindia.com/mnre-retains-december-31-almm-ii-deadline-allows-case-by-case-exemptions": "2026-12-19",
+      "pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat": "2026-12-19",
+      "pv-magazine-india.com/2026/12/18/japan-offers-50-subsidies-for-solar-panel-recycling-projects": "2026-12-19",
+      "mercomindia.com/dynolt-raises-5-million-for-rd-ev-charging-storage-power-conversion": "2026-12-19",
+      "pv-tech.org/manufacturing-roundup-midsummer-solarmax-tongwei-mission-solar": "2026-12-19",
+      "pv-magazine-usa.com/2026/12/18/the-environmental-challenges-of-reshoring-u-s-solar-manufacturing": "2026-12-19",
+      "pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031": "2026-12-19",
+      "pv-magazine-usa.com/2026/12/18/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031": "2026-12-19",
+      "pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs": "2026-12-19",
+      "pv-magazine-usa.com/2026/12/18/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs": "2026-12-19"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-18"
+        "last_ok": "2026-12-19"
       }
     },
     "alerts": {},
