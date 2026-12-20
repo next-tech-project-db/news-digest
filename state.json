@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.106454,
-  "requests": 36,
+  "spent_usd": 0.109598,
+  "requests": 37,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
@@ -9,114 +9,6 @@
       "2026-12": 0.043109
     },
     "cache": {
-      "cb17986dd92fe66b": {
-        "summary": {
-          "title": "Cambridge Energy wins award for prefabricated solar tracker",
-          "main_point": "Cambridge Energy's Nomad Montaro solar tracker has been recognized for its prefabricated design that simplifies solar project construction.",
-          "bullets": [
-            "The Nomad Montaro integrates bifacial modules, wiring, and electronics onto a galvanized steel frame.",
-            "Cambridge Energy claims the factory-built, single-axis tracking system allows for installation speeds three times faster than conventional methods."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-09"
-      },
-      "1af9a267725d2032": {
-        "summary": {
-          "title": "Monsson on Romania and CEE BESS market development, supplier dynamics, and building in-house capabilities",
-          "main_point": "The Romanian grid-scale market has emerged as one of Europe\u2019s busiest in the past few years, but what are the views and strategy of one of its early-movers?",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-09"
-      },
-      "7ee78913607f5e2f": {
-        "summary": {
-          "title": "Voltec Solar launches lightweight module for industrial rooftops",
-          "main_point": "French manufacturer Voltec Solar has introduced the Be Light module, designed for rooftops with limited load-bearing capacity.",
-          "bullets": [
-            "The module weighs 7.5 kg and features 36 half-cut cells measuring 1,970 mm x 405 mm.",
-            "The product results in a rooftop load of less than 5 kg/m\u00b2 and offers a power output between 160 W and 170 W."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-09"
-      },
-      "32dba2bf8cd3822c": {
-        "summary": {
-          "title": "Vikran Engineering completes initial phase of large-scale solar project",
-          "main_point": "Vikran Engineering has finished nearly 100 MW of its 969 MW solar project in Maharashtra.",
-          "bullets": [
-            "The project is being developed under the PM-KUSUM scheme with an EPC contract value exceeding INR 3,500 crore.",
-            "Vikran Engineering secured over INR 2,940 crore in term loan financing from the Indian Renewable Energy Development Agency since May 2026."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-09"
-      },
-      "9ed04ff5f2446f43": {
-        "summary": {
-          "title": "AT Capital Group commits to Indian renewable energy investment",
-          "main_point": "AT Capital Group announced a major investment to support India's renewable energy and battery storage capacity goals.",
-          "bullets": [
-            "The firm pledged approximately INR 50,000 crore ($5.7 billion) to fund solar, wind, hybrid, and firm and dispatchable renewable energy projects.",
-            "Investment will be deployed through Juniper Green Energy to help reach India's target of 500 GW of non-fossil fuel capacity by 2030.",
-            "Sources differ on the currency notation: (Mercom India) states \u20b9500 billion, while (pv magazine India) states INR 50,000 crore."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-09"
-      },
-      "ecb10e92d6bf9b77": {
-        "summary": {
-          "title": "Rajasthan Electronics and Instruments invites bids for rooftop solar projects",
-          "main_point": "REIL is seeking contractors to supply balance of system components and install 7,000 rooftop solar projects in Banswara.",
-          "bullets": [
-            "The tender covers 7,000 projects, each with a capacity of 1.1 kWp.",
-            "The scope includes installation, commissioning, net metering, and 10 years of operation and maintenance services."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-09"
-      },
-      "b35429bb9c6ec101": {
-        "summary": {
-          "title": "Inox Solar Americas to Supply 987 MW Modules to Three US Projects",
-          "main_point": "Inox Solar Americas, a subsidiary of Inox Clean Energy, has signed agreements to supply 987 MW of solar modules for three utility-scale solar projects in the U.S.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-09"
-      },
-      "387aef09e410b7c0": {
-        "summary": {
-          "title": "New York Power Authority proposes new renewable energy targets",
-          "main_point": "The New York Power Authority has released a draft plan targeting the addition of 3.2 GW of solar and 2.8 GW of battery storage.",
-          "bullets": [
-            "The 2027-28 Renewables Strategic Plan is currently open for public consultation."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-09"
-      },
-      "65901bab016971bd": {
-        "summary": {
-          "title": "NextPower Energy Storage targets 20-30% growth, standalone division gaining traction post-acquisition",
-          "main_point": "Energy-Storage.news Premium catches up with Tom Cornell, CEO of Energy Storage at solar and battery energy storage system (BESS) solutions provider NextPower, at RE+ 2026, in Las Vegas, Nevada, US.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-09"
-      },
       "6377d04895b9df82": {
         "summary": {
           "title": "European Commission proposes measures to reduce inverter supply chain risks",
@@ -1120,26 +1012,6 @@
       }
     },
     "shown": {
-      "pv-magazine.com/2026/12/09/bos-optimizing-costs": "2026-12-09",
-      "pv-magazine.com/2026/12/09/germany-expects-renewables-to-supply-59-of-electricity-in-2026-2": "2026-12-09",
-      "pv-magazine.com/2026/12/09/work-underway-on-262-mw-solar-plus-storage-project-in-romania": "2026-12-09",
-      "energy-storage.news/monsson-on-romania-and-cee-bess-market-development-supplier-dynamics-and-building-in-house-capabilities": "2026-12-09",
-      "pv-magazine.com/2026/12/09/voltec-unveils-framed-solar-module-weighing-just-7-5-kg": "2026-12-09",
-      "pv-magazine.com/2026/12/09/dualsun-showcases-residential-solar-module-resistant-to-5-cm-hailstones": "2026-12-09",
-      "mercomindia.com/coal-india-issues-epc-tender-for-solar-project-in-uttar-pradesh": "2026-12-09",
-      "mercomindia.com/ntpc-subsidiary-floats-tender-for-solar-project-in-odisha": "2026-12-09",
-      "pv-magazine-india.com/2026/12/09/vikran-engineering-completes-nearly-100-mw-of-its-969-mw-solar-power-project": "2026-12-09",
-      "pv-tech.org/indias-solar-financing-challenge-shifts-from-capital-availability-project-execution": "2026-12-09",
-      "mercomindia.com/at-capital-pledges-\u20b9500-billion-for-renewable-energy-projects-in-india": "2026-12-09",
-      "pv-magazine-india.com/2026/12/09/at-capital-to-invest-inr-50000-crore-in-indias-energy-transition-through-juniper": "2026-12-09",
-      "mercomindia.com/rajasthan-floats-rate-contract-tender-for-bos-of-rooftop-solar-projects": "2026-12-09",
-      "mercomindia.com/inox-solar-americas-to-supply-987-mw-modules-to-three-us-projects": "2026-12-09",
-      "energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll": "2026-12-09",
-      "pv-tech.org/us-round-up-consumers-energy-vesper-goodfinch-advance-solar-portfolio": "2026-12-09",
-      "pv-tech.org/inox-solar-americas-987mw-module-supply-us-utility-solar-projects": "2026-12-09",
-      "pv-magazine-india.com/2026/12/09/us-solar-capacity-tops-300-gw-as-developers-secure-250-gw-pipeline": "2026-12-09",
-      "pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries": "2026-12-09",
-      "energy-storage.news/nextpower-energy-storage-targets-20-30-growth-standalone-division-gaining-traction-post-acquisition": "2026-12-09",
       "pv-tech.org/european-commission-diversifyeu-package-solar-inverter-supply-chain-risks": "2026-12-10",
       "pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies": "2026-12-10",
       "pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone": "2026-12-10",
@@ -1284,47 +1156,47 @@
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-19"
+        "last_ok": "2026-12-20"
       }
     },
     "alerts": {},
