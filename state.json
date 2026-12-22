@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.109598,
-  "requests": 38,
+  "spent_usd": 0.116055,
+  "requests": 40,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.043109
+      "2026-12": 0.045775
     },
     "cache": {
       "aee2c548e05fbf90": {
@@ -900,6 +900,119 @@
         },
         "mode": "ai",
         "date": "2026-12-19"
+      },
+      "973ae2913898c542": {
+        "summary": {
+          "title": "Scottish government approves solar co-location in Fife and three standalone BESS",
+          "main_point": "The Scottish government has approved a 49.9 MW solar and 35 MW battery storage project near Cupar, Fife, developed by BLC Energy.",
+          "bullets": [
+            "The project has secured a Gate 2 Phase 1 grid connection offer, allowing it to connect before the end of 2030.",
+            "Construction is scheduled to begin in 2028."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-22"
+      },
+      "60cecb3111284882": {
+        "summary": {
+          "title": "BESS is a success story being failed by GB market design",
+          "main_point": "The UK government is accused of failing to adequately modernise the energy system, threatening the success of battery energy storage systems.",
+          "bullets": [
+            "The current market design is described as a risk to the BESS success story."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-22"
+      },
+      "50777386ad59a5cc": {
+        "summary": {
+          "title": "Spanish solar capture price reaches \u20ac121.11/MWh in November",
+          "main_point": "PV captured a price of \u20ac121.11/MWh in Spain during November 2026, according to APPA Renovables.",
+          "bullets": [
+            "The November captured price represented 72% of the average electricity market price.",
+            "The average wholesale market price in November was \u20ac167.89/MWh, an increase of 186.3% from November 2025.",
+            "The MIBGAS index rose 192.3% year over year, from \u20ac45/MWh in June to \u20ac87.4/MWh in November."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-22"
+      },
+      "d0024b6e89411035": {
+        "summary": {
+          "title": "IPGCL Invites Bids for Rooftop Solar Projects Under PM Surya Ghar in Delhi",
+          "main_point": "Indraprastha Power Generation Company (IPGCL) has invited bids from engineering, procurement, and construction (EPC) contractors and rooftop solar vendors to install grid-connected rooftop solar systems at approximately 220,000 residential households across Delhi under the PM Surya Ghar: Muft Bijli ",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-22"
+      },
+      "70ca6090e56f9acc": {
+        "summary": {
+          "title": "India's power sector focuses on integration and dispatch in 2026",
+          "main_point": "India's power sector shifted its focus in 2026 from installed capacity to the reliable integration and dispatch of clean energy.",
+          "bullets": [
+            "The government plans to integrate over 900 GW of installed non-fossil capacity by 2035.",
+            "India crossed 50% non-fossil installed electricity capacity in 2026."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-22"
+      },
+      "9ede1f5d18daf4cd": {
+        "summary": {
+          "title": "JK Cement to source solar power from SolarEdge project",
+          "main_point": "JK Cement will invest \u20b975.24 million to acquire a 26% equity stake in SolarEdge Energy to source solar power for its grinding units.",
+          "bullets": [
+            "The investment is valued at $814,285.",
+            "SolarEdge Energy is a subsidiary of Oriana Power."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-22"
+      },
+      "445e4ce48548a761": {
+        "summary": {
+          "title": "Indiana\u2019s 1.3 GW Mammoth solar complex is fully operational",
+          "main_point": "The 1.3 GW Mammoth Solar complex in Indiana is now fully online following the completion of the Mammoth South project.",
+          "bullets": [
+            "The project was developed in four phases, with construction beginning in 2021.",
+            "The complex spans 4,500 acres in Starke County, with 20% of the land used for solar."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-22"
+      },
+      "54e3dd0c330c5387": {
+        "summary": {
+          "title": "U.S. battery investigation carries risk of tariffs or price floors",
+          "main_point": "A market update from Intertek CEA suggests a 64% chance of new tariffs or minimum import prices resulting from a U.S. Commerce Department investigation.",
+          "bullets": [
+            "The Section 232 investigation, launched on November 2, 2026, covers the entire storage value chain including inverters and software.",
+            "The probe is global and includes China, South Korea, and Japan."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-22"
+      },
+      "5ef38e8b9fe7aa00": {
+        "summary": {
+          "title": "CubicPV appoints Bruce Sohn as executive chairman",
+          "main_point": "CubicPV has appointed Bruce Sohn as executive chairman to advance its perovskite solar ambitions and strengthen ties with First Solar.",
+          "bullets": [
+            "The appointment is intended to reinforce the company's commercial perovskite strategy."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-22"
       }
     },
     "shown": {
@@ -1036,52 +1149,66 @@
       "pv-tech.org/seg-solar-continues-expansion-4gw-us-hjt-solar-module-factory": "2026-12-21",
       "solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace": "2026-12-21",
       "energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess": "2026-12-21",
-      "energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme": "2026-12-21"
+      "energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme": "2026-12-21",
+      "pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess": "2026-12-22",
+      "energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design": "2026-12-22",
+      "pv-magazine.com/2026/12/22/spanish-solar-capture-price-reaches-e121-11-mwh-in-november": "2026-12-22",
+      "mercomindia.com/ipgcl-invites-bids-for-rooftop-solar-projects-under-pm-surya-ghar-in-delhi": "2026-12-22",
+      "pv-magazine-india.com/2026/12/22/pm-surya-ghar-one-crore-household-application-target": "2026-12-22",
+      "mercomindia.com/cmpdi-floats-epc-tender-for-solar-projects-in-odisha": "2026-12-22",
+      "pv-tech.org/india-2026-manufacturing-boom-grid-bottlenecks": "2026-12-22",
+      "pv-magazine-india.com/2026/12/22/indias-power-sector-steps-into-self-reliance-and-systemic-maturity": "2026-12-22",
+      "mercomindia.com/jk-cement-source-solar-power-from-solaredges-13-2-mw-project": "2026-12-22",
+      "mercomindia.com/madhya-pradesh-power-generator-tenders-floating-solar-project": "2026-12-22",
+      "pv-magazine-usa.com/2026/12/22/indianas-mammoth-1-3-gw-solar-project-now-fully-operational": "2026-12-22",
+      "pv-magazine-usa.com/2026/12/22/latest-u-s-battery-investigation-carries-strong-chance-of-tariffs-or-price-floors-says-intertek-cea-says": "2026-12-22",
+      "pv-magazine-india.com/2026/12/22/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports": "2026-12-22",
+      "pv-tech.org/first-solar-president-bruce-sohn-executive-chairman-cubicpv": "2026-12-22"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-21"
+        "last_ok": "2026-12-22"
       }
     },
     "alerts": {},
