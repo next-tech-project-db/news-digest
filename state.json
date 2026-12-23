@@ -1,202 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.116055,
-  "requests": 40,
+  "spent_usd": 0.122884,
+  "requests": 42,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.045775
+      "2026-12": 0.048406
     },
     "cache": {
-      "aee2c548e05fbf90": {
-        "summary": {
-          "title": "DTEK and Fluence deliver battery storage in Ukraine",
-          "main_point": "DTEK and Fluence have deployed 200 MW/400 MWh of battery energy storage across six sites in Ukraine, while Octopus Energy and DTEK received approval for a rooftop solar and storage program.",
-          "bullets": [
-            "DTEK and Fluence delivered 200 MW/400 MWh of battery energy storage system capacity across six sites in Ukraine (pv magazine)."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "2043f773bbd570c2": {
-        "summary": {
-          "title": "Silic\u00e9o Group acquires solar and EV charging provider Solengie",
-          "main_point": "France-based solar EPC and project development company Silic\u00e9o Group has acquired the solar photovoltaic installer Solengie.",
-          "bullets": [
-            "Silic\u00e9o Group, a France-based solar EPC and project development company, has acquired Solengie, a solar photovoltaic installer (Mercom India)."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "2380e6298d4b251d": {
-        "summary": {
-          "title": "EU selects eight solar projects for cross-border funding",
-          "main_point": "The European Commission has allocated \u20ac31.2 million to eight solar projects in Finland and Bulgaria totaling 500 MW of capacity.",
-          "bullets": [
-            "The 2026 call for the EU Renewable Energy Financing Mechanism had a \u20ac54.9 million budget financed by Luxembourg (pv magazine).",
-            "A total of \u20ac31.2 million was allocated to eight selected projects representing 500 MW of solar capacity (pv magazine).",
-            "Selected projects include a 99.9 MW agrivoltaic plant in Siikajoki receiving \u20ac4.89 million, a 90 MW project in Kajaani receiving \u20ac8.19 million, and a 65 MW project in Hartola receiving \u20ac4.25 million (pv magazine)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "94f8f8258da3475c": {
-        "summary": {
-          "title": "Sri Lanka battery tender prices drop as Japan secures supply",
-          "main_point": "Sri Lanka's second grid-scale battery tender saw a price reduction of 11% compared to the first round, while Saft signed a 200 MWh supply deal in Japan.",
-          "bullets": [
-            "Sri Lanka's second battery energy storage system tender received a bid of LKR 1.808 million per MW per month, 11% lower than the first round (pv magazine).",
-            "The second tender in Sri Lanka seeks 25 projects of 10 MW/40 MWh each, totaling 250 MW/1,000 MWh (pv magazine).",
-            "Saft will supply battery energy storage system equipment for two projects in Japan totaling 100 MW/200 MWh (Energy-Storage.news)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "05d53c7f41f0fa67": {
-        "summary": {
-          "title": "NLC India Renewables wins 1,000 MW solar and storage project",
-          "main_point": "NLC India Renewables has secured a contract for a 1,000 MW solar project integrated with 660 MW/2,640 MWh of battery storage in Rajasthan.",
-          "bullets": [
-            "NLC India Renewables received a Letter of Award for 1,000 MW of solar power integrated with 660 MW/2,640 MWh of battery energy storage at Pugal Solar Park (pv magazine India).",
-            "Maharashtra State Electricity Distribution Company has invited bids for battery energy storage systems on a build, own and operate basis (Mercom India)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "d984a84962d78ad3": {
-        "summary": {
-          "title": "China prepares policy package to support solar industry",
-          "main_point": "The Chinese government is developing a policy package to address grid integration and industry competition, while the industry moves toward consolidation.",
-          "bullets": [
-            "The National Energy Administration is preparing a policy package to support renewable energy development, focusing on grid integration and curbing excessive competition (pv magazine).",
-            "A solar module quality improvement initiative was launched on Dec. 10 by the CPIA and other organizations (pv magazine).",
-            "China's PV manufacturing market is beginning to rebalance as the industry moves from price wars to consolidation (PV Tech)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "27ea4b357cd97856": {
-        "summary": {
-          "title": "Arevon brings Illinois solar project online",
-          "main_point": "Arevon Energy has started commercial operations at its 124 MWdc Big Muddy Solar Project in Illinois.",
-          "bullets": [
-            "The 124 MWdc Big Muddy Solar Project in Jackson County, Illinois, has begun commercial operations (Solar Power World).",
-            "Canadian Solar reported a $321 million Q3 net loss (pv magazine USA)."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "9b3ac9994a682781": {
-        "summary": {
-          "title": "Rystad Energy forecasts 2027 renewable and storage growth",
-          "main_point": "Rystad Energy projects 462 GW of new solar and 159 GW of battery storage in 2027, predicting a shift in electricity price patterns.",
-          "bullets": [
-            "Rystad Energy expects 159 GW of new battery storage and 462 GW of solar capacity in 2027 (pv magazine USA)."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "6fe6ad9822c0dbbd": {
-        "summary": {
-          "title": "Survey finds C&I companies prioritizing onsite power",
-          "main_point": "A survey of 213 commercial and industrial power decision makers indicates that 51% plan to generate their own power for new or expanded facilities.",
-          "bullets": [
-            "82% of survey respondents identified power procurement as a business priority (pv magazine USA).",
-            "17% of facilities managed by respondents are currently fully powered by onsite generation, with expectations for this to reach 34% by 2035 (pv magazine USA).",
-            "52% of facilities are expected to draw at least 30% of their power from onsite generation by 2035 (pv magazine USA)."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "70a02b32658583fe": {
-        "summary": {
-          "title": "Greece passes law allowing renewable energy sharing",
-          "main_point": "Greece has enacted legislation enabling households, businesses, and public entities to generate and share renewable energy.",
-          "bullets": [
-            "The law transposes EU Directive 2024/1711, allowing participants to manage energy sharing privately or through a third-party company.",
-            "Energy sharing schemes are capped at 6 MW of installed renewable energy or energy storage capacity.",
-            "Participants must ensure that energy sharing is not their primary commercial or professional activity."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "03a0918cd579bdb3": {
-        "summary": {
-          "title": "France considers 25 MW grid connections for hybrid solar and storage",
-          "main_point": "France\u2019s Energy Regulatory Commission (CRE) has issued a favorable opinion on a draft decree that would increase the maximum capacity for connecting hybrid generation and storage installations to distribution networks.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-12"
-      },
-      "7bd4e013427a49a5": {
-        "summary": {
-          "title": "DTEK and Fluence deliver battery storage capacity in Ukraine",
-          "main_point": "DTEK and Fluence have deployed 200 MW/400 MWh of battery energy storage across six sites in Ukraine.",
-          "bullets": [
-            "The project was recognized as the winner of the pv magazine Awards 2026 in the projects category."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "4256df406616f0af": {
-        "summary": {
-          "title": "Dubai selects winner for 3.2 GW solar and 9.6 GWh storage tender",
-          "main_point": "The Dubai Electricity and Water Authority has announced the winner of its tender for an integrated solar and battery project.",
-          "bullets": [
-            "The tender involves 3.2 GW of solar capacity and 9.6 GWh of energy storage."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "49661e758da9d1c9": {
-        "summary": {
-          "title": "Gujarat regulator upholds 30% limit on captive solar energy banking",
-          "main_point": "The Gujarat Electricity Regulatory Commission rejected a textile manufacturer's request to allow 100% banking of surplus captive solar energy.",
-          "bullets": [
-            "The commission maintained the 30% energy banking limit previously set by power distribution companies."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-12"
-      },
-      "0f0e3f57f4cc4add": {
-        "summary": {
-          "title": "In case you missed it: Solar stories of the week",
-          "main_point": "Analyst estimates SpaceX\u2019s first HJT solar cell manufacturing line at 0.7 GW, sees 30 GW buildout by 2031 A solar cell manufacturing equipment order from Singulus Technologies is expected to supply a new SpaceX facility in Bastrop, Texas.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-12"
-      },
       "5d02b910be97a78d": {
         "summary": {
           "title": "HyperStrong showcases energy storage solutions for artificial intelligence data centers",
@@ -1013,34 +825,128 @@
         },
         "mode": "ai",
         "date": "2026-12-22"
+      },
+      "e22336551f16d2ef": {
+        "summary": {
+          "title": "Germany awards 2.23GW in latest oversubscribed utility-scale PV tender",
+          "main_point": "Germany's Federal Network Agency has awarded 2.231GW of utility-scale solar capacity in its latest ground-mounted tender.",
+          "bullets": [
+            "The tender was oversubscribed (PV Tech).",
+            "The capacity awarded is 2,231 MW (Mercom India) or 2.231GW (PV Tech).",
+            "The auction is for December 2026 (Mercom India)."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-23"
+      },
+      "584450d94a94b5fb": {
+        "summary": {
+          "title": "Italy awards 12 GW of battery storage in record capacity auction",
+          "main_point": "Terna awarded 12 GW of nominal battery storage capacity in Italy's 2028 capacity market auction.",
+          "bullets": [
+            "The auction contracted 12 GW of nominal battery storage capacity, equivalent to 4.5 GW of derated capacity.",
+            "Terna awarded a total of 35.8 GW of derated capacity across all technologies.",
+            "The auction also contracted 6.4 GW of newly permitted derated capacity and 1.9 GW of foreign derated capacity."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-23"
+      },
+      "7887ad05452dc47b": {
+        "summary": {
+          "title": "Polish battery storage market enters new development phase",
+          "main_point": "Poland could see 14-15 GW of large-scale energy storage connected to the grid by the beginning of the next decade.",
+          "bullets": [
+            "Over 5 GW of capacity obligations for batteries have been contracted in the capacity market over the last few years.",
+            "A 4.15 billion PLN program from NFO\u015aiGW supported projects totaling approximately 3.9 GW and 14.5 GWh of capacity.",
+            "Total storage capacity to be launched by 2030 could reach 11 GW when accounting for correction factors."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-23"
+      },
+      "cda033fa1812610d": {
+        "summary": {
+          "title": "Coal India tenders battery storage projects in Odisha",
+          "main_point": "Coal India has invited bids to develop standalone battery energy storage systems at four locations in Odisha.",
+          "bullets": [
+            "The tender was issued on behalf of subsidiary Mahanadi Coalfields."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-23"
+      },
+      "ad9b29324cdb62e1": {
+        "summary": {
+          "title": "Researchers develop method to recover silver from end-of-life solar cells",
+          "main_point": "Scientists have created a process using tin and tin-bismuth alloys to recover silver from discarded crystalline silicon solar cells.",
+          "bullets": [
+            "The physicometallurgical process achieved a silver capture rate of 95.49%.",
+            "The method involves using molten alloys as capture agents to extract silver from crushed solar cells."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-23"
+      },
+      "46ff1d177184d63c": {
+        "summary": {
+          "title": "NGE Green Energy commissions 75 MW of solar projects in Tamil Nadu",
+          "main_point": "NGE Green Energy has commissioned 75 MW of solar capacity to supply power to eight industrial customers.",
+          "bullets": [
+            "The projects were built at a combined cost of about INR 300 crore.",
+            "The plants are expected to generate 12.8 crore units of electricity annually.",
+            "Supply to customers began in September 2026."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-23"
+      },
+      "beb3d9cf2d0bebe3": {
+        "summary": {
+          "title": "Shell sells Silicon Ranch stake to Apollo Global Management funds",
+          "main_point": "Shell has agreed to sell its entire shareholding in Silicon Ranch Corp. for $1.46 billion.",
+          "bullets": [
+            "The transaction is expected to close in the first half of 2027.",
+            "Shell anticipates a net value of about $1.28 billion from the sale after adjustments."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-23"
+      },
+      "5d442afb645afdd9": {
+        "summary": {
+          "title": "Silfab Solar seeks buyer under creditor protection",
+          "main_point": "Silfab Solar has entered court-supervised restructuring in Canada and the United States to find a buyer.",
+          "bullets": [
+            "The company secured up to $50 million in debtor-in-possession financing to cover operating costs.",
+            "A court order pauses creditor collection through Dec. 31, 2026."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-23"
+      },
+      "4ef4d7a2a28d5aab": {
+        "summary": {
+          "title": "NeoVolta signs 9GWh supply agreement with SK On subsidiary",
+          "main_point": "Battery energy storage system manufacturer NeoVolta has entered into a 9GWh supply agreement with a US subsidiary of SK On.",
+          "bullets": [
+            "The agreement involves the supply of battery energy storage systems."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-23"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/12/11/projects-rapid-rollout": "2026-12-12",
-      "pv-magazine-india.com/2026/12/11/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing": "2026-12-12",
-      "mercomindia.com/siliceo-group-acquires-solar-and-ev-charging-solutions-provider-solengie": "2026-12-12",
-      "pv-magazine.com/2026/12/11/eu-cross-border-tender-backs-eight-solar-projects-in-finland-bulgaria": "2026-12-12",
-      "pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery": "2026-12-12",
-      "pv-magazine.com/2026/12/11/sri-lanka-plans-1-2-gw-of-batteries-as-storage-bid-drops-11": "2026-12-12",
-      "energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors": "2026-12-12",
-      "mercomindia.com/msedcl-invites-bids-for-battery-energy-storage-projects": "2026-12-12",
-      "pv-magazine-india.com/2026/12/11/nlc-india-renewables-secures-loa-for-1000-mw-solar-project-with-660-mw-2640-mwh-battery-storage": "2026-12-12",
-      "pv-magazine-india.com/2026/12/11/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027": "2026-12-12",
-      "pv-magazine.com/2026/12/11/chinese-pv-industry-brief-pv-exports-up-16-9-as-output-falls": "2026-12-12",
-      "pv-magazine-india.com/2026/12/11/gopin-semicon-to-expand-into-solar-ingot-and-wafer-manufacturing": "2026-12-12",
-      "pv-tech.org/china-pv-industry-review-2026-market-rebalancing-slump-not-over": "2026-12-12",
-      "pv-magazine-usa.com/2026/12/11/in-case-you-missed-it-solar-stories-of-the-week-5": "2026-12-12",
-      "solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois": "2026-12-12",
-      "pv-magazine-usa.com/2026/12/11/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027": "2026-12-12",
-      "pv-magazine-usa.com/2026/12/11/more-than-half-of-ci-companies-plan-to-pursue-onsite-power-as-grid-constraints-tighten-survey-finds": "2026-12-12",
-      "pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050": "2026-12-12",
-      "pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power": "2026-12-12",
-      "pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects": "2026-12-12",
-      "pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage": "2026-12-12",
-      "mercomindia.com/dubai-selects-winner-of-3-2-gw-solar-9-6-gwh-energy-storage-auction": "2026-12-12",
-      "mercomindia.com/new-south-wales-awards-7-1-gw-renewable-15-6-gwh-storage-projects": "2026-12-12",
-      "pv-magazine-india.com/2026/12/11/beyond-spec-sheets-why-system-engineering-and-lifecycle-economics-will-define-solar-plus-storage": "2026-12-12",
-      "mercomindia.com/gerc-rejects-captive-solar-consumers-plea-for-100-surplus-energy-banking": "2026-12-12",
       "solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier": "2026-12-13",
       "solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy": "2026-12-13",
       "mercomindia.com/eu-proposes-curbs-on-high-risk-solar-and-storage-inverter-suppliers": "2026-12-15",
@@ -1163,52 +1069,71 @@
       "pv-magazine-usa.com/2026/12/22/indianas-mammoth-1-3-gw-solar-project-now-fully-operational": "2026-12-22",
       "pv-magazine-usa.com/2026/12/22/latest-u-s-battery-investigation-carries-strong-chance-of-tariffs-or-price-floors-says-intertek-cea-says": "2026-12-22",
       "pv-magazine-india.com/2026/12/22/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports": "2026-12-22",
-      "pv-tech.org/first-solar-president-bruce-sohn-executive-chairman-cubicpv": "2026-12-22"
+      "pv-tech.org/first-solar-president-bruce-sohn-executive-chairman-cubicpv": "2026-12-22",
+      "pv-tech.org/germany-ground-mount-pv-tender-oversubscribed": "2026-12-23",
+      "mercomindia.com/germany-awards-2-23-gw-of-solar-projects-in-december-auction": "2026-12-23",
+      "pv-magazine-india.com/2026/12/23/germany-awards-2-23-gw-in-oversubscribed-solar-auction": "2026-12-23",
+      "pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries": "2026-12-23",
+      "wysokienapiecie.pl/123735-od-boomu-do-konsolidacji-polskie-magazyny-bateryjne-wchodza-w-nowy-etap": "2026-12-23",
+      "mercomindia.com/coal-india-floats-tender-for-battery-storage-projects-in-odisha": "2026-12-23",
+      "energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says": "2026-12-23",
+      "pv-magazine-india.com/2026/12/23/india-standalone-bess-projects-financial-viability-risks": "2026-12-23",
+      "pv-magazine-india.com/2026/12/23/global-database-tracks-nearly-5000-battery-storage-projects": "2026-12-23",
+      "pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys": "2026-12-23",
+      "pv-magazine-india.com/2026/12/23/nge-green-energy-75-mw-solar-projects-tamil-nadu": "2026-12-23",
+      "pv-magazine-usa.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds": "2026-12-23",
+      "pv-tech.org/shell-sells-silicon-ranch-stake-renewables-retreat-continues": "2026-12-23",
+      "pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds": "2026-12-23",
+      "solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory": "2026-12-23",
+      "pv-magazine.com/2026/12/23/silfab-solar-seeks-buyer-under-creditor-protection": "2026-12-23",
+      "pv-magazine-usa.com/2026/12/22/silfab-solar-seeks-sale-under-creditor-protection": "2026-12-23",
+      "pv-tech.org/silfab-seeks-buyer-begins-restructuring-proceedings-us-canada": "2026-12-23",
+      "energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary": "2026-12-23"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-22"
+        "last_ok": "2026-12-23"
       }
     },
     "alerts": {},
