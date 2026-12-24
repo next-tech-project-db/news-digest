@@ -1,40 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.122884,
-  "requests": 42,
+  "spent_usd": 0.130147,
+  "requests": 44,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.048406
+      "2026-12": 0.051311
     },
     "cache": {
-      "5d02b910be97a78d": {
-        "summary": {
-          "title": "HyperStrong showcases energy storage solutions for artificial intelligence data centers",
-          "main_point": "Energy storage manufacturer HyperStrong presented new utility-scale battery systems and solutions tailored for the power needs of artificial intelligence data centers at the RE+ conference.",
-          "bullets": [
-            "The company is targeting energy storage applications beyond traditional renewable energy projects.",
-            "The new systems are designed to address the complex power requirements of artificial intelligence data centers."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-13"
-      },
-      "38a7a9c985064fd8": {
-        "summary": {
-          "title": "Holliston activates solar-plus-storage project on former landfill",
-          "main_point": "The Town of Holliston and Onyx Renewables have activated a 3.4-megawatt solar-plus-storage installation on a former municipal landfill.",
-          "bullets": [
-            "The Marshall Street project combines solar generation with battery storage.",
-            "The installation is located on previously used municipal land in Holliston, Massachusetts."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-13"
-      },
       "4cf6c2d3e1c6d3b2": {
         "summary": {
           "title": "EU proposes curbs on high-risk solar and storage inverter suppliers",
@@ -944,11 +918,128 @@
         },
         "mode": "ai",
         "date": "2026-12-23"
+      },
+      "61b7a9932a60a95b": {
+        "summary": {
+          "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
+          "main_point": "The UK government has approved the Fosse Green Energy project, which includes a 381 MW solar array and a 480 MWh battery energy storage system.",
+          "bullets": [
+            "The project is a joint venture between Windel Energy and Recurrent Energy.",
+            "More than 3.6 GW of solar capacity from projects greater than 100 MW has been approved in Lincolnshire since July 2024.",
+            "The project was subject to the Nationally Significant Infrastructure Project planning process."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-24"
+      },
+      "151c7f683ce14f05": {
+        "summary": {
+          "title": "Avalon revives 130 MW green hydrogen project in Spain",
+          "main_point": "A public consultation has opened for modifications to the Jaul\u00f3n green hydrogen project, which now features 199.68 MWp of solar capacity and 167.7 MW of nominal capacity.",
+          "bullets": [
+            "The project is developed by Jarico Energ\u00eda 2, S.L.U., a company linked to Avalon Renovables.",
+            "The revised documentation increases the nominal capacity from 161.1 MW to 167.7 MW.",
+            "The development includes three facilities with a combined electrolyzer capacity of 450 MW."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-24"
+      },
+      "e21c8cfcd547904f": {
+        "summary": {
+          "title": "Activ8 Solar Energies develops its own solar panel for the Irish market",
+          "main_point": "Irish installer Activ8 Solar Energies has launched the Atlas Duo, a 460 W bifacial n-type solar panel manufactured in China.",
+          "bullets": [
+            "The company decided to develop its own panel after Qcells restructured its European business.",
+            "The panel is designed to be paired with the company\u2019s Atlas AI software."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-24"
+      },
+      "bcaf4d2a0f209044": {
+        "summary": {
+          "title": "Pace Digitek secures INR 367 crore BESS supply order from G R Infraprojects",
+          "main_point": "Lineage Power, a subsidiary of Pace Digitek, has received a Letter of Award for a 400 MWh battery energy storage system project in Maharashtra.",
+          "bullets": [
+            "The project is located at NTPC\u2019s Mouda Super Thermal Power Station.",
+            "Lineage Power\u2019s FY27 BESS product supply orders have crossed INR 1,200 crore.",
+            "The company's total executable order book has exceeded INR 15,000 crore."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-24"
+      },
+      "bf73ecb586f32c38": {
+        "summary": {
+          "title": "Swatten unveils 120 kWh C&I battery storage system",
+          "main_point": "Chinese manufacturer Swatten has launched a new battery energy storage system for commercial and industrial applications using an external power conversion system architecture.",
+          "bullets": [
+            "The system is available in two models with rated energy capacities of 100.45 kWh and 120.54 kWh.",
+            "Both models utilize 314 Ah lithium iron phosphate cells.",
+            "The system allows for up to four battery clusters to be connected in parallel."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-24"
+      },
+      "eda9f7a02ac321d6": {
+        "summary": {
+          "title": "China retrofits coal plant with 480 MWh of molten salt storage",
+          "main_point": "China Datang Corp. has commissioned a 120 MW/480 MWh molten salt thermal energy storage system at its Wangtan coal-fired power station.",
+          "bullets": [
+            "The project aims to allow the coal plant to reduce its net power export to the grid to zero while remaining operational.",
+            "The system uses 120 MW of electric heating capacity to store thermal energy.",
+            "The project entered operation on Dec. 5."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-24"
+      },
+      "445dad0c5e7740d8": {
+        "summary": {
+          "title": "California to end property tax exclusion for new solar and batteries",
+          "main_point": "A property tax exclusion for new solar and battery installations in California is set to expire on Jan. 1, 2027.",
+          "bullets": [
+            "SEG Solar announced plans for a $350 million, 4 GW automated HJT module factory in Texas."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-24"
+      },
+      "2c36294643d90a56": {
+        "summary": {
+          "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
+          "main_point": "solar industry focuses on utility-scale plants or residential rooftops, SunWize Power & Battery operates in the industrial off-grid niche, building standalone power systems for remote infrastructure where grid extensions are costly or impractical.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-24"
+      },
+      "9649732854537c35": {
+        "summary": {
+          "title": "Texas floating solar project would be largest in the U.S. by an order of magnitude",
+          "main_point": "Diligence Offshore Services and AccuSolar have proposed a 391 MW floating solar array for a data center campus in Port Arthur, Texas.",
+          "bullets": [
+            "The project is planned to span 2,275 acres across Pleasure Island and Sabine Lake.",
+            "The proposal includes a 225 MW coastal onshore wind farm and utility-scale battery storage.",
+            "Existing U.S. floating solar installations are currently in the single-digit megawatt range."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-24"
       }
     },
     "shown": {
-      "solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier": "2026-12-13",
-      "solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy": "2026-12-13",
       "mercomindia.com/eu-proposes-curbs-on-high-risk-solar-and-storage-inverter-suppliers": "2026-12-15",
       "pv-magazine-usa.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17": "2026-12-15",
       "pv-magazine.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17": "2026-12-15",
@@ -1088,52 +1179,64 @@
       "pv-magazine.com/2026/12/23/silfab-solar-seeks-buyer-under-creditor-protection": "2026-12-23",
       "pv-magazine-usa.com/2026/12/22/silfab-solar-seeks-sale-under-creditor-protection": "2026-12-23",
       "pv-tech.org/silfab-seeks-buyer-begins-restructuring-proceedings-us-canada": "2026-12-23",
-      "energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary": "2026-12-23"
+      "energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary": "2026-12-23",
+      "pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire": "2026-12-24",
+      "pv-tech.org/solar-plus-battery-storage-spain-low-capture-price": "2026-12-24",
+      "pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain": "2026-12-24",
+      "pv-magazine.com/2026/12/24/we-came-up-with-the-recipe-for-the-perfect-solar-panel-in-ireland": "2026-12-24",
+      "pv-magazine-india.com/2026/12/24/pace-digitek-secures-inr-367-crore-bess-supply-order-from-g-r-infraprojects": "2026-12-24",
+      "pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system": "2026-12-24",
+      "pv-magazine-india.com/2026/12/24/spml-infra-rept-battero-1-1-gwh-lfp-battery-cells": "2026-12-24",
+      "pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage": "2026-12-24",
+      "pv-magazine-usa.com/2026/12/24/in-case-you-missed-it-solar-stories-of-the-week-1224": "2026-12-24",
+      "pv-magazine-usa.com/2026/12/23/bluewave-closes-financing-for-12-solar-and-storage-projects-across-massachusetts-and-new-york": "2026-12-24",
+      "pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications": "2026-12-24",
+      "pv-magazine-usa.com/2026/12/23/texas-floating-solar-project-would-be-largest-in-the-u-s-by-an-order-of-magnitude": "2026-12-24"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-23"
+        "last_ok": "2026-12-24"
       }
     },
     "alerts": {},
