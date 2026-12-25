@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.130147,
-  "requests": 44,
+  "spent_usd": 0.134777,
+  "requests": 46,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.051311
+      "2026-12": 0.053182
     },
     "cache": {
       "4cf6c2d3e1c6d3b2": {
@@ -1037,6 +1037,81 @@
         },
         "mode": "ai",
         "date": "2026-12-24"
+      },
+      "0602c0ed05de0137": {
+        "summary": {
+          "title": "Agrivoltaic system increases grape production at Spanish vineyard",
+          "main_point": "A pilot agrivoltaic installation in Spain has been used to study the compatibility of solar power and grape cultivation.",
+          "bullets": [
+            "The installation covers approximately 120 m\u00b2 and provides shade for 32 Merlot vines planted in 2003.",
+            "The project was completed in late 2024 by the German institute DLR in collaboration with Bettergy.",
+            "Technical details and results from grape harvests in 2025 and 2026 were shared by the vineyard director."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-25"
+      },
+      "e223b1d15698e663": {
+        "summary": {
+          "title": "Hail risk poses growing threat to global solar infrastructure",
+          "main_point": "Severe weather, particularly hail, is becoming a significant concern for solar project developers worldwide.",
+          "bullets": [
+            "Research indicates an increasing frequency of very large hail in parts of Europe, including northeastern Spain, southwestern France, and northern Italy."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-25"
+      },
+      "e9e245c5a9f38f9a": {
+        "summary": {
+          "title": "Italy awards 12 GW of battery storage in record capacity auction",
+          "main_point": "Terna awarded 35.8 GW of derated capacity in its 2028 capacity market auction, with battery storage securing 12 GW of nominal capacity.",
+          "bullets": [
+            "The 12 GW of nominal battery storage capacity is equivalent to 4.5 GW of derated capacity.",
+            "The auction also contracted 6.4 GW of newly permitted derated capacity and 1.9 GW of foreign derated capacity.",
+            "Terna attributed the results to a strong acceleration in permitting procedures."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-25"
+      },
+      "41a18c34472518d4": {
+        "summary": {
+          "title": "NLC India Invites Bids for Battery Storage Project in Haryana",
+          "main_point": "NLC India has invited bids for the development of a standalone battery energy storage system, on behalf of its wholly owned subsidiary NLC India Renewables, in Haryana.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-25"
+      },
+      "c70258425ff5e1b6": {
+        "summary": {
+          "title": "Fujiyama commissions 500 MWh battery manufacturing facility in Uttar Pradesh",
+          "main_point": "Fujiyama Power Systems has commissioned a 500 MWh tubular battery manufacturing plant in Hathras, Uttar Pradesh.",
+          "bullets": [
+            "The facility is located in Hathras, Uttar Pradesh.",
+            "The plant has a manufacturing capacity of 500 MWh."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-25"
+      },
+      "429bf366ca515fbb": {
+        "summary": {
+          "title": "Maharashtra regulator notifies new renewable energy regulations",
+          "main_point": "The Maharashtra Electricity Regulatory Commission has notified seven new regulations covering various aspects of renewable energy.",
+          "bullets": [
+            "The regulations cover open access, grid connectivity, rooftop solar, battery energy storage systems, grid operations, renewable purchase obligations, and forecasting and scheduling."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-25"
       }
     },
     "shown": {
@@ -1191,52 +1266,58 @@
       "pv-magazine-usa.com/2026/12/24/in-case-you-missed-it-solar-stories-of-the-week-1224": "2026-12-24",
       "pv-magazine-usa.com/2026/12/23/bluewave-closes-financing-for-12-solar-and-storage-projects-across-massachusetts-and-new-york": "2026-12-24",
       "pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications": "2026-12-24",
-      "pv-magazine-usa.com/2026/12/23/texas-floating-solar-project-would-be-largest-in-the-u-s-by-an-order-of-magnitude": "2026-12-24"
+      "pv-magazine-usa.com/2026/12/23/texas-floating-solar-project-would-be-largest-in-the-u-s-by-an-order-of-magnitude": "2026-12-24",
+      "pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard": "2026-12-25",
+      "pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide": "2026-12-25",
+      "pv-magazine-india.com/2026/12/24/italy-awards-12-gw-of-battery-storage-in-record-capacity-auction": "2026-12-25",
+      "mercomindia.com/nlc-india-invites-bids-for-battery-storage-project-in-haryana": "2026-12-25",
+      "mercomindia.com/fujiyama-commissions-500-mwh-battery-manufacturing-facility-in-uttar-pradesh": "2026-12-25",
+      "mercomindia.com/maharashtras-renewable-energy-goals-get-regulatory-push-from-merc": "2026-12-25"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-24"
+        "last_ok": "2026-12-25"
       }
     },
     "alerts": {},
