@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.134777,
-  "requests": 46,
+  "spent_usd": 0.13788,
+  "requests": 47,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
@@ -9,120 +9,6 @@
       "2026-12": 0.053182
     },
     "cache": {
-      "4cf6c2d3e1c6d3b2": {
-        "summary": {
-          "title": "EU proposes curbs on high-risk solar and storage inverter suppliers",
-          "main_point": "The European Commission has proposed excluding high-risk inverter suppliers from EU-funded clean energy projects to reduce foreign dependency.",
-          "bullets": [
-            "The proposal aims to strengthen domestic manufacturing capabilities within the European Union."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-15"
-      },
-      "2f41d152c08df23b": {
-        "summary": {
-          "title": "Rooftop PV study finds snow and frost reduce winter yield",
-          "main_point": "A study in southern Norway found that snow and frost can reduce winter solar yield by nearly 17%.",
-          "bullets": [
-            "Researchers monitored two 315 W IBC monocrystalline silicon modules between November 2025 and February 2026.",
-            "The study found that the Marion snow loss model systematically overestimated losses compared to field measurements."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-15"
-      },
-      "15dfa2b5ce6df20c": {
-        "summary": {
-          "title": "EU awards cross-border tender deals to 500MW solar PV capacity",
-          "main_point": "The European Union has selected eight projects in Finland and Bulgaria to receive \u20ac38.18 million in funding.",
-          "bullets": [
-            "The funding supports seven solar PV projects in Finland and one solar-plus-storage facility in Bulgaria.",
-            "The total funding amount is equivalent to US$41 million."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-15"
-      },
-      "e0112af86a31331d": {
-        "summary": {
-          "title": "KP Group to set up energy storage park in Gujarat",
-          "main_point": "KP Group has begun construction on an integrated battery manufacturing and energy storage park in Ajamnagar, Gujarat.",
-          "bullets": [
-            "The facility is planned to house 10 GWh of BESS assembly and 10 GWh of LFP cell manufacturing capacity (pv magazine India).",
-            "The first phase involves an investment of approximately INR 5,000 crore (pv magazine India)."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-15"
-      },
-      "7b6b33962dfe1805": {
-        "summary": {
-          "title": "Dr Reddy\u2019s to procure clean energy from AMPIN project",
-          "main_point": "AMPIN Energy Transition has signed a power purchase agreement with Dr. Reddy\u2019s Laboratories for a 68.8 MW wind-solar project.",
-          "bullets": [
-            "India is currently working toward a target of 500 GW of non-fossil fuel-based installed electricity capacity by 2030 (pv magazine India)."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-15"
-      },
-      "c7868dfe579c2c2a": {
-        "summary": {
-          "title": "Pace Digitek wins Coal India battery storage contract",
-          "main_point": "Pace Digitek Ltd has been awarded an EPC contract by Coal India Ltd for a 187.5 MW/750 MWh battery energy storage system in Telangana.",
-          "bullets": [
-            "The contract is valued at INR 10,737.37 million, including GST.",
-            "The project includes 15 years of operation and maintenance services and is scheduled for completion within 11 months."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-15"
-      },
-      "ab5b88e84dc5fd5e": {
-        "summary": {
-          "title": "US launches security probe into battery and energy storage imports",
-          "main_point": "The U.S. Department of Commerce has initiated an investigation into imports of batteries and their derivatives.",
-          "bullets": [
-            "U.S. utility-scale battery storage capacity reached 55.7 GW in September, with most growth driven by lithium-ion technology (pv magazine USA)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-15"
-      },
-      "fc744900ef229878": {
-        "summary": {
-          "title": "DEWA and Massachusetts town announce solar-plus-storage projects",
-          "main_point": "New solar-plus-storage projects have been announced in Dubai and Massachusetts.",
-          "bullets": [
-            "DEWA awarded a solar-plus-storage project with an LCOE of 2.485 US cents per kWh (PV Tech).",
-            "The Town of Holliston and Onyx Renewables activated a 3.4-MW solar-plus-storage project on a former municipal landfill (Solar Power World)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-15"
-      },
-      "c60e9b1097970d09": {
-        "summary": {
-          "title": "Hawaiian Electric secures $3 billion conditional DOE loan",
-          "main_point": "The U.S. Department of Energy has announced a $3 billion conditional loan commitment to Hawaiian Electric Company.",
-          "bullets": [
-            "The funding will support the 40 MW/160 MWh Waena Battery Energy Storage System and the repowering of the Waiau Power Plant.",
-            "The commitment is provided under the Energy Dominance Financing Program."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-15"
-      },
       "507f8aaf5f313ebc": {
         "summary": {
           "title": "EU solar market expected to reach record installations in 2026",
@@ -1115,25 +1001,6 @@
       }
     },
     "shown": {
-      "mercomindia.com/eu-proposes-curbs-on-high-risk-solar-and-storage-inverter-suppliers": "2026-12-15",
-      "pv-magazine-usa.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17": "2026-12-15",
-      "pv-magazine.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17": "2026-12-15",
-      "pv-tech.org/eu-awards-cross-border-tender-deals-to-500mw-solar-pv-capacity": "2026-12-15",
-      "pv-tech.org/european-energy-secures-us195-million-for-323mw-danish-solar-plus-storage-portfolio": "2026-12-15",
-      "mercomindia.com/kp-group-to-set-up-20-gwh-energy-storage-park-in-gujarat": "2026-12-15",
-      "pv-magazine-india.com/2026/12/14/kp-group-forays-into-battery-manufacturing-with-10-gwh-bess-assembly-and-cell-manufacturing-plans-in-gujarat": "2026-12-15",
-      "mercomindia.com/chhattisgarh-mandates-energy-storage-renewable-projects-above-5-mw": "2026-12-15",
-      "mercomindia.com/dr-reddys-to-procure-clean-energy-from-ampins-68-8-mw-wind-solar-project": "2026-12-15",
-      "pv-magazine-india.com/2026/12/14/the-missing-link-in-indias-renewable-energy-growth-is-access-to-timely-finance": "2026-12-15",
-      "mercomindia.com/coal-india-announces-winner-of-750-mwh-battery-storage-auction": "2026-12-15",
-      "mercomindia.com/amea-power-secures-326-million-750mw-battery-storage-projects": "2026-12-15",
-      "pv-magazine-india.com/2026/12/14/pace-digitek-secures-187-5-mw-750-mwh-bess-epc-contract-from-coal-india": "2026-12-15",
-      "mercomindia.com/us-launches-security-probe-into-battery-and-energy-storage-system-imports": "2026-12-15",
-      "pv-magazine-usa.com/2026/12/14/flow-battery-makers-hope-pilot-projects-lead-to-mainstream-success": "2026-12-15",
-      "pv-magazine-usa.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems": "2026-12-15",
-      "pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems": "2026-12-15",
-      "pv-tech.org/dewa-lowest-solar-plus-storage-lcoe-latest-tender": "2026-12-15",
-      "pv-magazine-usa.com/2026/12/14/hawaiian-electric-secures-3-billion-conditional-doe-loan-commitment-for-major-energy-projects": "2026-12-15",
       "pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target": "2026-12-16",
       "pv-magazine.com/2026/12/15/eus-solar-market-to-contract-in-2027": "2026-12-16",
       "pv-magazine.com/2026/12/15/european-parliament-moves-to-strengthen-eu-content-requirements-for-renewables-auctions": "2026-12-16",
@@ -1277,47 +1144,47 @@
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-25"
+        "last_ok": "2026-12-26"
       }
     },
     "alerts": {},
