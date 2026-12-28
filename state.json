@@ -1,124 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.140658,
-  "requests": 49,
+  "spent_usd": 0.147645,
+  "requests": 51,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.053648
+      "2026-12": 0.056592
     },
     "cache": {
-      "1af7434d1c369317": {
-        "summary": {
-          "title": "Irish solar capture rates reach record low in 2026",
-          "main_point": "Solar capture rates in Ireland have trended downward since 2024, hitting a record low of 81% in April 2026.",
-          "bullets": [
-            "Analysis by Kilowatt.ie founder Dominic \u00d3 Gallach\u00f3ir indicates capture rates were near 100% until 2024.",
-            "The EU is expected to install a record 69.2 GW of solar capacity by the end of 2026 (Mercom India)."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-17"
-      },
-      "adc706b6c0ef2a5b": {
-        "summary": {
-          "title": "European Commission urges member states to adopt building energy rules",
-          "main_point": "The European Commission has issued reasoned opinions to ten member states for failing to transpose the revised Energy Performance of Buildings Directive.",
-          "bullets": [
-            "The directive aims for a zero-emission building stock by 2050 and includes requirements for solar installations on certain buildings.",
-            "Member states were required to notify the commission of transposition measures by May 29."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-17"
-      },
-      "8d87d0481b7059a4": {
-        "summary": {
-          "title": "Onyx Solar completes BIPV installation at historic Spanish building",
-          "main_point": "Onyx Solar installed 491 square meters of photovoltaic glazing at the Nuncio Nuevo building in Toledo, Spain.",
-          "bullets": [
-            "The system uses 216 amorphous silicon modules across four skylights, totaling 16.64 kW of solar capacity.",
-            "The installation features four 5 kW Fronius Symo inverters, providing a total inverter capacity of 20 kW.",
-            "The project is expected to generate approximately 23,800 kWh of electricity annually."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-17"
-      },
-      "d3397f6dae208e57": {
-        "summary": {
-          "title": "SECI invites bids for solar and energy storage projects in India",
-          "main_point": "The Solar Energy Corp. of India has issued tenders for solar-plus-storage and pumped storage projects.",
-          "bullets": [
-            "SECI is seeking 1,200 MW of solar projects integrated with 1,200 MW/4,800 MWh of battery energy storage in Ladakh (PV Tech).",
-            "SECI also invited bids for 1.5 GW/12 GWh of interstate transmission system-connected pumped storage projects (pv magazine India)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-17"
-      },
-      "9ec055a225cc995b": {
-        "summary": {
-          "title": "Chinese solar industry faces challenges following 2026 downturn",
-          "main_point": "After a difficult 2026 marked by halving installations, the Chinese solar industry is planning for a recovery in 2027.",
-          "bullets": [
-            "Leading manufacturers are implementing self-help measures to stimulate future growth."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-17"
-      },
-      "35505bae01da5ecd": {
-        "summary": {
-          "title": "NTPC Invites EoI from C&I Consumers for Captive Power Projects",
-          "main_point": "NTPC has invited expressions of interest (EoI) from commercial and industrial (C&I) entities willing to hold a minimum equity stake of 26% in captive coal-based power generation or renewable energy projects and enter into long-term power offtake arrangements.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-17"
-      },
-      "81f5cd1a56f9c066": {
-        "summary": {
-          "title": "Cybersecurity and the architecture of modern grid equipment",
-          "main_point": "power grid is becoming more digital, more interconnected, and more dependent than ever on software-driven equipment.",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-17"
-      },
-      "6a034baebcbf8e2a": {
-        "summary": {
-          "title": "Geronimo Power commissions Bee Hollow solar plant in Illinois",
-          "main_point": "Independent power producer Geronimo Power has started commercial operations at its 150 MW Bee Hollow Solar plant.",
-          "bullets": [
-            "The facility is located in St. Clair County, Illinois."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-17"
-      },
-      "8d3f4067521b7afc": {
-        "summary": {
-          "title": "Pii Energy receives grant for plug-in solar-plus-battery solution",
-          "main_point": "New Mexico-based Pii Energy was awarded a $50,000 grant to develop its Edge 2000 solar-plus-battery system.",
-          "bullets": [
-            "The grant is part of the New Mexico Economic Development Department\u2019s $725,000 Science and Technology Business Startup Grant program.",
-            "The Edge 2000 system includes 1.2 kW of solar panels and 2 kWh of battery backup."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-17"
-      },
       "4421f2f55ac66ffa": {
         "summary": {
           "title": "Poland\u2019s solar capacity to overtake coal in 2027",
@@ -787,22 +677,124 @@
         },
         "mode": "ai",
         "date": "2026-12-27"
+      },
+      "611902bc8f7e91a5": {
+        "summary": {
+          "title": "Impact of reduced snow cover on solar irradiance",
+          "main_point": "DNV's Solcast team found that while Christmas snow cover has declined in several regions, this does not consistently result in higher solar irradiance due to other factors like cloud cover.",
+          "bullets": [
+            "Snow cover declines were noted in parts of the central and eastern U.S., southern Sweden, the Baltic states, inland Greece, and Asia\u2019s southern snow fringe.",
+            "White Christmases remained stable in Siberia, Finland, and the Canadian Prairies between 1988\u20132006 and 2007\u20132025."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-28"
+      },
+      "7bdc9bac529c739c": {
+        "summary": {
+          "title": "Solar curtailment in Spain increases by 130%",
+          "main_point": "Solar power curtailment in Spain reached 3.47 TWh between January and August 2026, a 130% increase compared to the same period in 2025.",
+          "bullets": [
+            "Curtailment rose from 1.51 TWh in the first eight months of 2025 to 3.47 TWh in the same period of 2026.",
+            "Solar energy has accounted for approximately 90% of monthly curtailed energy since May 2025.",
+            "Badajoz and Seville are identified as the primary constraint hotspots."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-28"
+      },
+      "52609667517c6922": {
+        "summary": {
+          "title": "Vattenfall faces agricultural implementation challenges at German agrivoltaic site",
+          "main_point": "The 76 MW T\u00fctzpatz agrivoltaic plant in Germany has struggled to implement its planned agricultural activities one year after commissioning.",
+          "bullets": [
+            "The project covers approximately 93 hectares and was designed to integrate electricity generation with arable farming and poultry production.",
+            "Two sections of the plant, T\u00fctzpatz 2 and T\u00fctzpatz 3, cover 45.5 hectares with a total capacity of 32.7 MW and use single-axis solar trackers."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-28"
+      },
+      "2dd7af337e7afef7": {
+        "summary": {
+          "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
+          "main_point": "A research team led by scientists from China\u2019s Peking University has proposed a new urban planning model that combines electric micromobility with rooftop PV systems.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-28"
+      },
+      "b4334a6639a90b46": {
+        "summary": {
+          "title": "Safety failures linked to fatal collapse at Chinese energy storage project",
+          "main_point": "An investigation found that delays in securing a cavern roof led to a collapse that killed four workers at a 1.05 GW/6.3 GWh compressed air energy storage project.",
+          "bullets": [
+            "The incident occurred on July 31, 2026, in Zhuozi County, Ulanqab, when 50 cubic meters of rock broke away from a cavern arch.",
+            "A July safety inspection by the project company had previously identified rockfall risks and support installation delays."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-28"
+      },
+      "902d23cdfcd8bfa1": {
+        "summary": {
+          "title": "ENGIE wins 300 MW of peak power supply projects in India",
+          "main_point": "ENGIE secured two renewable-plus-storage projects totaling 300 MW of peak power supply capacity through SECI tenders.",
+          "bullets": [
+            "The award includes a 150 MW project requiring two hours of evening peak storage and a 150 MW firm and dispatchable renewable energy project requiring four hours of daily peak supply.",
+            "The 150 MW CfD project corresponds to 300 MWh of energy delivery."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-28"
+      },
+      "a8497a2407f6d641": {
+        "summary": {
+          "title": "Study suggests lower solar costs could reduce household electric bills",
+          "main_point": "A Synapse Energy Economics analysis suggests that reducing home solar costs to $1 per watt could save households in seven states nearly $6.5 billion annually.",
+          "bullets": [
+            "The potential savings are estimated at nearly $6.5 billion a year across Connecticut, Illinois, Maryland, Massachusetts, New Jersey, New York, and Virginia.",
+            "The study projects cumulative savings of about $90 billion by 2040."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-28"
+      },
+      "450ed8361cce8fbb": {
+        "summary": {
+          "title": "Researchers develop battery anodes from recycled solar cells and plastic waste",
+          "main_point": "A research team led by Western University created a method to 3D-print lithium-ion battery anodes using silicon from end-of-life PV cells and carbon nanotubes from plastic waste.",
+          "bullets": [
+            "The process involves mechanically fragmenting end-of-life PV cells to recover silicon.",
+            "The resulting composite material was evaluated using scanning electron microscopy and electrochemical performance testing."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-28"
+      },
+      "a773780051e55c4d": {
+        "summary": {
+          "title": "Incentive stacking model for industrial flywheel storage",
+          "main_point": "A U.S. research team developed a model showing that stacking multiple financial incentives could reduce the payback period for industrial flywheel energy storage to three years.",
+          "bullets": [
+            "The model uses 15-minute load data to assess the economic viability of flywheels for demand response.",
+            "Researchers plan to expand the study to include hybrid energy storage systems."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-28"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026": "2026-12-17",
-      "pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables": "2026-12-17",
-      "mercomindia.com/eu-to-add-record-69-2-gw-of-solar-in-2026-installations-to-fall-in-2027": "2026-12-17",
-      "pv-magazine-india.com/2026/12/17/eus-solar-market-to-contract-in-2027": "2026-12-17",
-      "pv-magazine.com/2026/12/17/eu-warns-member-states-over-transposing-building-energy-rules": "2026-12-17",
-      "pv-magazine.com/2026/12/17/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain": "2026-12-17",
-      "pv-tech.org/seci-invites-bids-1-2gw-4-8gwh-solar-plus-bess-ladakh": "2026-12-17",
-      "pv-tech.org/how-chinas-pv-industry-is-hoping-to-bounce-back-in-2027": "2026-12-17",
-      "mercomindia.com/ntpc-invites-eoi-from-ci-consumers-for-captive-power-projects": "2026-12-17",
-      "mercomindia.com/jakeda-invites-bids-for-rooftop-solar-projects-on-government-buildings": "2026-12-17",
-      "pv-magazine-india.com/2026/12/17/cybersecurity-and-the-architecture-of-modern-grid-equipment": "2026-12-17",
-      "pv-tech.org/geronimo-power-150mw-bee-hollow-solar-plant-illinois": "2026-12-17",
-      "pv-magazine-usa.com/2026/12/16/plug-in-solar-startup-pii-energy-awarded-new-mexico-economic-development-grant": "2026-12-17",
       "pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027": "2026-12-18",
       "energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline": "2026-12-18",
       "pv-magazine.com/2026/12/18/uk-startup-raises-2-4-million-for-ai-powered-solar-forecasting": "2026-12-18",
@@ -897,52 +889,66 @@
       "mercomindia.com/nlc-india-invites-bids-for-battery-storage-project-in-haryana": "2026-12-25",
       "mercomindia.com/fujiyama-commissions-500-mwh-battery-manufacturing-facility-in-uttar-pradesh": "2026-12-25",
       "mercomindia.com/maharashtras-renewable-energy-goals-get-regulatory-push-from-merc": "2026-12-25",
-      "wysokienapiecie.pl/123761-elektryczne-kombi-za-milion-zlotych-ile-zasiegu-stracilo-zima": "2026-12-27"
+      "wysokienapiecie.pl/123761-elektryczne-kombi-za-milion-zlotych-ile-zasiegu-stracilo-zima": "2026-12-27",
+      "pv-magazine-usa.com/2026/12/28/why-less-christmas-snow-doesnt-always-mean-morelight-for-solar-panels": "2026-12-28",
+      "pv-magazine.com/2026/12/28/why-less-christmas-snow-doesnt-always-mean-morelight-for-solar-panels": "2026-12-28",
+      "pv-magazine.com/2026/12/28/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south": "2026-12-28",
+      "pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned": "2026-12-28",
+      "pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242": "2026-12-28",
+      "pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china": "2026-12-28",
+      "pv-magazine-india.com/2026/12/28/engie-secures-300-mw-of-peak-power-supply-from-renewable-plus-storage-projects-in-india": "2026-12-28",
+      "pv-magazine-india.com/2026/12/28/cheap-power-is-solved-2027-is-about-dependable-power": "2026-12-28",
+      "pv-magazine-india.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh": "2026-12-28",
+      "pv-magazine-usa.com/2026/12/28/lower-cost-of-home-solar-and-batteries-could-cut-electric-bills-over-6-billion-a-year-across-seven-states": "2026-12-28",
+      "pv-magazine-usa.com/2026/12/28/how-plug-in-solar-captured-the-american-imagination-in-2026": "2026-12-28",
+      "pv-magazine-usa.com/2026/12/28/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics": "2026-12-28",
+      "pv-magazine-usa.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years": "2026-12-28",
+      "pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years": "2026-12-28"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-27"
+        "last_ok": "2026-12-28"
       }
     },
     "alerts": {},
