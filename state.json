@@ -1,129 +1,14 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.147645,
-  "requests": 51,
+  "spent_usd": 0.154304,
+  "requests": 53,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.056592
+      "2026-12": 0.059262
     },
     "cache": {
-      "4421f2f55ac66ffa": {
-        "summary": {
-          "title": "Poland\u2019s solar capacity to overtake coal in 2027",
-          "main_point": "GlobalData forecasts that solar energy will become Poland's largest source of installed capacity by 2027.",
-          "bullets": [
-            "Solar capacity is expected to more than double between 2025 and 2035.",
-            "Coal capacity is forecast to decline by more than a third between 2025 and 2035.",
-            "Solar capacity grew at a compound annual growth rate of more than 40% from 2020 to 2025."
-          ],
-          "claim_type": "reported"
-        },
-        "mode": "ai",
-        "date": "2026-12-18"
-      },
-      "4ee454a7485f5071": {
-        "summary": {
-          "title": "German battery storage projects advance with 3.5GWh total capacity",
-          "main_point": "Several German energy companies have reached project milestones for a combined 3.5GWh of battery energy storage systems.",
-          "bullets": [
-            "EnBW has taken final investment decision on a 2.7GWh battery energy storage system.",
-            "Luxcara is proceeding to construction on a 600MWh battery energy storage system.",
-            "ju:niz Energy, Tesvolt and Envision have reached ready-to-build status on a 240MWh system."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-18"
-      },
-      "eb62ccae297c7286": {
-        "summary": {
-          "title": "UK startup raises \u00a32.4 million for AI-powered solar forecasting",
-          "main_point": "SKAIY has secured \u00a32.4 million in funding to deploy AI technology that forecasts solar output volatility.",
-          "bullets": [
-            "The company also received a \u00a3500,000 grant from the Innovate UK Growth Catalyst programme.",
-            "The technology uses ground-based sky cameras to provide forecasts ranging from less than five minutes to 60 minutes ahead."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-18"
-      },
-      "901cef6073b1b6b6": {
-        "summary": {
-          "title": "Indian government agencies invite bids for solar and storage projects",
-          "main_point": "SJVN and the Solar Energy Corporation of India have issued separate tenders for rooftop solar and solar-plus-storage projects.",
-          "bullets": [
-            "SJVN is seeking developers for grid-connected rooftop solar projects on central and state government buildings.",
-            "The Solar Energy Corporation of India invited bids for 1,200MW of solar integrated with 4,800MWh of battery storage in Ladakh (Energy-Storage.news)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-18"
-      },
-      "3b0e3a61dbd11f8c": {
-        "summary": {
-          "title": "India updates solar module efficiency standards and proposes inverter regulations",
-          "main_point": "The Ministry of New and Renewable Energy has revised solar module efficiency thresholds and proposed a new approval regime for inverters.",
-          "bullets": [
-            "New efficiency requirements for solar modules under the Approved List of Models and Manufacturers will take effect on April 1, 2027, and January 1, 2029.",
-            "The ministry has proposed an Approved List of Models and Manufacturers regime for solar inverters."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-18"
-      },
-      "b923d1504b873bc7": {
-        "summary": {
-          "title": "Celloraa Energy commits over INR 3,000 crore to Gujarat solar manufacturing",
-          "main_point": "Celloraa Energy signed an agreement with the Government of Gujarat to invest over INR 3,000 crore in solar manufacturing facilities.",
-          "bullets": [
-            "The investment supports 1.2 GW of solar cell manufacturing capacity, with commissioning expected by the end of 2027.",
-            "The project is expected to generate more than 1,500 direct and indirect employment opportunities."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-18"
-      },
-      "c49a247070102761": {
-        "summary": {
-          "title": "Arevon Secures $566 Million for Energy Storage Project in California",
-          "main_point": "U.S.-based energy developer, owner, and operator Arevon Energy has closed approximately $566 million in financing for its\u2026",
-          "bullets": [],
-          "claim_type": "reported"
-        },
-        "mode": "extractive",
-        "date": "2026-12-18"
-      },
-      "2a44b6684b950fac": {
-        "summary": {
-          "title": "Recurrent Energy commissions Arizona projects as US solar capacity grows",
-          "main_point": "Recurrent Energy has commissioned a 150MWac solar project and 600MWh battery system in Arizona, while national data shows solar leading capacity additions.",
-          "bullets": [
-            "In 2025, the U.S. added 36.7 GW of renewable capacity, with solar accounting for 29.8 GW (pv magazine USA).",
-            "Solar captured 60% of new U.S. electricity capacity additions in the first quarter of 2026 (pv magazine USA)."
-          ],
-          "claim_type": "official_data"
-        },
-        "mode": "ai",
-        "date": "2026-12-18"
-      },
-      "4283b05f09a111bf": {
-        "summary": {
-          "title": "Crux raises US$100 million in Series C funding",
-          "main_point": "Crux has secured US$100 million in Series C funding to expand its energy financing operations.",
-          "bullets": [
-            "The funding round was led by G2 Venture Partners and CalSTRS."
-          ],
-          "claim_type": "company_claim"
-        },
-        "mode": "ai",
-        "date": "2026-12-18"
-      },
       "a6bd3a1b5868fc0b": {
         "summary": {
           "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
@@ -792,27 +677,125 @@
         },
         "mode": "ai",
         "date": "2026-12-28"
+      },
+      "a968d4e634dd55ac": {
+        "summary": {
+          "title": "Entech secures $85 million in syndicated financing from ten banks",
+          "main_point": "Entech has obtained $85 million in syndicated financing from a group of ten banks.",
+          "bullets": [
+            "The financing was provided by ten banks to support the company's operations in solar power generation, energy storage, and electrical conversion solutions."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-29"
+      },
+      "fc5f85c45115b041": {
+        "summary": {
+          "title": "1414 Degrees advances silicon anode material toward battery cell production",
+          "main_point": "1414 Degrees is working with the Rochester Institute of Technology to produce prototype battery cells using its silicon nanoparticle anode material.",
+          "bullets": [
+            "The prototype cells are intended for evaluation by partners in Italy and Ukraine for drone and space applications.",
+            "The company reports its silicon nanoparticle anode material has demonstrated capacities of around 550 mAh/g, with an initial performance goal of 600 mAh/g."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-29"
+      },
+      "267ece1dd12f4d40": {
+        "summary": {
+          "title": "German researchers propose new designs for more sustainable, repairable solar modules",
+          "main_point": "Researchers at TH K\u00f6ln University of Applied Sciences are developing proposals to improve the sustainability, repairability, and recyclability of solar modules.",
+          "bullets": [
+            "The project, GreenSolarModules, is coordinated by the Fraunhofer Institute for Solar Energy Systems.",
+            "The research focuses on reducing material and energy consumption in solar glass, polymer films, and potting compounds."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-29"
+      },
+      "9c061555a47f385d": {
+        "summary": {
+          "title": "Hitachi, Kyoto University build AI platform for lead-free perovskites",
+          "main_point": "Hitachi and Kyoto University have launched a joint project to develop an AI platform for researching lead-free perovskite solar cells and photocatalysts.",
+          "bullets": [
+            "The AI4LEC platform will integrate data from materials synthesis, computation, and performance testing to suggest new experiments and materials.",
+            "The project aims to address challenges in reproducing lab-scale performance in mass production."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-29"
+      },
+      "556031f09b34da2e": {
+        "summary": {
+          "title": "Insolation Green Energy to commence commercial production by January 2027",
+          "main_point": "Insolation Green Energy has begun trial manufacturing at its new aluminium frames facility in Madhya Pradesh, with commercial production expected by January 2027.",
+          "bullets": [
+            "The facility has an annual production capacity of 18,000 metric tonnes.",
+            "The company holds a Bureau of Indian Standards licence, No. CM/L-8200232911, for the production of various aluminium alloy products."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-29"
+      },
+      "1b46b307af408bee": {
+        "summary": {
+          "title": "Flat Glass plans solar glass factory in Oman",
+          "main_point": "Flat Glass Group plans to invest OMR 180 million ($468 million) to build a solar glass factory in Oman.",
+          "bullets": [
+            "The facility will be located in the Special Economic Zone at Duqm and will have an annual production capacity of 1.25 million metric tons.",
+            "Construction is expected to take approximately 24 months."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-29"
+      },
+      "8943c2c98851baab": {
+        "summary": {
+          "title": "Before blaming equipment, find out where the energy went",
+          "main_point": "Operating data is necessary to understand the long-term energy performance of solar plants beyond the peak efficiency figures provided on datasheets.",
+          "bullets": [
+            "A single point of capacity factor can cost a 100 MW plant more than half a million dollars annually.",
+            "U.S. solar plants deliver less energy than forecast on average."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-29"
+      },
+      "6e664c8708a31468": {
+        "summary": {
+          "title": "US residential solar market faces another year of consolidation",
+          "main_point": "Experts predict that the residential solar market in 2027 will be shaped by trends including battery adoption and the need for installers to diversify.",
+          "bullets": [
+            "Predictions for 2026 included the growth of third-party ownership and the use of AI to lower prices.",
+            "Experts suggest that the residential landscape has shifted in several key markets."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-29"
+      },
+      "660d3ffc702cc2da": {
+        "summary": {
+          "title": "Utility-scale battery failure rates drop 98% since 2018",
+          "main_point": "Global failure rates for utility-scale lithium-ion battery energy storage systems decreased by 98% between 2018 and 2025, according to EPRI.",
+          "bullets": [
+            "Cumulative grid-scale storage capacity reached 634 GWh by the end of 2025.",
+            "In the United States, failure rates fell 97% from their pre-2021 peak across 149 GWh of capacity."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2026-12-29"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027": "2026-12-18",
-      "energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline": "2026-12-18",
-      "pv-magazine.com/2026/12/18/uk-startup-raises-2-4-million-for-ai-powered-solar-forecasting": "2026-12-18",
-      "mercomindia.com/sjvn-invites-bids-for-rooftop-solar-projects-government-buildings": "2026-12-18",
-      "energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh": "2026-12-18",
-      "pv-magazine-india.com/2026/12/18/beyond-solar-panels-why-inverter-technology-will-define-indias-next-solar-growth-phase": "2026-12-18",
-      "mercomindia.com/mnre-raises-minimum-solar-module-efficiency-thresholds-under-almm": "2026-12-18",
-      "pv-tech.org/indias-mnre-proposes-almm-regime-solar-inverters": "2026-12-18",
-      "pv-magazine-india.com/2026/12/18/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat": "2026-12-18",
-      "pv-magazine-india.com/2026/12/18/sunfraa-global-crosses-175-mw-in-commissioned-solar-capacity-eyes-bess-expansion": "2026-12-18",
-      "pv-magazine-india.com/2026/12/18/malaysia-extends-residential-solar-rebates-launches-pv-incentive-scheme-for-religious-and-welfare-organizations": "2026-12-18",
-      "mercomindia.com/arevon-secures-566-million-for-energy-storage-project-in-california": "2026-12-18",
-      "pv-magazine-usa.com/2026/12/17/jupiter-power-earns-20-year-280-million-municipal-agreement-to-advance-700-mw-battery-storage-project": "2026-12-18",
-      "energy-storage.news/developer-arevon-raises-us566-million-for-in-construction-california-bess-project": "2026-12-18",
-      "pv-tech.org/recurrent-energy-begins-commercial-operations-arizona-solar-bess-projects": "2026-12-18",
-      "pv-magazine-usa.com/2026/12/17/why-u-s-solar-policy-is-fighting-yesterdays-battles-while-the-industry-moves-ahead": "2026-12-18",
-      "pv-magazine-usa.com/2026/12/17/surplus-solar-wind-power-could-reshape-us-industrial-energy-use": "2026-12-18",
-      "pv-tech.org/crux-raises-us100-million-in-series-c-funding": "2026-12-18",
       "pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model": "2026-12-19",
       "pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy": "2026-12-19",
       "pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030": "2026-12-19",
@@ -903,52 +886,61 @@
       "pv-magazine-usa.com/2026/12/28/how-plug-in-solar-captured-the-american-imagination-in-2026": "2026-12-28",
       "pv-magazine-usa.com/2026/12/28/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics": "2026-12-28",
       "pv-magazine-usa.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years": "2026-12-28",
-      "pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years": "2026-12-28"
+      "pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years": "2026-12-28",
+      "mercomindia.com/entech-secures-85-million-in-syndicated-financing-from-ten-banks": "2026-12-29",
+      "pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production": "2026-12-29",
+      "pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules": "2026-12-29",
+      "pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites": "2026-12-29",
+      "pv-magazine-india.com/2026/12/29/insolation-green-energy-to-commence-commercial-production-at-aluminium-frames-manufacturing-facility-by-january-2027": "2026-12-29",
+      "pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman": "2026-12-29",
+      "pv-magazine-usa.com/2026/12/29/before-blaming-equipment-find-out-where-the-energy-went": "2026-12-29",
+      "pv-magazine.com/2026/12/29/us-residential-solar-market-faces-another-year-of-consolidation": "2026-12-29",
+      "pv-magazine-usa.com/2026/12/29/utility-scale-battery-failure-rates-drop-98-since-2018": "2026-12-29"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-28"
+        "last_ok": "2026-12-29"
       }
     },
     "alerts": {},
