@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "spent_usd": 0.161028,
-  "requests": 55,
+  "spent_usd": 0.163719,
+  "requests": 57,
   "pv_tube": {
     "ledger": {
       "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.061715
+      "2026-12": 0.064406
     },
     "cache": {
       "973ae2913898c542": {
@@ -778,6 +778,119 @@
         },
         "mode": "ai",
         "date": "2026-12-30"
+      },
+      "fdba08543b0d544c": {
+        "summary": {
+          "title": "Italy nears 50 GW solar milestone following 2026 growth",
+          "main_point": "Italy installed 6.32 GW of solar capacity between January and November 2026, bringing its cumulative total to approximately 49.8 GW.",
+          "bullets": [
+            "Commercial and industrial installations grew 19% year on year in the first 10 months, while utility-scale additions rose 35%.",
+            "Residential solar installations declined 10% during the same period.",
+            "The 2026 deployment of 6.32 GW nearly matched the 6.4 GW installed throughout 2025."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-31"
+      },
+      "549f3c81791fe234": {
+        "summary": {
+          "title": "Italian capacity market winners detail awards ahead of Terna report",
+          "main_point": "Spanish developer Zelestra and Italian energy company Edison said they have won storage contracts in Italy\u2019s 2028 capacity market auction, held by grid operator Terna on Dec.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2026-12-31"
+      },
+      "c168d8f6b08d8970": {
+        "summary": {
+          "title": "Study explores potential for Swiss energy communities to boost solar",
+          "main_point": "Researchers from SUPSI and ETH Zurich developed a model suggesting renewable energy communities could influence residential solar deployment in Switzerland through 2050.",
+          "bullets": [
+            "The study results represent simulated energy transition pathways rather than forecasts of actual installations.",
+            "The model accounts for building characteristics, electricity prices, incentives, and regional differences across 26 cantons."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-31"
+      },
+      "8c32d6a6b0bf2932": {
+        "summary": {
+          "title": "India sees surge in battery storage and rooftop solar in 2026",
+          "main_point": "India's energy sector shifted toward firm power in 2026, with significant growth in battery storage capacity and rooftop solar installations.",
+          "bullets": [
+            "Grid-scale battery storage capacity grew from 0.8 GWh to about 21 GWh, with 197 GWh of storage tendered during the year (pv magazine India).",
+            "Rooftop solar additions more than doubled to 11.2 GW in the first nine months of 2026 (pv magazine India).",
+            "India's peak power demand reached a record 270.8 GW in May 2026 (pv magazine India)."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-31"
+      },
+      "3838f40936582e68": {
+        "summary": {
+          "title": "KPI Green Energy wins 25 MW solar contract in Jharkhand",
+          "main_point": "Bharat Coking Coal awarded an EPC contract to KPI Green Energy for a 25 MW solar project at the Dugdha Coal Washery.",
+          "bullets": [
+            "The contract is valued at \u20b91.3 billion, which includes GST and 10 years of comprehensive operation and maintenance."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-31"
+      },
+      "abafe39a5d9eb2cc": {
+        "summary": {
+          "title": "Maharashtra open access reforms impact renewable project economics",
+          "main_point": "Revised distribution open access regulations in Maharashtra may affect project sizing, costs, and tariffs for commercial and industrial consumers.",
+          "bullets": [
+            "The reforms aim to improve renewable energy utilization and electricity cost savings.",
+            "Mandatory energy storage requirements and lower contracting limits are expected to influence future project development."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-31"
+      },
+      "b8af4c5792a2a524": {
+        "summary": {
+          "title": "US manufacturing dominates 2026 solar industry coverage",
+          "main_point": "US solar manufacturing was the primary focus of PV Tech's premium coverage throughout 2026.",
+          "bullets": [
+            "Coverage included interviews with leadership from SEG Solar, the SEMA Coalition, and T1 Energy."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-31"
+      },
+      "461e8df99783f1a2": {
+        "summary": {
+          "title": "US solar projects face operational risks from steel supply chain",
+          "main_point": "US solar developers are encountering delivery-certainty challenges regarding the procurement of domestic tracker steel.",
+          "bullets": [
+            "Operational risks include the need for specific steel sizes and traceable documentation delivered in the sequence of installation."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2026-12-31"
+      },
+      "70e700f5845fadf6": {
+        "summary": {
+          "title": "Optivolt installs 70 kW solar system at March Air Reserve Base",
+          "main_point": "Optivolt deployed a 70 kW solar system at March Air Reserve Base in California under a $1.25 million government contract.",
+          "bullets": [
+            "The installation features 160 solar panels integrated with the company's Power Balancer electronics.",
+            "The system has generated 73.3 MWh of electricity to date."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2026-12-31"
       }
     },
     "shown": {
@@ -880,52 +993,68 @@
       "mercomindia.com/iti-invites-bids-for-rooftop-solar-projects-in-delhi-under-pm-surya-ghar": "2026-12-30",
       "mercomindia.com/cpwd-invites-bids-for-rooftop-solar-projects-in-delhi": "2026-12-30",
       "pv-magazine-usa.com/2026/12/29/my-family-got-solar-energy-for-christmas": "2026-12-30",
-      "pv-magazine-usa.com/2026/12/29/study-from-lbnl-and-sun-reveals-the-sources-of-homeowner-complaints-about-solar": "2026-12-30"
+      "pv-magazine-usa.com/2026/12/29/study-from-lbnl-and-sun-reveals-the-sources-of-homeowner-complaints-about-solar": "2026-12-30",
+      "pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations": "2026-12-31",
+      "pv-tech.org/europe-solar-developer-challenges-2026-insolcenvies-belectric-enerparc": "2026-12-31",
+      "pv-tech.org/more-change-horizon-aurora-solar-opportunities-challenges-european-residential-solar": "2026-12-31",
+      "pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point": "2026-12-31",
+      "pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report": "2026-12-31",
+      "pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar": "2026-12-31",
+      "mercomindia.com/daily-news-wrap-up-top-policies-shaping-indias-battery-storage-2026": "2026-12-31",
+      "mercomindia.com/top-five-states-for-utility-scale-solar-in-2026-infographics": "2026-12-31",
+      "mercomindia.com/major-events-that-impacted-the-indian-solar-sector-in-2026": "2026-12-31",
+      "pv-magazine-india.com/2026/12/31/key-trends-that-shaped-indias-solar-and-energy-storage-sector-in-2026": "2026-12-31",
+      "mercomindia.com/bharat-coking-coal-awards-contract-for-25-mw-solar-power-project-in-jharkhand": "2026-12-31",
+      "mercomindia.com/seci-tenders-solar-plus-battery-storage-project-in-bihar": "2026-12-31",
+      "mercomindia.com/how-maharashtras-open-access-reforms-can-change-renewable-project-economics": "2026-12-31",
+      "pv-tech.org/us-manufacturing-pv-tech-top-five-premium-stories-2026": "2026-12-31",
+      "pv-magazine-usa.com/2026/12/31/the-steel-bottleneck-why-u-s-solar-projects-face-a-delivery-certainty-test": "2026-12-31",
+      "pv-magazine-usa.com/2026/12/30/optivolt-deploys-70-kw-solar-system-at-march-air-reserve-base": "2026-12-31"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-30"
+        "last_ok": "2026-12-31"
       }
     },
     "alerts": {},
