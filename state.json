@@ -1,12 +1,12 @@
 {
-  "month": "2026-12",
-  "spent_usd": 0.163719,
-  "requests": 57,
+  "month": "2027-01",
+  "spent_usd": 0.006706,
+  "requests": 2,
   "pv_tube": {
     "ledger": {
-      "2026-10": 0.064795,
       "2026-11": 0.053271,
-      "2026-12": 0.064406
+      "2026-12": 0.064406,
+      "2027-01": 0.002782
     },
     "cache": {
       "973ae2913898c542": {
@@ -891,21 +891,121 @@
         },
         "mode": "ai",
         "date": "2026-12-31"
+      },
+      "cf8d5894465c5e0d": {
+        "summary": {
+          "title": "Germany sets grid fee deadline for battery storage",
+          "main_point": "Germany's Federal Network Agency has finalized a decision to end grid fee exemptions for battery storage systems by 2029.",
+          "bullets": [
+            "The full exemption for grid-connected storage will end no later than 2029.",
+            "Batteries connected by Aug. 4, 2029, will retain the exemption for 20 years after commissioning, provided a final investment decision was reached before the determination was announced."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2027-01-01"
+      },
+      "57deaea3264f5157": {
+        "summary": {
+          "title": "Greece installs record 2.9 GW of solar in 2026",
+          "main_point": "Greece reached a record 2,935 MW of new PV capacity in the first 10 months of 2026.",
+          "bullets": [
+            "The country is expected to exceed 3 GW of new solar capacity for the full year.",
+            "Cumulative PV capacity is projected to reach 14.5 GW by the end of 2026.",
+            "Greece installed approximately 1.9 GW of new solar capacity in 2025."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2027-01-01"
+      },
+      "3f9fa3660378fe73": {
+        "summary": {
+          "title": "Ile mo\u017cna by\u0142o zarobi\u0107 na magazynie energii w 2026 roku? Policzyli\u015bmy",
+          "main_point": "Na czym mo\u017cna by\u0142o w 2026 roku zarobi\u0107 wi\u0119cej ni\u017c na produkcji pr\u0105du?",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2027-01-01"
+      },
+      "8bc9a12ab9e515bd": {
+        "summary": {
+          "title": "Larger storage cells gain market share as lithium prices fluctuate",
+          "main_point": "Production of 587Ah and 588Ah lithium iron phosphate storage cells expanded in 2026 as lithium carbonate prices peaked in May.",
+          "bullets": [
+            "CATL reported cumulative shipments of its 587Ah cell exceeded 5 GWh as of April 2026.",
+            "InfoLink Consulting forecast that 500Ah-plus cells would reach nearly 20% market penetration for the year.",
+            "Spot battery-grade lithium carbonate reached a high of CNY 200,500 ($29,900) per metric ton on May 13."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2027-01-01"
+      },
+      "35f16922cbf8ecbf": {
+        "summary": {
+          "title": "South Korean investors acquire stake in Australian solar and battery project",
+          "main_point": "European Energy has sold a share of its Winton North solar and battery project to KIND and Korea Midland Power Co.",
+          "bullets": [
+            "The project includes 130 MW of solar capacity and a 100 MW/220 MWh battery energy storage system.",
+            "The battery system is scheduled to become operational in 2027.",
+            "The project reached financial close in July 2026."
+          ],
+          "claim_type": "company_claim"
+        },
+        "mode": "ai",
+        "date": "2027-01-01"
+      },
+      "930c4ad8ecd68d88": {
+        "summary": {
+          "title": "MNRE Launches Portal to Facilitate Domestic Solar Cell Procurement",
+          "main_point": "The Ministry of New and Renewable Energy (MNRE) has launched an online portal to help solar module manufacturers procure domestically manufactured solar cells.",
+          "bullets": [],
+          "claim_type": "reported"
+        },
+        "mode": "extractive",
+        "date": "2027-01-01"
+      },
+      "da32121bdcc15a23": {
+        "summary": {
+          "title": "Policy and security restrictions impact 2026 solar industry",
+          "main_point": "Trade and national security restrictions, including FCC bans on foreign-produced inverters, were primary areas of focus for the solar industry in 2026.",
+          "bullets": [
+            "Industry attention was directed toward executive orders targeting foreign transformers, inverters, and circuit breakers."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2027-01-01"
+      },
+      "d986f342eabee2fc": {
+        "summary": {
+          "title": "Mexico selects 11 solar projects in second renewable tender",
+          "main_point": "Mexico's Ministry of Energy selected 11 solar projects and one wind project with a combined capacity of 2,701 MW.",
+          "bullets": [
+            "The selected projects represent a planned investment of $3.516 billion."
+          ],
+          "claim_type": "official_data"
+        },
+        "mode": "ai",
+        "date": "2027-01-01"
+      },
+      "96cfca078118bc2d": {
+        "summary": {
+          "title": "Operational changes reduce battery storage thermal event losses",
+          "main_point": "Proactive operating changes and hardware isolation helped reduce thermal event losses in battery energy storage systems by approximately 95%.",
+          "bullets": [
+            "The findings were published in the Resilient Power Report 2026 by kWh Analytics.",
+            "Failure modes identified included undersized cooling systems and improper factory sealing leading to condensation."
+          ],
+          "claim_type": "reported"
+        },
+        "mode": "ai",
+        "date": "2027-01-01"
       }
     },
     "shown": {
-      "pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project": "2026-12-21",
-      "pv-magazine-usa.com/2026/12/21/canada-funds-ai-charging-grid-codes-and-community-solar-projects": "2026-12-21",
-      "pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms": "2026-12-21",
-      "pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance": "2026-12-21",
-      "pv-magazine.com/2026/12/21/pakistans-solar-capacity-to-nearly-double-by-2035": "2026-12-21",
-      "pv-tech.org/aiko-seeks-injunction-against-gcl-over-back-contact-solar-patent": "2026-12-21",
-      "pv-tech.org/china-shanxi-scrap-8gw-pv-wind-projects": "2026-12-21",
-      "pv-magazine-usa.com/2026/12/21/new-york-governor-hochul-vetoes-plug-in-solar-bill": "2026-12-21",
-      "pv-tech.org/seg-solar-continues-expansion-4gw-us-hjt-solar-module-factory": "2026-12-21",
-      "solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace": "2026-12-21",
-      "energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess": "2026-12-21",
-      "energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme": "2026-12-21",
       "pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess": "2026-12-22",
       "energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design": "2026-12-22",
       "pv-magazine.com/2026/12/22/spanish-solar-capture-price-reaches-e121-11-mwh-in-november": "2026-12-22",
@@ -1009,52 +1109,64 @@
       "mercomindia.com/how-maharashtras-open-access-reforms-can-change-renewable-project-economics": "2026-12-31",
       "pv-tech.org/us-manufacturing-pv-tech-top-five-premium-stories-2026": "2026-12-31",
       "pv-magazine-usa.com/2026/12/31/the-steel-bottleneck-why-u-s-solar-projects-face-a-delivery-certainty-test": "2026-12-31",
-      "pv-magazine-usa.com/2026/12/30/optivolt-deploys-70-kw-solar-system-at-march-air-reserve-base": "2026-12-31"
+      "pv-magazine-usa.com/2026/12/30/optivolt-deploys-70-kw-solar-system-at-march-air-reserve-base": "2026-12-31",
+      "pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline": "2027-01-01",
+      "pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026": "2027-01-01",
+      "wysokienapiecie.pl/123841-ile-mozna-bylo-zarobic-na-magazynie-energii-w-2026-roku-policzylismy": "2027-01-01",
+      "pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing": "2027-01-01",
+      "pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands": "2027-01-01",
+      "pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess": "2027-01-01",
+      "pv-magazine-india.com/2026/12/31/indias-solar-and-energy-storage-sectors-enter-a-new-growth-phase": "2027-01-01",
+      "mercomindia.com/mnre-launches-portal-to-facilitate-domestic-solar-cell-procurement": "2027-01-01",
+      "pv-magazine-usa.com/2027/01/01/heres-what-impacted-the-solar-industry-most-in-2026": "2027-01-01",
+      "pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender": "2027-01-01",
+      "pv-magazine-usa.com/2026/12/31/global-database-tracks-nearly-5000-battery-storage-projects": "2027-01-01",
+      "pv-magazine-usa.com/2026/12/31/temperature-driven-cycling-and-module-fuses-cut-bess-thermal-event-losses-by-about-95": "2027-01-01"
     },
     "health": {
       "pv magazine": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "PV Tech": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "Energy-Storage.news": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "Gramwzielone.pl": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "WysokieNapiecie.pl": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "pv magazine India": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "Mercom India": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "pv magazine USA": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "Solar Power World": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "Utility Dive": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       },
       "EIA Today in Energy": {
         "fails": 0,
-        "last_ok": "2026-12-31"
+        "last_ok": "2027-01-01"
       }
     },
     "alerts": {},
